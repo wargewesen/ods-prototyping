@@ -1,0 +1,107 @@
+/* Voucher / Promo / Coupon code – flow layout only, ODS tokens only */
+.vpc { min-height: 100vh; background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text); }
+.vpc :where(h1, h2, h3, h4, p, dl, dd) { margin: 0; }
+
+/* Text styles */
+.vpc-text { font-family: var(--ods-typography-body-m-regular-font-family), sans-serif; }
+.vpc-text--title-l { font-size: var(--ods-typography-title-l-size); font-weight: var(--ods-typography-title-l-weight); line-height: var(--ods-typography-title-l-line-height); }
+.vpc-text--title-s { font-size: var(--ods-typography-title-s-size); font-weight: var(--ods-typography-title-s-weight); line-height: var(--ods-typography-title-s-line-height); }
+.vpc-text--subtitle { font-size: var(--ods-typography-subtitle-size); font-weight: var(--ods-typography-subtitle-weight); line-height: var(--ods-typography-subtitle-line-height); }
+.vpc-text--body-l { font-size: var(--ods-typography-body-l-size); font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height); }
+.vpc-text--body-m { font-size: var(--ods-typography-body-m-regular-size); font-weight: var(--ods-typography-body-m-regular-weight); line-height: var(--ods-typography-body-m-regular-line-height); }
+.vpc-text--body-m-bold { font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height); }
+.vpc-text--body-s { font-size: var(--ods-typography-body-s-regular-size); font-weight: var(--ods-typography-body-s-regular-weight); line-height: var(--ods-typography-body-s-regular-line-height); }
+.vpc-text--body-s-bold { font-size: var(--ods-typography-body-s-bold-size); font-weight: var(--ods-typography-body-s-bold-weight); line-height: var(--ods-typography-body-s-bold-line-height); }
+.vpc-text--micro { font-size: var(--ods-typography-microcopy-regular-size); font-weight: var(--ods-typography-microcopy-regular-weight); line-height: var(--ods-typography-microcopy-regular-line-height); }
+.vpc-text--recessive { color: var(--ods-colours-basic-text-recessive); }
+.vpc-text--dominant { color: var(--ods-colours-basic-text-dominant); }
+
+/* Header (COM Global Header - Checkout) */
+.vpc-header { display: flex; border-bottom: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+.vpc-header__logo { display: flex; align-items: center; justify-content: center; flex: none; width: var(--ods-sizing-component-15); height: var(--ods-sizing-component-15); background: var(--ods-colours-basic-background); }
+.vpc-header__menu { display: flex; flex: 1; align-items: center; gap: var(--ods-spacing-component-5); padding-inline: var(--ods-spacing-component-5); }
+.vpc-page--wide .vpc-header__logo { width: var(--ods-sizing-component-16); height: var(--ods-sizing-component-16); }
+.vpc-page--wide .vpc-header__menu { padding-inline: var(--ods-spacing-component-7); }
+.vpc-secure { display: inline-flex; flex: 1; align-items: center; gap: var(--ods-spacing-component-2); min-width: 0; }
+.vpc-step__header .vpc-secure { flex: none; }
+
+/* Page */
+.vpc-content { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--ods-spacing-layout-5); width: 100%; margin-inline: auto; padding: var(--ods-spacing-layout-2) var(--ods-spacing-layout-2) var(--ods-spacing-layout-10); }
+.vpc-page--wide .vpc-content { box-sizing: content-box; max-width: var(--ods-columns-12-columns); }
+.vpc-title { display: flex; flex-direction: column; align-items: flex-start; gap: var(--ods-spacing-component-3); }
+.vpc-modules { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--ods-grid-gutters); }
+.vpc-steps { display: flex; flex-direction: column; gap: var(--ods-spacing-layout-7); width: 100%; }
+.vpc-page--wide .vpc-steps { width: var(--ods-columns-7-columns); padding-top: var(--ods-spacing-layout-3); }
+.vpc-aside { flex: none; width: var(--ods-columns-4-columns); }
+
+/* Coupon module: on L the voucher icon sits in the step-badge column */
+.vpc-coupon-module__icon { display: none; }
+.vpc-page--wide .vpc-coupon-module { display: grid; grid-template-columns: var(--ods-spacing-layout-5) 1fr; align-items: center; }
+.vpc-page--wide .vpc-coupon-module > :last-child { grid-column: 2; }
+.vpc-page--wide .vpc-coupon-module__icon { display: block; margin-left: var(--ods-spacing-component-2); }
+
+/* Coupon ticket (COM Coupon): notches cut out on both sides */
+.vpc-coupon {
+  box-sizing: border-box; display: flex; align-items: center; gap: var(--ods-spacing-component-3); width: 100%;
+  min-height: var(--ods-dimension-22); padding: var(--ods-spacing-component-6) var(--ods-spacing-component-7);
+  border-radius: var(--ods-radius-medium); background: var(--ods-colours-shades-neutral-shades-200); color: var(--ods-colours-basic-text);
+  mask-image:
+    radial-gradient(var(--ods-spacing-component-4) calc(var(--ods-spacing-component-4) * 1.5) at 0 50%, transparent 100%, var(--ods-colours-basic-text) 100%),
+    radial-gradient(var(--ods-spacing-component-4) calc(var(--ods-spacing-component-4) * 1.5) at 100% 50%, transparent 100%, var(--ods-colours-basic-text) 100%);
+  mask-composite: intersect;
+}
+.vpc-coupon__texts { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); flex: 1; }
+
+/* Steps (COM Process Stepper Checkout) */
+.vpc-step { display: flex; flex-direction: column; gap: var(--ods-spacing-layout-3); }
+.vpc-step__header { display: flex; align-items: center; gap: var(--ods-spacing-component-5); }
+.vpc-step__title { flex: 1; }
+.vpc-step--disabled .vpc-step__title { color: var(--ods-colours-basic-text-recessive); }
+.vpc-page--wide .vpc-step__content { padding-left: var(--ods-spacing-layout-5); }
+
+.vpc-stack { display: flex; flex-direction: column; gap: var(--ods-spacing-layout-1); }
+.vpc-stack--loose { gap: var(--ods-spacing-layout-2); }
+
+/* Payment data */
+.vpc-info-list { display: flex; flex-direction: column; gap: var(--ods-spacing-component-4); width: 100%; }
+.vpc-info-list__row { display: flex; flex-wrap: wrap; column-gap: var(--ods-spacing-component-2); }
+.vpc-info-list__row dt { width: var(--ods-dimension-40); }
+.vpc-info-list__row dd { flex: 1; min-width: var(--ods-dimension-40); }
+
+/* Prices (COM Pricing Module) */
+.vpc-prices { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); width: 100%; }
+.vpc-prices__group { display: flex; flex-direction: column; gap: var(--ods-spacing-component-2); }
+.vpc-prices__row { display: flex; justify-content: space-between; gap: var(--ods-spacing-component-3); }
+.vpc-prices__price { display: inline-flex; align-items: center; gap: var(--ods-spacing-component-3); text-align: right; white-space: nowrap; }
+.vpc-prices__note { padding-left: var(--ods-spacing-component-3); color: var(--ods-colours-basic-text-recessive); }
+.vpc-prices__subrows { display: flex; flex-direction: column; gap: var(--ods-spacing-component-2); padding: 0 0 var(--ods-spacing-component-3) var(--ods-spacing-component-3); }
+
+/* Order summary (COM Order Summary) */
+.vpc-summary { display: flex; flex-direction: column; gap: var(--ods-spacing-layout-1); }
+.vpc-summary__body { display: flex; flex-direction: column; gap: var(--ods-spacing-component-8); padding-top: var(--ods-spacing-component-3); }
+.vpc-summary__action { display: flex; flex-direction: column; align-self: stretch; }
+.vpc-summary__body .vpc-prices { gap: var(--ods-spacing-component-7); }
+.vpc-summary__title { display: flex; align-items: center; gap: var(--ods-spacing-component-3); }
+.vpc-summary__vat { padding-inline: var(--ods-spacing-component-7); color: var(--ods-colours-basic-text-recessive); }
+.vpc-benefits { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.vpc-benefits__title { padding-inline: var(--ods-spacing-component-7); }
+
+/* Order item (COM Full Order Overview) */
+.vpc-item { display: flex; flex-direction: column; gap: var(--ods-spacing-layout-2); }
+.vpc-item__top { display: flex; flex-direction: column; gap: var(--ods-spacing-component-2); }
+.vpc-item__label { padding: var(--ods-spacing-component-3) var(--ods-spacing-component-5); border-radius: var(--ods-radius-extra-small); background: var(--ods-colours-basic-accent-secondary); color: var(--ods-colours-basic-text-on-accent-secondary); }
+.vpc-item__address { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); padding: var(--ods-spacing-component-4) var(--ods-spacing-component-5); border-radius: var(--ods-radius-extra-small); background: var(--ods-colours-basic-background-card); }
+.vpc-item__product { display: flex; align-items: flex-start; gap: var(--ods-spacing-component-8); }
+.vpc-item__thumb { flex: none; width: var(--ods-sizing-component-16); aspect-ratio: 1; object-fit: cover; }
+.vpc-item__texts { display: flex; flex: 1; flex-direction: column; gap: var(--ods-spacing-component-5); }
+.vpc-item__line { display: block; }
+
+/* Consents */
+.vpc-consents { display: flex; flex-direction: column; gap: var(--ods-spacing-component-9); }
+.vpc-consents__text { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); padding-left: var(--ods-spacing-layout-3); }
+
+/* Order details sheet */
+.vpc-order-details { display: flex; flex-direction: column; gap: var(--ods-spacing-layout-7); }
+
+/* Sheet content slot (Figma "Slot Component Container" px 24) */
+.vpc-sheet-body { padding-inline: var(--ods-spacing-layout-2); }
