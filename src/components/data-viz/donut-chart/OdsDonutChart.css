@@ -1,0 +1,38 @@
+/* ODS Donut / Half Donut / Pie – 300px artboards, slices = neutral-shades-700 in secondary scheme modes */
+.ods-donut-chart, .ods-half-donut-chart, .ods-pie-chart {
+  position: relative; display: block; box-sizing: border-box; margin: 0; max-width: 100%;
+}
+.ods-donut-chart__svg, .ods-half-donut-chart__svg, .ods-pie-chart__svg { display: block; width: 100%; height: auto; overflow: visible; }
+.ods-donut-chart__slice, .ods-half-donut-chart__slice, .ods-pie-chart__slice { fill: var(--ods-colours-shades-neutral-shades-700); }
+.ods-donut-chart__slice--rounded, .ods-half-donut-chart__slice--rounded, .ods-pie-chart__slice--rounded {
+  stroke: var(--ods-colours-shades-neutral-shades-700); stroke-linejoin: round;
+}
+.ods-donut-chart__slot, .ods-half-donut-chart__slot, .ods-pie-chart__slot {
+  position: absolute; display: inline-flex; translate: -50% -50%;
+  color: var(--ods-colours-basic-text-on-accent);
+}
+
+/* [Figma only] ODS Donut Description: Title = Subtitle / basic-text, Description = Body M Bold / secondary-accent-dominant, gap 6 */
+.ods-donut-chart__text {
+  position: absolute; left: 50%; display: flex; flex-direction: column; align-items: center;
+  gap: calc(var(--ods-spacing-component-2) + var(--ods-spacing-component-1));
+  max-width: 50%; text-align: center; translate: -50% -50%;
+}
+.ods-donut-chart__text { top: 50%; }
+.ods-half-donut-chart .ods-donut-chart__text { top: auto; bottom: 0; translate: -50% 0; }
+.ods-donut-chart__title {
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-subtitle-font-family), system-ui, sans-serif;
+  font-size: var(--ods-typography-subtitle-size);
+  font-weight: var(--ods-typography-subtitle-weight);
+  line-height: var(--ods-typography-subtitle-line-height);
+  letter-spacing: var(--ods-typography-subtitle-letter-spacing);
+}
+.ods-donut-chart__description {
+  color: var(--ods-colours-shades-secondary-accent-shades-secondary-accent-dominant);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height);
+  letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
