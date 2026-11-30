@@ -1,0 +1,45 @@
+/* ODS data-viz shared parts */
+.ods-dataviz-sr-only {
+  position: absolute; width: var(--ods-sizing-component-1); height: var(--ods-sizing-component-1);
+  padding: 0; margin: calc(-1 * var(--ods-sizing-component-1)); overflow: hidden;
+  clip-path: inset(50%); border: 0;
+  white-space: nowrap;
+}
+
+/* [Figma only] ODS Chart Annotation: neutral-700 box, radius 4, padding 4/12, Body S Bold label, 12×6 pin */
+.ods-chart-annotation {
+  position: relative; display: inline-flex; box-sizing: border-box; width: max-content;
+  padding: var(--ods-spacing-component-2) var(--ods-spacing-component-4);
+  border-radius: var(--ods-sizing-component-3);
+  background: var(--ods-colours-shades-neutral-shades-700);
+  pointer-events: none;
+}
+.ods-chart-annotation__label {
+  color: var(--ods-colours-basic-text-on-accent-secondary);
+  font-family: var(--ods-typography-body-s-bold-font-family), system-ui, sans-serif;
+  font-size: var(--ods-typography-body-s-bold-size);
+  font-weight: var(--ods-typography-body-s-bold-weight);
+  line-height: var(--ods-typography-body-s-bold-line-height);
+  letter-spacing: var(--ods-typography-body-s-bold-letter-spacing);
+  white-space: nowrap;
+}
+.ods-chart-annotation__pin { position: absolute; width: var(--ods-sizing-component-6); height: auto; fill: var(--ods-colours-shades-neutral-shades-700); overflow: visible; }
+.ods-chart-annotation--top .ods-chart-annotation__pin { top: 100%; left: 50%; translate: -50% 0; }
+.ods-chart-annotation--bottom .ods-chart-annotation__pin { bottom: 100%; left: 50%; translate: -50% 0; rotate: 180deg; }
+.ods-chart-annotation--left .ods-chart-annotation__pin { left: 100%; top: 50%; translate: -25% -50%; rotate: -90deg; }
+.ods-chart-annotation--right .ods-chart-annotation__pin { right: 100%; top: 50%; translate: 25% -50%; rotate: 90deg; }
+.ods-chart-annotation--top.ods-chart-annotation--align-start .ods-chart-annotation__pin,
+.ods-chart-annotation--bottom.ods-chart-annotation--align-start .ods-chart-annotation__pin { left: var(--ods-spacing-component-4); translate: 0 0; }
+.ods-chart-annotation--top.ods-chart-annotation--align-end .ods-chart-annotation__pin,
+.ods-chart-annotation--bottom.ods-chart-annotation--align-end .ods-chart-annotation__pin { left: auto; right: var(--ods-spacing-component-4); translate: 0 0; }
+
+/* Axis / grid labels: Microcopy Bold, text-recessive */
+.ods-dataviz-axis-label {
+  color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-microcopy-bold-font-family), system-ui, sans-serif;
+  font-size: var(--ods-typography-microcopy-bold-size);
+  font-weight: var(--ods-typography-microcopy-bold-weight);
+  line-height: var(--ods-typography-microcopy-bold-line-height);
+  letter-spacing: var(--ods-typography-microcopy-bold-letter-spacing);
+  white-space: nowrap;
+}

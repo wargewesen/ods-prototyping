@@ -1,6 +1,6 @@
 # ODS token parity report
 
-Generated 2026-11-30T12:41:52.181Z by `npm run verify`.
+Generated 2026-11-30T13:34:15.951Z by `npm run verify`.
 
 | | Check | Result | Coverage |
 |---|---|---|---|

@@ -1,0 +1,1712 @@
+{
+ "fileKey": "hinkwFraRf86GtTjoYkGJc",
+ "pages": 80,
+ "sets": [
+  {
+   "figmaPageId": "47890:13177",
+   "page": "Accordion",
+   "id": "47890:13180",
+   "name": "ODS Accordion",
+   "key": "850ab0d792eb57ef30999fb86e3c0233af12a9df",
+   "code": "OdsAccordion"
+  },
+  {
+   "figmaPageId": "3360:35501",
+   "page": "Alerts & Notifications",
+   "id": "19231:45353",
+   "name": "ODS Toast",
+   "key": "cd8446dea00c1076569294ea7fa789c1773d9e1e",
+   "code": "OdsToast"
+  },
+  {
+   "figmaPageId": "3360:35501",
+   "page": "Alerts & Notifications",
+   "id": "19231:45378",
+   "name": "ODS Inline Notification",
+   "key": "6f006735429c76c6a66bd636aeb970bcdf981572",
+   "code": "OdsInlineNotification"
+  },
+  {
+   "figmaPageId": "3360:35501",
+   "page": "Alerts & Notifications",
+   "id": "19231:45427",
+   "name": "ODS Banner",
+   "key": "135ab0346301b52e05767fee6e0e1ceab9dfb00c",
+   "code": "OdsBanner"
+  },
+  {
+   "figmaPageId": "70153:108",
+   "page": "AI Prompts",
+   "id": "70153:119",
+   "name": "ODS AI Prompt",
+   "key": "67b1d799c8b520bd69ac774d208d30b202547d6c",
+   "code": "OdsAiPrompt",
+   "caseDiff": true
+  },
+  {
+   "figmaPageId": "41279:866",
+   "page": "Aspect Ratio Keeper",
+   "id": "6271:61164",
+   "name": "ODS Aspect Ratio Keeper",
+   "key": "b08d5b69c4d5e7f6d0dbd84ce0bab8a7c2386160",
+   "code": "OdsAspectRatioKeeper"
+  },
+  {
+   "figmaPageId": "3142:57554",
+   "page": "Avatar",
+   "id": "13796:418211",
+   "name": "ODS Avatar",
+   "key": "2f8fb0abbd3765ad728f2df53bd877f46f0e08cd",
+   "code": "OdsAvatar"
+  },
+  {
+   "figmaPageId": "3899:21256",
+   "page": "Badge",
+   "id": "6927:162432",
+   "name": "ODS Badge Icon",
+   "key": "aa91376e084295dc154dd1c18d493671cc7868dc",
+   "code": "OdsBadgeIcon"
+  },
+  {
+   "figmaPageId": "3899:21256",
+   "page": "Badge",
+   "id": "6653:2322",
+   "name": "ODS Badge Number",
+   "key": "c2b9dc731c5814bb67f5581b51cc337c4bbeed73",
+   "code": "OdsBadgeNumber"
+  },
+  {
+   "figmaPageId": "605:3607",
+   "page": "Breadcrumb",
+   "id": "74807:18896",
+   "name": "ODS Breadcrumb",
+   "key": "9ed8761af3656101080af42342f055c5b1069217",
+   "code": "OdsBreadcrumb"
+  },
+  {
+   "figmaPageId": "2180:36622",
+   "page": "Button",
+   "id": "83657:1289",
+   "name": "ODS Button",
+   "key": "06215826a0786293db77ae82b31b595c92d7ab0e",
+   "code": "OdsButton"
+  },
+  {
+   "figmaPageId": "118996:21295",
+   "page": "Card - Action",
+   "id": "118996:21430",
+   "name": "ODS Action Card",
+   "key": "e419920b38c0119b0ca8a5153f195498c270f339",
+   "code": "OdsActionCard"
+  },
+  {
+   "figmaPageId": "119028:4876",
+   "page": "Card - Choice New",
+   "id": "119028:5958",
+   "name": "[Sub] ODS Control Container",
+   "key": "0980ed65ab4b5052ff1c620379fa353b01373277",
+   "code": "OdsControlContainer"
+  },
+  {
+   "figmaPageId": "119028:4876",
+   "page": "Card - Choice New",
+   "id": "119028:6199",
+   "name": "ODS Choice Card",
+   "key": "771a61a432addfb3a93545e306606a197759ae37",
+   "code": "OdsChoiceCard"
+  },
+  {
+   "figmaPageId": "118996:17389",
+   "page": "Card - Container",
+   "id": "118996:19021",
+   "name": "ODS Container Card",
+   "key": "2bea9b7b92f0708d3daac6c93fd14e34c37482d3",
+   "code": "OdsContainerCard"
+  },
+  {
+   "figmaPageId": "26121:4121",
+   "page": "Card - Carousel",
+   "id": "47894:5904",
+   "name": "ODS Card Carousel",
+   "key": "8affc7ee265bd4e5a0b4839a7df62aec052d29c7",
+   "code": "OdsCardCarousel"
+  },
+  {
+   "figmaPageId": "26121:4121",
+   "page": "Card - Carousel",
+   "id": "26121:4622",
+   "name": "[Sub] ODS Card Engagement",
+   "key": "f7c198c7a745162a35e4bfb73a802f2d4ce3ac89",
+   "code": "OdsCardEngagement"
+  },
+  {
+   "figmaPageId": "11831:21708",
+   "page": "Card - Notification",
+   "id": "60728:3704",
+   "name": "ODS Card Notification Stack",
+   "key": "7bbdbfdc1491b8070bba62360dab1f326724c5f8",
+   "code": "OdsCardNotificationStack"
+  },
+  {
+   "figmaPageId": "11831:21708",
+   "page": "Card - Notification",
+   "id": "60728:3613",
+   "name": "[Sub] ODS Card Notification",
+   "key": "bcf557b8efce947a952a170a8643327c7cbf4e52",
+   "code": "OdsCardNotification"
+  },
+  {
+   "figmaPageId": "5605:2",
+   "page": "Card - Basic - Image",
+   "id": "52940:9078",
+   "name": "[Legacy] ODS Card Basic",
+   "key": "745642af7810a67a706b5410c330d8ea22faa5c0",
+   "code": "OdsCardBasic"
+  },
+  {
+   "figmaPageId": "5605:2",
+   "page": "Card - Basic - Image",
+   "id": "39881:3163",
+   "name": "[Legacy] ODS Card Image",
+   "key": "34d2a6eec6de122b2893146528e82b1abe650225",
+   "code": "OdsCardImage"
+  },
+  {
+   "figmaPageId": "51280:3568",
+   "page": "Card - Anchored Image",
+   "id": "52946:8287",
+   "name": "[Legacy] ODS Card Anchored Image",
+   "key": "c2188862b681104f3fec93b46f62d1748555f666",
+   "code": "OdsCardAnchoredImage"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:12927",
+   "name": "[Legacy] ODS Card Choice Radio",
+   "key": "f3a53982d9095ecf1b6c4fb90be1f5096b0f315a",
+   "code": "OdsCardChoiceRadio"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:17248",
+   "name": "[Legacy] ODS Card Checkmark",
+   "key": "3e2c27a23e4506940d55e4ebb0d34b9f560beaf8",
+   "code": "OdsCardCheckmark"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:18977",
+   "name": "[Legacy] ODS Card Checkmark Image",
+   "key": "9edc1ff7ac0f6bb1fd4f29d63a8237e9429101d7",
+   "code": "OdsCardCheckmarkImage"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:20562",
+   "name": "[Legacy] ODS Card Choice Image Radio",
+   "key": "18a86992807f7cb7b848a71fffe53ea99430d3bb",
+   "code": "OdsCardChoiceImageRadio"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:22123",
+   "name": "[Legacy] ODS Card Choice Image Checkbox",
+   "key": "0a016b6bb1d34a5c67edb5a349200628ca4117ca",
+   "code": "OdsCardChoiceImageCheckbox"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:23684",
+   "name": "[Legacy] ODS Card Choice Image Switch",
+   "key": "690e76b0acd9dd95ad6416951dad75ef39933311",
+   "code": "OdsCardChoiceImageSwitch"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:25245",
+   "name": "[Legacy] ODS Card Choice Checkbox",
+   "key": "7a0db7212aa9a77bc3dab0d18b794efbfa791ce4",
+   "code": "OdsCardChoiceCheckbox"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "74752:29567",
+   "name": "[Legacy] ODS Card Choice Switch",
+   "key": "aed95fbc20211e6244eb10fa336338c71e2220d2",
+   "code": "OdsCardChoiceSwitch"
+  },
+  {
+   "figmaPageId": "13422:92094",
+   "page": "Card - Choice",
+   "id": "79769:19187",
+   "name": "[Pref Cont] ODS Choice Card Content",
+   "key": "2ce28d329e3c3811c6c982ec4c7c5f19cccd4afd",
+   "code": "OdsChoiceCardContent"
+  },
+  {
+   "figmaPageId": "79454:25415",
+   "page": "Card - Feature",
+   "id": "79454:25562",
+   "name": "[Legacy] ODS Card Feature",
+   "key": "5b3f2dbf92730d188ebc78e94ab670584e0ea116",
+   "code": "OdsCardFeature"
+  },
+  {
+   "figmaPageId": "79454:25415",
+   "page": "Card - Feature",
+   "id": "79454:25558",
+   "name": "[Pref Cont] ODS Card Feature Preferred Content",
+   "key": "bb6ded913e658427470a984faf37cde5fd54d336"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:17516",
+   "name": "[Legacy] ODS Card Product",
+   "key": "f036d83f74dda7cc2d5a8ee1423d78b1e765c64f",
+   "code": "OdsCardProduct"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:17969",
+   "name": "[Sub] ODS Product Card Tag",
+   "key": "3d9b204b0f83406f2dbb9c4f68e4f2ad14448df5",
+   "code": "OdsProductCardTag"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83796:2538",
+   "name": "[Sub] ODS Product Card Colors",
+   "key": "13d3c30174cb7f5d3a882c92302f51b5293c889d",
+   "code": "OdsProductCardColors"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:18009",
+   "name": "[Sub] ODS Top Content Large",
+   "key": "19d43146e69c465f472d964d184ceb7153597ef1",
+   "code": "OdsTopContentLarge"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:18013",
+   "name": "[Sub] ODS Top Content Small",
+   "key": "33b6128654eadc53b6925a448960e305a91e76ab",
+   "code": "OdsTopContentSmall"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:17828",
+   "name": "[Pref Cont] ODS Product Card Descriptive Text",
+   "key": "58a53900cd0c7901457bf2b6c65286cf045e395c",
+   "code": "OdsProductCardDescriptiveText"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:17835",
+   "name": "[Pref Cont] ODS Feature List Item",
+   "key": "2dcfd18e185d0001c9714426ed428baa064f9ee2"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:17839",
+   "name": "[Pref Cont] ODS Product Card Feature",
+   "key": "7c1efebf625e48595a2bbcc3a6af3ac697fcbd78",
+   "code": "OdsProductCardFeature"
+  },
+  {
+   "figmaPageId": "65778:7269",
+   "page": "Card - Product",
+   "id": "83786:17847",
+   "name": "[Pref Cont] ODS Product Card Price",
+   "key": "df23e421dcc4079c0f207633801c475d44ae27e9",
+   "code": "OdsProductCardPrice"
+  },
+  {
+   "figmaPageId": "70154:2801",
+   "page": "Card - Promo",
+   "id": "70154:2978",
+   "name": "[Legacy] ODS Card Promo",
+   "key": "75c8d3ecdb66886c18d5041954b425a00514827b",
+   "code": "OdsCardPromo"
+  },
+  {
+   "figmaPageId": "70154:2801",
+   "page": "Card - Promo",
+   "id": "70154:2923",
+   "name": "[Sub] ODS Content Panel - Desktop",
+   "key": "9fd31d47411abecd56a1f5a9185d9e1c06b41f76",
+   "code": "OdsContentPanelDesktop"
+  },
+  {
+   "figmaPageId": "70154:2801",
+   "page": "Card - Promo",
+   "id": "70154:2987",
+   "name": "[Sub] ODS Content Panel - Mobile",
+   "key": "8a9e899cab7e08134e3c273ef7879bc6c5bae3bb",
+   "code": "OdsContentPanelMobile"
+  },
+  {
+   "figmaPageId": "70154:2801",
+   "page": "Card - Promo",
+   "id": "70154:3027",
+   "name": "[Sub] ODS Content Panel Segment",
+   "key": "41668ee61f0b841ed0b5b3e82a66c9696bd84f9f",
+   "code": "OdsContentPanelSegment"
+  },
+  {
+   "figmaPageId": "12653:9762",
+   "page": "Card - Quick Action",
+   "id": "79550:20055",
+   "name": "[Legacy] ODS Card Quick Action",
+   "key": "19014acd37c9a34da0bc74291b11d2aee06fcd53",
+   "code": "OdsCardQuickAction"
+  },
+  {
+   "figmaPageId": "25973:43088",
+   "page": "Card - Widget",
+   "id": "83793:777",
+   "name": "[Legacy] ODS Card Widget",
+   "key": "c53646776faa7e59be0930990c77e197528c4a5c",
+   "code": "OdsCardWidget"
+  },
+  {
+   "figmaPageId": "49292:45101",
+   "page": "Carousel Navigation",
+   "id": "49292:45602",
+   "name": "ODS Carousel Navigation",
+   "key": "f3fca12277ce3c0237e46b1fa8f7b988dd5b5311",
+   "code": "OdsCarouselNavigation"
+  },
+  {
+   "figmaPageId": "49292:45101",
+   "page": "Carousel Navigation",
+   "id": "124613:231",
+   "name": "[Sub] ODS Carousel Dot",
+   "key": "4da85a4830e400e06c6631dc20f8e92b7c75b0bd",
+   "code": "OdsCarouselDot"
+  },
+  {
+   "figmaPageId": "1396:18010",
+   "page": "Carousel Timer",
+   "id": "47894:7560",
+   "name": "ODS Carousel Timer",
+   "key": "723946b423718d5c8526e14c130684cc257cb0db",
+   "code": "OdsCarouselTimer"
+  },
+  {
+   "figmaPageId": "74811:4167",
+   "page": "Chat Bubble",
+   "id": "108178:8508",
+   "name": "ODS Chat Bubble",
+   "key": "02fa357f4fc55e6b823dd6f436d76806ecf96dbe",
+   "code": "OdsChatBubble"
+  },
+  {
+   "figmaPageId": "74811:4167",
+   "page": "Chat Bubble",
+   "id": "108178:8491",
+   "name": "[Sub] ODS Typing Animation",
+   "key": "4b8d0eef54756223dcad2c5fa67aa8a8e866d66c",
+   "code": "OdsTypingAnimation"
+  },
+  {
+   "figmaPageId": "686:4481",
+   "page": "Checkbox",
+   "id": "65727:9896",
+   "name": "ODS Checkbox",
+   "key": "c7619c87f0fe4d9286ab3ff77c9a1d21991a48d5"
+  },
+  {
+   "figmaPageId": "686:4481",
+   "page": "Checkbox",
+   "id": "65727:10377",
+   "name": "ODS Checkbox Icon",
+   "key": "fb73510eac765886850a36a7020d3efcc8bfe3f8"
+  },
+  {
+   "figmaPageId": "47890:10655",
+   "page": "Checkbox Group",
+   "id": "47890:11174",
+   "name": "ODS Checkbox Group",
+   "key": "66f12075f516c4cd124139b24180eb869b2f4a85",
+   "code": "OdsCheckboxGroup"
+  },
+  {
+   "figmaPageId": "47890:10655",
+   "page": "Checkbox Group",
+   "id": "47890:11234",
+   "name": "[Sub] ODS Checkbox List Small",
+   "key": "bcd79cb7ceb04767af80baf2d831092b26b73cfc",
+   "code": "OdsCheckboxListSmall"
+  },
+  {
+   "figmaPageId": "47890:10655",
+   "page": "Checkbox Group",
+   "id": "47890:11205",
+   "name": "[Sub] ODS Checkbox List Large",
+   "key": "dea58d2bdcfec936eebea84ca98a30cf25d6ad38",
+   "code": "OdsCheckboxListLarge"
+  },
+  {
+   "figmaPageId": "823:7698",
+   "page": "Chips",
+   "id": "13913:8438",
+   "name": "ODS Dismissible Chip",
+   "key": "3cde7ca03926bfcd39f0a02109fbf06149ded599",
+   "code": "OdsDismissibleChip"
+  },
+  {
+   "figmaPageId": "823:7698",
+   "page": "Chips",
+   "id": "4726:61846",
+   "name": "ODS Filter Chip",
+   "key": "3a08a0a85b9688d598a2f60c48ad63dd3af156f7",
+   "code": "OdsFilterChip"
+  },
+  {
+   "figmaPageId": "823:7698",
+   "page": "Chips",
+   "id": "92233:17962",
+   "name": "ODS Toggle Chip",
+   "key": "f2e80ef25f25a6dac22e0bbc5497387a14c68411",
+   "code": "OdsToggleChip"
+  },
+  {
+   "figmaPageId": "823:7698",
+   "page": "Chips",
+   "id": "18639:41516",
+   "name": "[Sub] ODS Filter Chip Dropdown Item",
+   "key": "6f937cf20bc923716bb614a0602627aa37afc375",
+   "code": "OdsFilterChipDropdownItem"
+  },
+  {
+   "figmaPageId": "24760:5102",
+   "page": "Code Input",
+   "id": "47892:1834",
+   "name": "ODS Code Input",
+   "key": "b871e6f24815e4f74dcebe865bd405127a73b280",
+   "code": "OdsCodeInput"
+  },
+  {
+   "figmaPageId": "52939:445",
+   "page": "Combobox",
+   "id": "60631:10232",
+   "name": "ODS Combobox",
+   "key": "abe3cba470453d8b5dbf29ed6c1b73fd995e9ee6",
+   "code": "OdsCombobox"
+  },
+  {
+   "figmaPageId": "83687:2224",
+   "page": "Data Viz - Bar Chart",
+   "id": "83687:3193",
+   "name": "ODS Bar Item Horizontal",
+   "key": "309ad271daaf1cf07b9a72de9fa176c070fc288f",
+   "code": "OdsBarItemHorizontal"
+  },
+  {
+   "figmaPageId": "83687:2224",
+   "page": "Data Viz - Bar Chart",
+   "id": "83687:3042",
+   "name": "ODS Bar Item Vertical",
+   "key": "c784e660ab77252cf9585453dbac70ae212f0065",
+   "code": "OdsBarItemVertical"
+  },
+  {
+   "figmaPageId": "96712:2258",
+   "page": "Data Viz - Donut Chart",
+   "id": "96712:2463",
+   "name": "ODS Donut Chart",
+   "key": "a089369b52989ec794a5b72a7dbbf311e5ed0c0a",
+   "code": "OdsDonutChart"
+  },
+  {
+   "figmaPageId": "96712:2258",
+   "page": "Data Viz - Donut Chart",
+   "id": "96712:2778",
+   "name": "ODS Half Donut Chart",
+   "key": "821a99689a08f6cadc4871f80b2912179118ae86",
+   "code": "OdsHalfDonutChart"
+  },
+  {
+   "figmaPageId": "96712:2258",
+   "page": "Data Viz - Donut Chart",
+   "id": "96712:2855",
+   "name": "ODS Pie Chart",
+   "key": "89089f99e8125ecb01d992e79c7755466cdf8561",
+   "code": "OdsPieChart"
+  },
+  {
+   "figmaPageId": "83685:141",
+   "page": "Data Viz - Line Chart",
+   "id": "83685:1019",
+   "name": "ODS Line Chart",
+   "key": "ba98e9436c6e2a70adad10e5ee6c64566e06ddc9",
+   "code": "OdsLineChart"
+  },
+  {
+   "figmaPageId": "96963:33772",
+   "page": "Data Viz - Speedometer",
+   "id": "96963:33950",
+   "name": "ODS Speedometer",
+   "key": "895b6c6c57fe11a133939d3935fce4f241d1b833",
+   "code": "OdsSpeedometer"
+  },
+  {
+   "figmaPageId": "96963:33772",
+   "page": "Data Viz - Speedometer",
+   "id": "96963:33811",
+   "name": "[Sub] ODS Speedometer Cycle Line Indicator",
+   "key": "18ae965a006cfcf556f35e218f2bdf51e4d32a74",
+   "code": "OdsSpeedometerCycleLineIndicator"
+  },
+  {
+   "figmaPageId": "96963:33772",
+   "page": "Data Viz - Speedometer",
+   "id": "96963:33946",
+   "name": "[Sub] ODS Speedometer Content Slot",
+   "key": "53164a77367752a9581613f8de038a6a0e067185",
+   "code": "OdsSpeedometerContentSlot"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "52939:13021",
+   "name": "ODS Date Picker",
+   "key": "6cd90a3039fd10500f67a9d7d939fedba623b0b9",
+   "code": "OdsDatePicker"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "52939:12978",
+   "name": "[Sub] ODS Picker Dropdown Item",
+   "key": "e119c9230e0164cc2fd146992549be0952e07f9a",
+   "code": "OdsPickerDropdownItem"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "52939:13300",
+   "name": "[Sub] ODS Date Picker Input Field Small",
+   "key": "271723cd37bccc97f3e55c0ad69262e39a077f11",
+   "code": "OdsDatePickerInputFieldSmall"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "52939:13040",
+   "name": "[Sub] ODS Date Picker Input Field Large",
+   "key": "6ca2de92759052c0b1c04f035cae49264d84045a",
+   "code": "OdsDatePickerInputFieldLarge"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "70138:5847",
+   "name": "[Sub] ODS Date Picker Day Small",
+   "key": "e603e18ea1564079bd431f7d5c2307974b5afa8c",
+   "code": "OdsDatePickerDaySmall"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "70138:5769",
+   "name": "[Sub] ODS Date Picker Day Large",
+   "key": "f7fdd7aa7ee13cc3db4b86984cb6675b0918301c",
+   "code": "OdsDatePickerDayLarge"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "52939:12739",
+   "name": "[Sub] ODS Date Picker Flyout Small",
+   "key": "7f868784f4b2a518921aeb08974afc1b47824e37",
+   "code": "OdsDatePickerFlyoutSmall"
+  },
+  {
+   "figmaPageId": "52939:12559",
+   "page": "Date Picker",
+   "id": "52939:12616",
+   "name": "[Sub] ODS Date Picker Flyout Large",
+   "key": "9c89b83cfb3b1d61f7b07ab4b351795cf611c320",
+   "code": "OdsDatePickerFlyoutLarge"
+  },
+  {
+   "figmaPageId": "2024:3083",
+   "page": "Dialog",
+   "id": "40702:5331",
+   "name": "ODS Dialog",
+   "key": "63a802220112dd605a9641aedff886fcee68d49a",
+   "code": "OdsDialog"
+  },
+  {
+   "figmaPageId": "2024:3083",
+   "page": "Dialog",
+   "id": "17678:8110",
+   "name": "[Pref Cont] ODS Dialog Preferred Content",
+   "key": "18601533f53e82ab47029a95ad002ad465c73d2f",
+   "code": "OdsDialogPreferredContent"
+  },
+  {
+   "figmaPageId": "2834:5451",
+   "page": "Dim",
+   "id": "2834:6585",
+   "name": "ODS Dim",
+   "key": "098b1850f53453736d1733c021e731f785f08603",
+   "code": "OdsDim"
+  },
+  {
+   "figmaPageId": "901:5914",
+   "page": "Divider",
+   "id": "3513:9081",
+   "name": "ODS Divider",
+   "key": "65bf02d224ed4ffd8d9a9f07d014932a356c7185",
+   "code": "OdsDivider"
+  },
+  {
+   "figmaPageId": "769:10995",
+   "page": "Dropdown Select",
+   "id": "60543:23957",
+   "name": "ODS Dropdown Select",
+   "key": "97f4e517209a0f8106567ce93b68a1236678d4f8",
+   "code": "OdsDropdownSelect"
+  },
+  {
+   "figmaPageId": "74825:9783",
+   "page": "File Upload",
+   "id": "74825:10304",
+   "name": "ODS File Upload",
+   "key": "161805f483cf92c9dc64adc91b509ff43f6f187f",
+   "code": "OdsFileUpload"
+  },
+  {
+   "figmaPageId": "74825:9783",
+   "page": "File Upload",
+   "id": "74825:10254",
+   "name": "ODS Upload Box",
+   "key": "8aa8de6af5bd0eb9bb92341c744423c1ac3054bb",
+   "code": "OdsUploadBox"
+  },
+  {
+   "figmaPageId": "74825:9783",
+   "page": "File Upload",
+   "id": "74825:10296",
+   "name": "[Sub] ODS Thumbnail",
+   "key": "a3c2b91e6fb271ae742b668a7843521dc802ca55",
+   "code": "OdsThumbnail"
+  },
+  {
+   "figmaPageId": "4378:19149",
+   "page": "Floating Action Button",
+   "id": "18018:69005",
+   "name": "ODS Floating Action Button",
+   "key": "d5cd08f49cfb76b7ecfc416f205818304c659706",
+   "code": "OdsFloatingActionButton"
+  },
+  {
+   "figmaPageId": "47943:9609",
+   "page": "Flyout Menu",
+   "id": "47943:9966",
+   "name": "ODS Flyout Menu",
+   "key": "727f73fbcc711d14174bb667b85ab857603d8b42",
+   "code": "OdsFlyoutMenu"
+  },
+  {
+   "figmaPageId": "47943:9609",
+   "page": "Flyout Menu",
+   "id": "47943:9745",
+   "name": "[Sub] ODS Flyout List Item Small",
+   "key": "d22c39fad3ef9c18ce3a90337a8eb4ae1014ac13",
+   "code": "OdsFlyoutListItemSmall"
+  },
+  {
+   "figmaPageId": "47943:9609",
+   "page": "Flyout Menu",
+   "id": "47943:9610",
+   "name": "[Sub] ODS Flyout List Item Large",
+   "key": "8f0be192ba281937faf95c431e4e5236925b7add",
+   "code": "OdsFlyoutListItemLarge"
+  },
+  {
+   "figmaPageId": "47943:9609",
+   "page": "Flyout Menu",
+   "id": "47943:9923",
+   "name": "[Sub] ODS Flyout List Container Small",
+   "key": "3da46fc5ceeca66e290a2ea9584ee49c482d9e4d",
+   "code": "OdsFlyoutListContainerSmall"
+  },
+  {
+   "figmaPageId": "47943:9609",
+   "page": "Flyout Menu",
+   "id": "47943:9880",
+   "name": "[Sub] ODS Flyout List Container Large",
+   "key": "c6cf9713c1faa1b3cc19ed73c278436dbf3b5c2e",
+   "code": "OdsFlyoutListContainerLarge"
+  },
+  {
+   "figmaPageId": "2755:57797",
+   "page": "Footer",
+   "id": "45762:2242",
+   "name": "ODS Footer",
+   "key": "6585639d1af76a365f23a64c094811fc82c39393",
+   "code": "OdsFooter"
+  },
+  {
+   "figmaPageId": "2755:57797",
+   "page": "Footer",
+   "id": "45762:2451",
+   "name": "[Sub] ODS Footer Menu Item",
+   "key": "e1362983a0821f57ff1bc8e0b7f6f04a97e88ea3",
+   "code": "OdsFooterMenuItem"
+  },
+  {
+   "figmaPageId": "2755:57797",
+   "page": "Footer",
+   "id": "45762:2208",
+   "name": "[Sub] ODS Footer Minimal",
+   "key": "22cf0937f327de4464e5796f028b28fd5a960946",
+   "code": "OdsFooterMinimal"
+  },
+  {
+   "figmaPageId": "2755:57797",
+   "page": "Footer",
+   "id": "45762:2478",
+   "name": "[Sub] ODS Extended Nav",
+   "key": "6d7676520e1746b94b0964323bd2ca5f5c6e758c",
+   "code": "OdsExtendedNav"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13740",
+   "name": "ODS Standard Global Header",
+   "key": "0f70a6dcbafaa470732cdc7267af2bb457b841ee",
+   "code": "OdsStandardGlobalHeader"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:14386",
+   "name": "ODS Slim Global Header",
+   "key": "1169185d69eeed773e50adf3fc4958963522b53b",
+   "code": "OdsSlimGlobalHeader"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:14673",
+   "name": "ODS Subtle Global Header",
+   "key": "f7245b612fcb3cba538c1a7998468b6e1596cd81",
+   "code": "OdsSubtleGlobalHeader"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:12933",
+   "name": "[Sub] ODS Mega Menu",
+   "key": "4d45356a83ee00f5222744489c737d8803138d04",
+   "code": "OdsMegaMenu"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:12973",
+   "name": "[Sub] ODS Mega Menu Header Label",
+   "key": "217f16878c39937db0052a4358d3c41903b5c999",
+   "code": "OdsMegaMenuHeaderLabel"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13005",
+   "name": "[Sub] ODS Mega Menu Subcategory Label",
+   "key": "fbc4d57098a384c4f6ab98d303583f1c0febc259",
+   "code": "OdsMegaMenuSubcategoryLabel"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13019",
+   "name": "[Sub] ODS Mega Menu Expanded List",
+   "key": "d92860bb3c704a198325972d74a2500273018b77",
+   "code": "OdsMegaMenuExpandedList"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13055",
+   "name": "[Sub] ODS Global Header Tablet + Mobile Menu",
+   "key": "874e58849b0d35ddaadb8091eaf601a2c77489f3",
+   "code": "OdsGlobalHeaderTabletMobileMenu"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13235",
+   "name": "[Sub] ODS Global Header Flyout Menu",
+   "key": "6fb6d24f892a90b8b460a9071f530ff1f6428783",
+   "code": "OdsGlobalHeaderFlyoutMenu"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13349",
+   "name": "[Sub] ODS Profile Menu List Item",
+   "key": "092527f08df9feb66e54d69fc67bc918e7e80df1",
+   "code": "OdsProfileMenuListItem"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13366",
+   "name": "[Sub] ODS Profile Menu Sub Component",
+   "key": "1a1858f33e989e11c87cd273a92b7ccdc38cc892",
+   "code": "OdsProfileMenuSubComponent"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13396",
+   "name": "[Sub] ODS Profile Menu",
+   "key": "b1d8f68e159a3ffe6395ac4331757980d202581c",
+   "code": "OdsProfileMenu"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13430",
+   "name": "[Sub] ODS Global Header Menu Button",
+   "key": "df6cbcafa3513a59bef410d94c523cb0d65e65b4",
+   "code": "OdsGlobalHeaderMenuButton"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13597",
+   "name": "[Sub] ODS Global Header Secondary Menu",
+   "key": "d6d55b1509b39f9f21d73d7572966f3d7303b955",
+   "code": "OdsGlobalHeaderSecondaryMenu"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13694",
+   "name": "[Sub] ODS Global Header Language Select",
+   "key": "1e7b005faae5dabd0edb742f3ec7bad45d245148",
+   "code": "OdsGlobalHeaderLanguageSelect"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:13713",
+   "name": "[Sub] ODS Global Header Navigation Link",
+   "key": "43cde38dfbf593006f67d33ef07982462ca4bce4",
+   "code": "OdsGlobalHeaderNavigationLink"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:14827",
+   "name": "[Sub] ODS Global Header Menu Label",
+   "key": "1a3178d7ed47bac7678ac9c714c8909ec81be214"
+  },
+  {
+   "figmaPageId": "1472:28266",
+   "page": "Global Header",
+   "id": "68546:14896",
+   "name": "[Sub] ODS Global Header Menu",
+   "key": "aa0be1d3be8014116c6f11d7accb8aaf2343c580",
+   "code": "OdsGlobalHeaderMenu"
+  },
+  {
+   "figmaPageId": "118775:17266",
+   "page": "Icon Button XSmall",
+   "id": "118775:17571",
+   "name": "ODS Icon Button XSmall",
+   "key": "be5a0796ce696190b84a23a0d21d83b24692076d",
+   "code": "OdsIconButtonXSmall"
+  },
+  {
+   "figmaPageId": "1248:7116",
+   "page": "Inline Search",
+   "id": "48282:8956",
+   "name": "ODS Inline Search",
+   "key": "dd19f3273257bc640c13d0e91a7457f2d584acdc",
+   "code": "OdsInlineSearch"
+  },
+  {
+   "figmaPageId": "118710:8176",
+   "page": "Inline Trigger",
+   "id": "118710:31669",
+   "name": "ODS Inline Trigger",
+   "key": "bf050152a2251300796183deb9dc6356ff12faa1",
+   "code": "OdsInlineTrigger"
+  },
+  {
+   "figmaPageId": "65666:1880",
+   "page": "Input Stepper",
+   "id": "65666:2033",
+   "name": "ODS Input Stepper",
+   "key": "4a32bec04c0e017f95beb4a1ecfec64b4ce5d450",
+   "code": "OdsInputStepper"
+  },
+  {
+   "figmaPageId": "440:2643",
+   "page": "Link",
+   "id": "31288:7624",
+   "name": "ODS Link",
+   "key": "f15a6ba624d88996bd703b270652828b8198ebcc",
+   "code": "OdsLink"
+  },
+  {
+   "figmaPageId": "1486:7394",
+   "page": "List",
+   "id": "19742:7876",
+   "name": "ODS List",
+   "key": "8d829fefbb25e8c58156c9d6f7a1f1196cde363a",
+   "code": "OdsList"
+  },
+  {
+   "figmaPageId": "1486:7394",
+   "page": "List",
+   "id": "18034:64263",
+   "name": "[Sub] ODS List Item",
+   "key": "475d13d406f37f165f128216d23be686bd2ebd29",
+   "code": "OdsListItem"
+  },
+  {
+   "figmaPageId": "26710:5188",
+   "page": "List Row",
+   "id": "26710:5801",
+   "name": "ODS List Row Navigation",
+   "key": "dd8ba69597b4eee44b8d9461bdc4362786775dd9",
+   "code": "OdsListRowNavigation"
+  },
+  {
+   "figmaPageId": "26710:5188",
+   "page": "List Row",
+   "id": "26710:6020",
+   "name": "ODS List Row Standard",
+   "key": "ecf1ebfddf896c381d59e6e0a3a286a30b900603",
+   "code": "OdsListRowStandard"
+  },
+  {
+   "figmaPageId": "26710:5188",
+   "page": "List Row",
+   "id": "53416:419",
+   "name": "ODS List Row Controls",
+   "key": "ef59ad8add5b04d38b9122aafd4de2180999d9d6",
+   "code": "OdsListRowControls"
+  },
+  {
+   "figmaPageId": "26710:5188",
+   "page": "List Row",
+   "id": "52958:23217",
+   "name": "[Sub] ODS Controls",
+   "key": "a8adbb2d118567cf847ddd2e54d82e8ba27444e4",
+   "code": "OdsControls"
+  },
+  {
+   "figmaPageId": "65780:10031",
+   "page": "Loading Bar",
+   "id": "65780:10032",
+   "name": "ODS Loading Bar",
+   "key": "0c3c5b92ddca183054029395476780bf6ded8979",
+   "code": "OdsLoadingBar"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:134",
+   "name": "ODS Loading Spinner",
+   "key": "54141e4db3a48e92bd2bee94152661f9f0beab5a",
+   "code": "OdsLoadingSpinner"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:234",
+   "name": "[Sub] ODS Loading Spinner Large",
+   "key": "ae88dc1cf277f539965e98aa3fa4e097a0c2469e"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:271",
+   "name": "[Sub] ODS Loading Spinner Small",
+   "key": "ba036ee636cd53bbce6a2edb41008d87b5872b49"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:308",
+   "name": "[Sub] ODS Loading Spinner XSmall",
+   "key": "3a2fe282acdd58300d0f9d70a924c10554e9e72b"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:345",
+   "name": "[Sub] ODS Loading Spinner Large",
+   "key": "07bb955ae780dfc8d59854756349e8ed757b0b73"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:382",
+   "name": "[Sub] ODS Loading Spinner Large",
+   "key": "b8b932ea04a75e0fa84ce27942d1efa39143a096"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:419",
+   "name": "[Sub] ODS Loading Spinner Small",
+   "key": "c30194ac59b9f34ed5dfb1ebc9e5e63b9494b2c9"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:456",
+   "name": "[Sub] ODS Loading Spinner Small",
+   "key": "a0b28139d3fd824b2dc0567dcfdcdb86a1c9aef5"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:493",
+   "name": "[Sub] ODS Loading Spinner XSmall",
+   "key": "bc09e99d1795a07aea1b8a1c8abad20549619b0a"
+  },
+  {
+   "figmaPageId": "1524:35895",
+   "page": "Loading Spinner",
+   "id": "79372:530",
+   "name": "[Sub] ODS Loading Spinner XSmall",
+   "key": "fcae7623a58ee222d788ab71abbfefcecd206dad"
+  },
+  {
+   "figmaPageId": "957:13559",
+   "page": "Logo",
+   "id": "4329:62896",
+   "name": "ODS Logo",
+   "key": "7be05b9253f1a08e3c6a92c6b553af0be3f683a2",
+   "code": "OdsLogo"
+  },
+  {
+   "figmaPageId": "60728:14622",
+   "page": "Non-modal Dialog",
+   "id": "60728:15340",
+   "name": "ODS Non-modal Dialog",
+   "key": "3456448458d70921cf97bace97985ed5361fd44e",
+   "code": "OdsNonModalDialog"
+  },
+  {
+   "figmaPageId": "1387:12594",
+   "page": "Pagination",
+   "id": "15761:3754",
+   "name": "ODS Pagination",
+   "key": "c6b7384b6745f3436074ecb5203d15f0a9a22a41",
+   "code": "OdsPagination"
+  },
+  {
+   "figmaPageId": "1387:12594",
+   "page": "Pagination",
+   "id": "21920:37577",
+   "name": "ODS Pagination Table",
+   "key": "c51b18686ab9813360db2a782ef6c43794394de7",
+   "code": "OdsPaginationTable"
+  },
+  {
+   "figmaPageId": "1387:12594",
+   "page": "Pagination",
+   "id": "21920:38818",
+   "name": "ODS Pagination Compressed",
+   "key": "3ffc2833b510f2c0bfc8f4cf665b809f6712ca0d",
+   "code": "OdsPaginationCompressed"
+  },
+  {
+   "figmaPageId": "1387:12594",
+   "page": "Pagination",
+   "id": "15662:6800",
+   "name": "[Sub] ODS Page Number",
+   "key": "5c599c8ccccc81012ed3d84c5587f3c17f795d33",
+   "code": "OdsPageNumber"
+  },
+  {
+   "figmaPageId": "1387:12594",
+   "page": "Pagination",
+   "id": "27269:61776",
+   "name": "[Sub] ODS Pagination Item Dropdown",
+   "key": "12793388d773066bad208ed018e0e3668a709771",
+   "code": "OdsPaginationItemDropdown"
+  },
+  {
+   "figmaPageId": "1387:12594",
+   "page": "Pagination",
+   "id": "21621:12049",
+   "name": "[Sub] ODS Pagination Item Flyout",
+   "key": "2ee539ef99e56e3ec7c97b1ddda0f2079a8ee041",
+   "code": "OdsPaginationItemFlyout"
+  },
+  {
+   "figmaPageId": "27245:5677",
+   "page": "Popover",
+   "id": "47894:6398",
+   "name": "ODS Popover",
+   "key": "2d544071dd4c6fdbbc5c62fad423a8eb4d742a51",
+   "code": "OdsPopover"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "48002:2617",
+   "name": "[Pref Cont] ODS Card Content Basic",
+   "key": "e178143bde4e579dc535d4d3af4403b7da219c48",
+   "code": "OdsCardContentBasic"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "48002:2632",
+   "name": "[Pref Cont] ODS Dialog Preferred Content",
+   "key": "112a8f03941c217dd6ae2a4595b62afff8f037d6",
+   "code": "OdsDialogPreferredContent"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "18322:9665",
+   "name": "[Pref Cont] ODS Text Body",
+   "key": "5a414e43b0191ef0abdbd07a1ff90701427404c0",
+   "code": "OdsTextBody"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "19467:11217",
+   "name": "[Pref Cont] ODS Dialog & Sheet Preferred Actions",
+   "key": "c74e050866fe35d4efe274fb32944cd0e86bd18b",
+   "code": "OdsDialogSheetPreferredActions"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "48021:2807",
+   "name": "[Pref Cont] ODS Sheet Title Label",
+   "key": "7d3c0febcf9e88b2b09c5cfa9629b47d9b1b13dc",
+   "code": "OdsSheetTitleLabel"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "37767:8987",
+   "name": "[Pref Cont] ODS Group Of Tags",
+   "key": "05fff08680187d42ccb9e4ba47a0b54e70d09d82",
+   "code": "OdsGroupOfTags"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "20439:1906",
+   "name": "[Pref Cont] ODS Content Label",
+   "key": "1ee38da5afc71a02440e17bdcd0474b953a58b58",
+   "code": "OdsContentLabel"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "52940:6403",
+   "name": "[Pref Cont] ODS Cards Preferred Actions",
+   "key": "ea7466367005651a71671d44e72d5994bcc7f526",
+   "code": "OdsCardsPreferredActions"
+  },
+  {
+   "figmaPageId": "48002:2213",
+   "page": "Preferred Content",
+   "id": "52946:8031",
+   "name": "[Pref Cont] ODS Card Anchored Image Preferred Content",
+   "key": "bdde046c2947f9b4b2571f1197ec10d67ff064ef",
+   "code": "OdsCardAnchoredImagePreferredContent"
+  },
+  {
+   "figmaPageId": "1162:6647",
+   "page": "Progress Bar",
+   "id": "7527:3604",
+   "name": "ODS Progress Bar",
+   "key": "461fa88f255744e3df636385fb8caa7c255ac86f",
+   "code": "OdsProgressBar"
+  },
+  {
+   "figmaPageId": "1162:6647",
+   "page": "Progress Bar",
+   "id": "9493:195079",
+   "name": "[Sub] ODS Data Progress Track",
+   "key": "c93aab5d390ec89673c6f5b4282bee6a37abe0a3",
+   "code": "OdsDataProgressTrack"
+  },
+  {
+   "figmaPageId": "52942:568",
+   "page": "Progress Stepper",
+   "id": "83657:4449",
+   "name": "ODS Progress Stepper",
+   "key": "041cea819172ffdb807c5ed14680985ef0458b92",
+   "code": "OdsProgressStepper"
+  },
+  {
+   "figmaPageId": "52942:568",
+   "page": "Progress Stepper",
+   "id": "83657:4478",
+   "name": "[Sub] ODS Progress Stepper Item",
+   "key": "93d1fa7489919d5a09e339a7617817b8579d2b5e",
+   "code": "OdsProgressStepperItem"
+  },
+  {
+   "figmaPageId": "1:16",
+   "page": "Radio Button",
+   "id": "65727:6100",
+   "name": "ODS Radio Button",
+   "key": "b2fea3a844659f67942460245ebfcb37dd7b1c1c"
+  },
+  {
+   "figmaPageId": "1:16",
+   "page": "Radio Button",
+   "id": "65727:6421",
+   "name": "ODS Radio Icon",
+   "key": "385f5dd2a7afd70de9eb6e8f991577905e53b1c2"
+  },
+  {
+   "figmaPageId": "47890:9384",
+   "page": "Radio Group",
+   "id": "47890:9815",
+   "name": "ODS Radio Group",
+   "key": "d7e4ec01f109c8b8944a740d373c6593e4df75da",
+   "code": "OdsRadioGroup"
+  },
+  {
+   "figmaPageId": "1845:3198",
+   "page": "Rating Stars",
+   "id": "17568:19467",
+   "name": "ODS Rating Stars Interactive",
+   "key": "d60db8d0749ebe779e85a828d1522d3aa6a311d3",
+   "code": "OdsRatingStarsInteractive"
+  },
+  {
+   "figmaPageId": "1845:3198",
+   "page": "Rating Stars",
+   "id": "18836:11566",
+   "name": "ODS Rating Stars Static",
+   "key": "7d69ec53443053af004e5f1f0aea0585e5c6e960",
+   "code": "OdsRatingStarsStatic"
+  },
+  {
+   "figmaPageId": "1845:3198",
+   "page": "Rating Stars",
+   "id": "5650:57129",
+   "name": "[Sub] ODS Star List Item",
+   "key": "7ede7c68b71dd55be434a0a27967a9104f75fd0b",
+   "code": "OdsStarListItem"
+  },
+  {
+   "figmaPageId": "60635:5856",
+   "page": "Search",
+   "id": "60635:6420",
+   "name": "ODS Search",
+   "key": "c619664f003728c76ada8e0a468f9debadcc4df3",
+   "code": "OdsSearch"
+  },
+  {
+   "figmaPageId": "60635:5856",
+   "page": "Search",
+   "id": "60635:6315",
+   "name": "[Sub] ODS Search Result List L-XXL",
+   "key": "f092fcb9447c77d944a18b9a0ddc71fa1ab2637e",
+   "code": "OdsSearchResultListLXxl",
+   "caseDiff": true
+  },
+  {
+   "figmaPageId": "60635:5856",
+   "page": "Search",
+   "id": "60635:6340",
+   "name": "[Sub] ODS Search Result List S-M",
+   "key": "e9aeaa4301bdd214841f55f6ae8192a795abc44d",
+   "code": "OdsSearchResultListSM"
+  },
+  {
+   "figmaPageId": "60635:5856",
+   "page": "Search",
+   "id": "60635:6365",
+   "name": "[Sub] ODS Result Item Large",
+   "key": "c12690eeb044b72f52e19a34d99292421b3ae36c",
+   "code": "OdsResultItemLarge"
+  },
+  {
+   "figmaPageId": "60635:5856",
+   "page": "Search",
+   "id": "60635:6460",
+   "name": "[Sub] ODS Result Item Small",
+   "key": "0d51bf5175269f33f38378ce10a5e069250466cc",
+   "code": "OdsResultItemSmall"
+  },
+  {
+   "figmaPageId": "26834:128151",
+   "page": "Segmented Button",
+   "id": "79543:1114",
+   "name": "ODS Segmented Button",
+   "key": "926d4d5b88c649155b5fe2817ad009d3d3a5972c",
+   "code": "OdsSegmentedButton"
+  },
+  {
+   "figmaPageId": "26834:128151",
+   "page": "Segmented Button",
+   "id": "79543:1307",
+   "name": "[Sub] ODS Segments Large",
+   "key": "1fe4487be3b690a22b2d4b7b1196d8fc2e963646",
+   "code": "OdsSegmentsLarge"
+  },
+  {
+   "figmaPageId": "26834:128151",
+   "page": "Segmented Button",
+   "id": "79543:1392",
+   "name": "[Sub] ODS Segments Large Secondary",
+   "key": "e7d0f3caa5c73700ac177eaa6e8c9926f0b90ea6",
+   "code": "OdsSegmentsLargeSecondary"
+  },
+  {
+   "figmaPageId": "26834:128151",
+   "page": "Segmented Button",
+   "id": "79543:1477",
+   "name": "[Sub] ODS Segments Small",
+   "key": "33192795afec11fc91d57e2b2046ad85dc79ee9f",
+   "code": "OdsSegmentsSmall"
+  },
+  {
+   "figmaPageId": "26834:128151",
+   "page": "Segmented Button",
+   "id": "79543:1562",
+   "name": "[Sub] ODS Segments Small Secondary",
+   "key": "1e0046cf978bb6227b752376428a37b3a4293742",
+   "code": "OdsSegmentsSmallSecondary"
+  },
+  {
+   "figmaPageId": "2829:10148",
+   "page": "Sheet",
+   "id": "108385:2538",
+   "name": "ODS Sheet Image",
+   "key": "a1b8481211554b59b494dcb70ecc4f837547e551",
+   "code": "OdsSheetImage"
+  },
+  {
+   "figmaPageId": "2829:10148",
+   "page": "Sheet",
+   "id": "108385:2599",
+   "name": "ODS Sheet",
+   "key": "ee33025372b0f9a1bafa8c37e8f6d4f38607a512",
+   "code": "OdsSheet"
+  },
+  {
+   "figmaPageId": "2829:10148",
+   "page": "Sheet",
+   "id": "108385:2644",
+   "name": "[Sub] ODS Sheet Header Image",
+   "key": "1053421637630c2ee0ac36c5a536f32109c7c15a",
+   "code": "OdsSheetHeaderImage"
+  },
+  {
+   "figmaPageId": "65780:2030",
+   "page": "Side Navigation",
+   "id": "108163:8403",
+   "name": "ODS Side Navigation",
+   "key": "79023d46a7cdde955d0aebe6ea70edfb661eee1e",
+   "code": "OdsSideNavigation"
+  },
+  {
+   "figmaPageId": "65780:2030",
+   "page": "Side Navigation",
+   "id": "108163:8529",
+   "name": "[Sub] ODS Side Navigation Item",
+   "key": "4e50bca07e674b78ce1fe35ae1c4c52811636161",
+   "code": "OdsSideNavigationItem"
+  },
+  {
+   "figmaPageId": "65780:2030",
+   "page": "Side Navigation",
+   "id": "108163:9604",
+   "name": "[Sub] ODS Side Navigation Subitem",
+   "key": "e44cf9f5e2ecd5dc134e20f1adec92fb4b22578b",
+   "code": "OdsSideNavigationSubitem"
+  },
+  {
+   "figmaPageId": "47890:8382",
+   "page": "Skeleton Loading",
+   "id": "47890:8417",
+   "name": "ODS Skeleton",
+   "key": "816c556d6bda54cd613f16cf8dbbd9a71aab3d4f",
+   "code": "OdsSkeleton"
+  },
+  {
+   "figmaPageId": "1357:2234",
+   "page": "Slider",
+   "id": "47890:8701",
+   "name": "ODS Slider",
+   "key": "8014a83f1c15422655786cdb260156b9a2f82871",
+   "code": "OdsSlider"
+  },
+  {
+   "figmaPageId": "1357:2234",
+   "page": "Slider",
+   "id": "47890:8694",
+   "name": "[Sub] ODS Slider Thumb",
+   "key": "6f724db68d78ce79112bd7dd9dec98b6662f83e3",
+   "code": "OdsSliderThumb"
+  },
+  {
+   "figmaPageId": "1357:2234",
+   "page": "Slider",
+   "id": "47890:8786",
+   "name": "[Sub] ODS Slider Input Field",
+   "key": "1f0884564b6d126a8a8178e5398235ac97345a76"
+  },
+  {
+   "figmaPageId": "1357:2234",
+   "page": "Slider",
+   "id": "47890:8758",
+   "name": "[Sub] ODS Slider Input Field Group",
+   "key": "5ec0e127a1a60b973549c9e1cd493435b610421a",
+   "code": "OdsSliderInputFieldGroup"
+  },
+  {
+   "figmaPageId": "19181:47941",
+   "page": "Sparkline",
+   "id": "52946:7568",
+   "name": "ODS Sparkline",
+   "key": "4f33a896f40088786a6baeded2c971f52dd7bba9",
+   "code": "OdsSparkline"
+  },
+  {
+   "figmaPageId": "4746:18626",
+   "page": "Support Message",
+   "id": "6220:150582",
+   "name": "ODS Support Message",
+   "key": "d6ca356822b39aebbac86767ffd4661c97a46609",
+   "code": "OdsSupportMessage"
+  },
+  {
+   "figmaPageId": "612:743",
+   "page": "Switch",
+   "id": "83682:1905",
+   "name": "ODS Switch",
+   "key": "6159d5c2bc4dcf71cf0c9d8b35e0026ed9f20c80"
+  },
+  {
+   "figmaPageId": "612:743",
+   "page": "Switch",
+   "id": "83682:2045",
+   "name": "ODS Switch Icon",
+   "key": "cf250108c228fa72df1bc6874a1bff1bf90656fd"
+  },
+  {
+   "figmaPageId": "2635:84518",
+   "page": "Table",
+   "id": "65727:3411",
+   "name": "ODS Table - Detach Template",
+   "key": "9feeb01fc2996bf5d8dbac94a4da4b5c8e0c627b"
+  },
+  {
+   "figmaPageId": "2635:84518",
+   "page": "Table",
+   "id": "65727:3536",
+   "name": "[Sub] ODS Table Head Cell",
+   "key": "2b689876d990bfba0d2966a38b5b8f9f1a1cc6d8",
+   "code": "OdsTableHeadCell"
+  },
+  {
+   "figmaPageId": "2635:84518",
+   "page": "Table",
+   "id": "65727:3673",
+   "name": "[Sub] ODS Table Row Cell",
+   "key": "115b2dfa34ae4f0254452fa408e07152a13b6942",
+   "code": "OdsTableRowCell"
+  },
+  {
+   "figmaPageId": "1058:1804",
+   "page": "Tabs",
+   "id": "65778:11040",
+   "name": "ODS Tabs",
+   "key": "5d94e0725a28c7f4377ef3e2a2938c41d955c7dd",
+   "code": "OdsTabs"
+  },
+  {
+   "figmaPageId": "1058:1804",
+   "page": "Tabs",
+   "id": "65778:10814",
+   "name": "[Sub] ODS Tab Element Large",
+   "key": "0ef9c286436097cbb50e95d9fa6ae1925cdb9c58"
+  },
+  {
+   "figmaPageId": "1058:1804",
+   "page": "Tabs",
+   "id": "65778:10927",
+   "name": "[Sub] ODS Tab Element Small",
+   "key": "4f3be29c8bfe816ef096aec6eabb6df33802e56d"
+  },
+  {
+   "figmaPageId": "1058:1804",
+   "page": "Tabs",
+   "id": "65778:11233",
+   "name": "[Sub] ODS Navigation Button Large",
+   "key": "c4f3cc5bc401fce7ed3824558540f90e9b7c4774"
+  },
+  {
+   "figmaPageId": "1058:1804",
+   "page": "Tabs",
+   "id": "65778:11240",
+   "name": "[Sub] ODS Navigation Button Small",
+   "key": "87c6ba13e3dad43adf3c241174729502cecb892b"
+  },
+  {
+   "figmaPageId": "1124:15438",
+   "page": "Tags",
+   "id": "52942:2151",
+   "name": "ODS Tag Dismissible",
+   "key": "32a0b58b1f362bad7c8f2ea1048fe6db58f3688e",
+   "code": "OdsTagDismissible"
+  },
+  {
+   "figmaPageId": "1124:15438",
+   "page": "Tags",
+   "id": "60620:11610",
+   "name": "ODS Tag Static",
+   "key": "f4f5ad72c3c7eafb3e7ea7513cc831b7a4218867",
+   "code": "OdsTagStatic"
+  },
+  {
+   "figmaPageId": "796:3123",
+   "page": "Text Area",
+   "id": "47892:5553",
+   "name": "ODS Text Area",
+   "key": "1f4b644194bac57e180b6e6b3d04ab9f1e3035ce",
+   "code": "OdsTextArea"
+  },
+  {
+   "figmaPageId": "353:11917",
+   "page": "Text Field",
+   "id": "83664:4967",
+   "name": "ODS Text Field",
+   "key": "e1f3ec5950771c6e11bb4a37a400e2091d4528fb",
+   "code": "OdsTextField"
+  },
+  {
+   "figmaPageId": "353:11917",
+   "page": "Text Field",
+   "id": "83664:7010",
+   "name": "[Sub] ODS Text Field Icon Large",
+   "key": "7617c96d0211bb20d463a8b233bee7a48d72ba30",
+   "code": "OdsTextFieldIconLarge"
+  },
+  {
+   "figmaPageId": "353:11917",
+   "page": "Text Field",
+   "id": "83664:7015",
+   "name": "[Sub] ODS Text Field Icon Small",
+   "key": "c28da11aee10685dda82d54208ede0fcf74ccb11",
+   "code": "OdsTextFieldIconSmall"
+  },
+  {
+   "figmaPageId": "118775:18829",
+   "page": "Timeline",
+   "id": "118775:21221",
+   "name": "ODS Timeline",
+   "key": "da619e1d6f9aa895a95b7409a8c58ef469d9bb5d",
+   "code": "OdsTimeline"
+  },
+  {
+   "figmaPageId": "118775:18829",
+   "page": "Timeline",
+   "id": "118775:21137",
+   "name": "[Sub] ODS Timeline Indicator",
+   "key": "773ffb1c52977ddef219059b798ceab9f5c25406",
+   "code": "OdsTimelineIndicator"
+  },
+  {
+   "figmaPageId": "118775:18829",
+   "page": "Timeline",
+   "id": "118775:21176",
+   "name": "[Sub] ODS Timeline Content",
+   "key": "2b36eede22c0211c7567c81e0f2d34323a1186b4",
+   "code": "OdsTimelineContent"
+  },
+  {
+   "figmaPageId": "60470:11557",
+   "page": "Time Picker",
+   "id": "60484:5486",
+   "name": "ODS Time Picker",
+   "key": "4ac3d63c5d69f3f22c9b5557ddef704947647f7b",
+   "code": "OdsTimePicker"
+  },
+  {
+   "figmaPageId": "60470:11557",
+   "page": "Time Picker",
+   "id": "60484:5368",
+   "name": "[Sub] ODS Time Picker Flyout Large",
+   "key": "1c4ac1a08f2c3b2bb1103b163dc08e788c3253cc",
+   "code": "OdsTimePickerFlyoutLarge"
+  },
+  {
+   "figmaPageId": "60470:11557",
+   "page": "Time Picker",
+   "id": "60484:5389",
+   "name": "[Sub] ODS Time Picker Flyout Small",
+   "key": "9c25e876566db973a56934ddd8934072351c1bbf",
+   "code": "OdsTimePickerFlyoutSmall"
+  },
+  {
+   "figmaPageId": "60470:11557",
+   "page": "Time Picker",
+   "id": "60484:5505",
+   "name": "[Sub] ODS Time Picker Input Field Large",
+   "key": "0274bdbf1ff00841f1785abd2b40e959715ded5b",
+   "code": "OdsTimePickerInputFieldLarge"
+  },
+  {
+   "figmaPageId": "60470:11557",
+   "page": "Time Picker",
+   "id": "60484:5765",
+   "name": "[Sub] ODS Time Picker Input Field Small",
+   "key": "994399cbbcae84a7a32ae08c350678e35966aa92",
+   "code": "OdsTimePickerInputFieldSmall"
+  },
+  {
+   "figmaPageId": "2825:45613",
+   "page": "Tooltip",
+   "id": "2828:3577",
+   "name": "ODS Tooltip",
+   "key": "b5d32a5d2da0e02ab89a7371436093d0cabcf3b6",
+   "code": "OdsTooltip"
+  },
+  {
+   "figmaPageId": "70144:8585",
+   "page": "Video Player",
+   "id": "70144:8649",
+   "name": "ODS Video Player",
+   "key": "a04ba0a33453b1492dc5680ed5568a0185fb1094",
+   "code": "OdsVideoPlayer"
+  }
+ ]
+}
