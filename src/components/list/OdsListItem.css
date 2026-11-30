@@ -1,0 +1,25 @@
+/* [Sub] ODS List Item – values taken 1:1 from the Figma bindings */
+.ods-list-item { display: block; margin: 0; padding: 0; }
+.ods-list-item__row { display: flex; align-items: flex-start; gap: var(--ods-spacing-component-3); padding-block: var(--ods-spacing-component-1); }
+.ods-list-item__marker { display: flex; flex: none; align-items: center; justify-content: center; min-width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); color: var(--ods-colours-basic-text); }
+.ods-list-item--number > .ods-list-item__row .ods-list-item__marker { justify-content: flex-end; }
+.ods-list-item__dot { width: var(--ods-sizing-component-6); height: var(--ods-sizing-component-6); box-sizing: border-box; border-radius: var(--ods-radius-full); }
+/* Figma inner circle is 6px (no token): 12px box scaled to 50% */
+.ods-list-item__dot { transform: scale(0.5); }
+.ods-list-item--bulletpoint > .ods-list-item__row .ods-list-item__dot { background: var(--ods-colours-basic-text); }
+.ods-list-item--outline-bullet > .ods-list-item__row .ods-list-item__dot { border: var(--ods-strokes-2) solid var(--ods-colours-basic-stroke); }
+.ods-list-item__label, .ods-list-item__number {
+  flex: 1 1 auto; min-width: 0; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-regular-font-family), sans-serif; font-size: var(--ods-typography-body-m-regular-size);
+  font-weight: var(--ods-typography-body-m-regular-weight); line-height: var(--ods-typography-body-m-regular-line-height); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing);
+}
+.ods-list-item__number { flex: none; text-align: right; }
+.ods-list-item__label--link {
+  text-decoration: underline;
+  font-family: var(--ods-typography-link-m-regular-font-family), sans-serif; font-size: var(--ods-typography-link-m-regular-size);
+  font-weight: var(--ods-typography-link-m-regular-weight); line-height: var(--ods-typography-link-m-regular-line-height); letter-spacing: var(--ods-typography-link-m-regular-letter-spacing);
+}
+.ods-list-item__label--link:hover { color: var(--ods-colours-interaction-states-hover-text-hover); }
+.ods-list-item__label--link:active { color: var(--ods-colours-interaction-states-pressed-text-pressed); }
+.ods-list-item__label--link:visited { color: var(--ods-colours-interaction-states-visited-text-visited); }
+.ods-list-item__label--link:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-1); border-radius: var(--ods-radius-extra-small); }
