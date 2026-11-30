@@ -1,0 +1,21 @@
+/* ODS Card Feature ([Legacy]) – values from the Figma bindings (79454:25562) */
+.ods-card-feature { box-sizing: border-box; display: flex; flex-direction: row; justify-content: space-between; min-width: var(--ods-columns-3-columns); color: var(--ods-colours-basic-text); }
+.ods-card-feature__image {
+  position: relative; flex: none; display: flex; align-items: center; justify-content: center; overflow: hidden;
+  width: var(--ods-dimension-24); height: var(--ods-dimension-24);
+  border-radius: var(--ods-radius-medium) 0 0 var(--ods-radius-medium); background: var(--ods-colours-basic-background-subtle);
+}
+.ods-card-feature__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ods-card-feature__content {
+  box-sizing: border-box; display: flex; flex-direction: row; align-items: center; flex: 1 1 auto; min-width: 0;
+  gap: var(--ods-spacing-component-5);
+  padding: var(--ods-spacing-component-7) var(--ods-spacing-component-7) var(--ods-spacing-component-7) var(--ods-spacing-component-5);
+  border-radius: 0 var(--ods-radius-medium) var(--ods-radius-medium) 0; background: var(--ods-colours-basic-background);
+}
+.ods-card-feature__slot { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.ods-card-feature__pref { display: flex; flex-direction: column; gap: var(--ods-spacing-component-2); }
+.ods-card-feature__name, .ods-card-feature__price {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-card-feature__price { color: var(--ods-colours-basic-text-recessive); }
