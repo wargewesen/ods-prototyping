@@ -1,0 +1,36 @@
+/* ODS AI Prompt – values taken 1:1 from the Figma bindings */
+.ods-ai-prompt {
+  position: relative; display: inline-flex; align-items: center; gap: var(--ods-spacing-component-4); box-sizing: border-box;
+  min-width: var(--ods-sizing-component-14); min-height: var(--ods-sizing-component-14);
+  margin: 0; border: 0; background: none; cursor: pointer; text-align: left; color: var(--ods-colours-basic-text);
+  padding: var(--ods-spacing-component-4) var(--ods-spacing-component-6) var(--ods-spacing-component-4) var(--ods-spacing-component-7);
+  border-radius: var(--ods-radius-small);
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.ods-ai-prompt--fill { display: flex; width: 100%; }
+.ods-ai-prompt:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-2); }
+.ods-ai-prompt__bg { position: absolute; inset: 0; box-sizing: border-box; border-radius: var(--ods-radius-small); pointer-events: none; }
+.ods-ai-prompt__container, .ods-ai-prompt__texts, .ods-ai-prompt__right-icon { position: relative; }
+.ods-ai-prompt__container { display: flex; flex-direction: column; align-items: flex-start; gap: var(--ods-spacing-component-3); flex: 1 1 auto; min-width: 0; }
+.ods-ai-prompt--left-icon-text .ods-ai-prompt__container { flex-direction: row; align-items: center; }
+.ods-ai-prompt__texts { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); flex: 1 1 auto; min-width: 0; }
+.ods-ai-prompt--text-only .ods-ai-prompt__texts { gap: 0; }
+.ods-ai-prompt__icon { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); color: var(--ods-colours-basic-text); }
+.ods-ai-prompt__title {
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-ai-prompt__description {
+  font-family: var(--ods-typography-microcopy-regular-font-family), sans-serif;
+  font-size: var(--ods-typography-microcopy-regular-size); font-weight: var(--ods-typography-microcopy-regular-weight);
+  line-height: var(--ods-typography-microcopy-regular-line-height); letter-spacing: var(--ods-typography-microcopy-regular-letter-spacing);
+}
+/* Variant=Filled */
+.ods-ai-prompt--filled .ods-ai-prompt__bg { background: var(--ods-colours-basic-background-subtle); }
+/* Variant=Outline */
+.ods-ai-prompt--outline .ods-ai-prompt__bg { border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke); }
+/* State=Hovered – the background grows by 1px on each side (Figma) */
+.ods-ai-prompt:hover .ods-ai-prompt__bg { inset: calc(-1 * var(--ods-sizing-component-1)); background: var(--ods-colours-interaction-states-hover-background-subtle-hover); }
+/* State=Pressed */
+.ods-ai-prompt:active .ods-ai-prompt__bg { inset: 0; background: var(--ods-colours-interaction-states-pressed-background-subtle-pressed); }
