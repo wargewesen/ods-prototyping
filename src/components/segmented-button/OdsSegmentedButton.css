@@ -1,0 +1,8 @@
+/* ODS Segmented Button – values taken 1:1 from the Figma bindings */
+.ods-segmented-button {
+  display: inline-flex; align-items: center; box-sizing: border-box; gap: var(--ods-spacing-component-2);
+  border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-background-subtle);
+}
+.ods-segmented-button--large { padding: var(--ods-spacing-component-2); }
+.ods-segmented-button--small { padding: 0 var(--ods-spacing-component-2); }
+.ods-segmented-button--fill { display: flex; width: 100%; }

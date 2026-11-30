@@ -1,0 +1,54 @@
+/* ODS Segments (Large / Small, Primary / Secondary) – values taken 1:1 from the Figma bindings */
+.ods-segment {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; flex: none;
+  margin: 0; padding: 0; border: 0; background: none; cursor: pointer; border-radius: var(--ods-radius-full);
+  color: var(--ods-colours-basic-text);
+  -webkit-tap-highlight-color: transparent;
+}
+.ods-segment:focus-visible { outline: none; }
+.ods-segment:disabled { cursor: default; }
+.ods-segment__content {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; flex: 1 1 auto;
+  gap: var(--ods-spacing-component-1); padding-inline: var(--ods-spacing-component-3);
+  border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-background-subtle);
+}
+.ods-segment:focus-visible .ods-segment__content { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
+.ods-segment__label { white-space: nowrap; text-align: center; }
+.ods-segment--fill { flex: 1 1 0; min-width: 0; }
+
+/* Size=Large: 56px segment, Body M Bold */
+.ods-segment--large { min-width: var(--ods-dimension-14); min-height: var(--ods-dimension-14); }
+.ods-segment--large .ods-segment__content { min-width: var(--ods-dimension-14); min-height: var(--ods-dimension-14); }
+.ods-segment--large .ods-segment__label {
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+/* Size=Small: 48px tappable area around a 40px segment, Body S Bold */
+.ods-segment--small { min-width: var(--ods-sizing-minimum-tappable-area); min-height: var(--ods-sizing-minimum-tappable-area); }
+.ods-segment--small .ods-segment__content { min-height: var(--ods-sizing-component-13); }
+.ods-segment--small .ods-segment__label {
+  font-family: var(--ods-typography-body-s-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-s-bold-size); font-weight: var(--ods-typography-body-s-bold-weight);
+  line-height: var(--ods-typography-body-s-bold-line-height); letter-spacing: var(--ods-typography-body-s-bold-letter-spacing);
+}
+
+/* Unselected (both types) */
+.ods-segment:hover:not(:disabled) .ods-segment__content { background: var(--ods-colours-interaction-states-hover-background-subtle-hover); }
+.ods-segment:active:not(:disabled) .ods-segment__content { background: var(--ods-colours-interaction-states-pressed-background-subtle-pressed); }
+.ods-segment:disabled { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-segment:disabled .ods-segment__content { background: var(--ods-colours-interaction-states-disabled-background-disabled); }
+
+/* Selected, Type=Primary */
+.ods-segment--primary.ods-segment--selected { color: var(--ods-colours-basic-text-on-accent); }
+.ods-segment--primary.ods-segment--selected .ods-segment__content { background: var(--ods-colours-basic-accent); }
+.ods-segment--primary.ods-segment--selected:hover:not(:disabled) .ods-segment__content { background: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-segment--primary.ods-segment--selected:active:not(:disabled) .ods-segment__content { background: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-segment--primary.ods-segment--selected:disabled { color: var(--ods-colours-interaction-states-disabled-text-on-accent-disabled); }
+/* Selected, Type=Secondary */
+.ods-segment--secondary.ods-segment--selected { color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-segment--secondary.ods-segment--selected .ods-segment__content { background: var(--ods-colours-basic-accent-secondary); }
+.ods-segment--secondary.ods-segment--selected:hover:not(:disabled) .ods-segment__content { background: var(--ods-colours-interaction-states-hover-accent-secondary-hover); }
+.ods-segment--secondary.ods-segment--selected:active:not(:disabled) .ods-segment__content { background: var(--ods-colours-interaction-states-pressed-accent-secondary-pressed); }
+.ods-segment--secondary.ods-segment--selected:disabled { color: var(--ods-colours-interaction-states-disabled-text-on-accent-secondary-disabled); }
+.ods-segment--selected:disabled .ods-segment__content { background: var(--ods-colours-interaction-states-disabled-accent-disabled); }
