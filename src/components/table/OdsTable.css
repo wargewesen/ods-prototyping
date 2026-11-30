@@ -1,0 +1,14 @@
+/* ODS Table – values taken 1:1 from the Figma bindings */
+.ods-table { box-sizing: border-box; width: 100%; overflow: hidden; border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke); border-radius: var(--ods-radius-medium); background: var(--ods-colours-basic-background); }
+.ods-table__scroll { overflow-x: auto; }
+.ods-table__table { width: 100%; table-layout: fixed; border-collapse: collapse; border-spacing: 0; }
+.ods-table__caption { position: absolute; width: var(--ods-sizing-component-1); height: var(--ods-sizing-component-1); overflow: hidden; clip-path: inset(50%); }
+.ods-table__head { border-bottom: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+.ods-table__row { background: var(--ods-colours-basic-background); border-bottom: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+.ods-table__check { box-sizing: border-box; width: var(--ods-sizing-minimum-tappable-area); padding: 0 var(--ods-spacing-component-4); vertical-align: middle; }
+.ods-table__check--head { background: var(--ods-colours-basic-background-subtle); }
+.ods-table__narrow { width: var(--ods-sizing-minimum-tappable-area); }
+.ods-table__narrow .ods-table-head-cell__inner { padding: 0; }
+.ods-table__dropdown { padding: 0; vertical-align: middle; }
+.ods-table__details > td { padding: var(--ods-spacing-component-4); color: var(--ods-colours-basic-text-recessive); }
+.ods-table__footer { padding: var(--ods-spacing-component-3) var(--ods-spacing-component-2); background: var(--ods-colours-basic-background-subtle); }

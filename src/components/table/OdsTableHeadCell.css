@@ -1,0 +1,20 @@
+/* [Sub] ODS Table Head Cell – values taken 1:1 from the Figma bindings */
+.ods-table-head-cell { padding: 0; height: var(--ods-sizing-minimum-tappable-area); min-width: var(--ods-sizing-minimum-tappable-area); background: var(--ods-colours-basic-background-subtle); vertical-align: middle; font-weight: inherit; }
+.ods-table-head-cell__inner {
+  display: flex; align-items: center; gap: var(--ods-spacing-component-3); box-sizing: border-box;
+  width: 100%; min-height: var(--ods-sizing-minimum-tappable-area); margin: 0; padding: 0 var(--ods-spacing-component-4);
+  border: 0; background: none; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+  text-align: start;
+}
+.ods-table-head-cell--right .ods-table-head-cell__inner { flex-direction: row-reverse; text-align: end; }
+.ods-table-head-cell__label { white-space: nowrap; }
+.ods-table-head-cell--unsorted .ods-table-head-cell__sort { color: var(--ods-colours-shades-neutral-shades-500); }
+.ods-table-head-cell--sortable .ods-table-head-cell__inner { cursor: pointer; outline: none; }
+.ods-table-head-cell--sortable:hover { background: var(--ods-colours-interaction-states-hover-background-subtle-hover); }
+.ods-table-head-cell--sortable:hover .ods-table-head-cell__inner { color: var(--ods-colours-interaction-states-hover-text-hover); }
+.ods-table-head-cell--sortable:active { background: var(--ods-colours-interaction-states-pressed-background-subtle-pressed); }
+.ods-table-head-cell--sortable:active .ods-table-head-cell__inner { color: var(--ods-colours-interaction-states-pressed-text-pressed); }
+/* Figma ring sits 6px outside the cell; drawn inset here because the table clips its rounded corners */
+.ods-table-head-cell__inner:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: calc(-1 * var(--ods-strokes-2)); border-radius: var(--ods-radius-extra-small); }

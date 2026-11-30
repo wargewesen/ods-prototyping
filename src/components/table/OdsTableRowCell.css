@@ -1,0 +1,15 @@
+/* [Sub] ODS Table Row Cell – values taken 1:1 from the Figma bindings */
+.ods-table-row-cell { padding: 0; vertical-align: middle; }
+.ods-table-row-cell__inner { display: flex; align-items: center; box-sizing: border-box; min-height: var(--ods-sizing-minimum-tappable-area); padding: 0 var(--ods-spacing-component-4); }
+.ods-table-row-cell--right .ods-table-row-cell__inner { justify-content: flex-end; text-align: end; }
+.ods-table-row-cell--label .ods-table-row-cell__inner { padding: var(--ods-spacing-component-4); }
+.ods-table-row-cell--tags .ods-table-row-cell__inner { gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-3) var(--ods-spacing-component-4); }
+.ods-table-row-cell--progress .ods-table-row-cell__inner { padding-block: var(--ods-spacing-component-4); }
+.ods-table-row-cell--action .ods-table-row-cell__inner,
+.ods-table-row-cell--menu .ods-table-row-cell__inner { padding: 0; }
+.ods-table-row-cell--menu.ods-table-row-cell--right .ods-table-row-cell__inner { justify-content: flex-end; }
+.ods-table-row-cell__label {
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
