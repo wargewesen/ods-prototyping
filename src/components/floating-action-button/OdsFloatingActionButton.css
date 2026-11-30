@@ -1,0 +1,79 @@
+/* ODS Floating Action Button – values taken 1:1 from the Figma bindings */
+.ods-floating-action-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  margin: 0; padding: 0; border: 0; background: none; cursor: pointer; vertical-align: middle;
+  border-radius: var(--ods-radius-full);
+  font-family: var(--ods-typography-body-l-font-family), sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.ods-floating-action-button:focus-visible { outline: none; }
+.ods-floating-action-button:disabled { cursor: default; }
+.ods-floating-action-button__bg {
+  position: absolute; inset: 0; box-sizing: border-box; border-radius: var(--ods-radius-full); pointer-events: none;
+  box-shadow: var(--ods-elevation-fab-standard-x) var(--ods-elevation-fab-standard-y) var(--ods-elevation-fab-standard-blur) var(--ods-elevation-fab-standard-spread) var(--ods-elevation-fab-standard-colour);
+}
+.ods-floating-action-button__content { position: relative; display: inline-flex; align-items: center; justify-content: center; }
+.ods-floating-action-button__label { white-space: nowrap; }
+
+/* Hovered: background grows 2px on every side + hovered elevation */
+.ods-floating-action-button:hover:not(:disabled) .ods-floating-action-button__bg {
+  inset: calc(var(--ods-sizing-component-2) * -1);
+  box-shadow: var(--ods-elevation-fab-hovered-x) var(--ods-elevation-fab-hovered-y) var(--ods-elevation-fab-hovered-blur) var(--ods-elevation-fab-hovered-spread) var(--ods-elevation-fab-hovered-colour);
+}
+.ods-floating-action-button:active:not(:disabled) .ods-floating-action-button__bg {
+  inset: 0;
+  box-shadow: var(--ods-elevation-fab-pressed-x) var(--ods-elevation-fab-pressed-y) var(--ods-elevation-fab-pressed-blur) var(--ods-elevation-fab-pressed-spread) var(--ods-elevation-fab-pressed-colour);
+}
+.ods-floating-action-button--small:active:not(:disabled) .ods-floating-action-button__bg { inset: var(--ods-sizing-component-3) 0; }
+.ods-floating-action-button--small.ods-floating-action-button--standard:active:not(:disabled) .ods-floating-action-button__bg { inset: var(--ods-sizing-component-3); }
+.ods-floating-action-button:focus-visible .ods-floating-action-button__bg { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
+
+/* Size=Large */
+.ods-floating-action-button--large { min-width: var(--ods-sizing-component-15); min-height: var(--ods-sizing-component-15); }
+.ods-floating-action-button--large .ods-floating-action-button__content { gap: var(--ods-spacing-component-5); }
+.ods-floating-action-button--large.ods-floating-action-button--extended .ods-floating-action-button__content { padding-inline: var(--ods-spacing-component-8); }
+.ods-floating-action-button--large .ods-floating-action-button__label {
+  font-size: var(--ods-typography-body-l-size); font-weight: var(--ods-typography-body-l-weight);
+  line-height: var(--ods-typography-body-l-line-height); letter-spacing: var(--ods-typography-body-l-letter-spacing);
+}
+.ods-floating-action-button--large.ods-floating-action-button--standard { width: var(--ods-sizing-component-15); }
+/* Size=Small – 48px tappable area, 40px visual */
+.ods-floating-action-button--small { min-width: var(--ods-sizing-component-15); min-height: var(--ods-sizing-component-14); }
+.ods-floating-action-button--small .ods-floating-action-button__bg { inset: var(--ods-sizing-component-3) 0; }
+.ods-floating-action-button--small:hover:not(:disabled) .ods-floating-action-button__bg { inset: var(--ods-sizing-component-2) calc(var(--ods-sizing-component-2) * -1); }
+.ods-floating-action-button--small .ods-floating-action-button__content { gap: var(--ods-spacing-component-3); }
+.ods-floating-action-button--small.ods-floating-action-button--extended .ods-floating-action-button__content { padding-inline: var(--ods-spacing-component-6); }
+.ods-floating-action-button--small .ods-floating-action-button__label {
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-floating-action-button--small.ods-floating-action-button--standard { width: var(--ods-sizing-component-14); min-width: var(--ods-sizing-component-14); }
+.ods-floating-action-button--small.ods-floating-action-button--standard .ods-floating-action-button__bg { inset: var(--ods-sizing-component-3); }
+.ods-floating-action-button--small.ods-floating-action-button--standard:hover:not(:disabled) .ods-floating-action-button__bg { inset: var(--ods-sizing-component-2); }
+
+/* Variant=Primary */
+.ods-floating-action-button--primary { color: var(--ods-colours-basic-text-on-accent); }
+.ods-floating-action-button--primary .ods-floating-action-button__bg { background: var(--ods-colours-basic-accent); }
+.ods-floating-action-button--primary:hover:not(:disabled) { color: var(--ods-colours-interaction-states-hover-text-on-accent-hover); }
+.ods-floating-action-button--primary:hover:not(:disabled) .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-floating-action-button--primary:active:not(:disabled) { color: var(--ods-colours-interaction-states-pressed-text-on-accent-pressed); }
+.ods-floating-action-button--primary:active:not(:disabled) .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-floating-action-button--primary:disabled { color: var(--ods-colours-interaction-states-disabled-text-on-accent-disabled); }
+.ods-floating-action-button--primary:disabled .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-disabled-accent-disabled); }
+/* Variant=Secondary */
+.ods-floating-action-button--secondary { color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-floating-action-button--secondary .ods-floating-action-button__bg { background: var(--ods-colours-basic-accent-secondary); }
+.ods-floating-action-button--secondary:hover:not(:disabled) { color: var(--ods-colours-interaction-states-hover-text-on-accent-secondary-hover); }
+.ods-floating-action-button--secondary:hover:not(:disabled) .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-hover-accent-secondary-hover); }
+.ods-floating-action-button--secondary:active:not(:disabled) { color: var(--ods-colours-interaction-states-pressed-text-on-accent-secondary-pressed); }
+.ods-floating-action-button--secondary:active:not(:disabled) .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-pressed-accent-secondary-pressed); }
+.ods-floating-action-button--secondary:disabled { color: var(--ods-colours-interaction-states-disabled-text-on-accent-secondary-disabled); }
+.ods-floating-action-button--secondary:disabled .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-disabled-accent-secondary-disabled); }
+/* Variant=Outline */
+.ods-floating-action-button--outline { color: var(--ods-colours-basic-text); }
+.ods-floating-action-button--outline .ods-floating-action-button__bg { background: var(--ods-colours-basic-background); border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke); }
+.ods-floating-action-button--outline:hover:not(:disabled) .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-hover-background-hover); border: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-floating-action-button--outline:active:not(:disabled) .ods-floating-action-button__bg { background: var(--ods-colours-interaction-states-pressed-background-pressed); border: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-pressed-stroke-pressed); }
+.ods-floating-action-button--outline:disabled { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-floating-action-button--outline:disabled .ods-floating-action-button__bg { background: none; border-color: var(--ods-colours-interaction-states-disabled-stroke-disabled); }
