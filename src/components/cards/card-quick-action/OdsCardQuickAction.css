@@ -1,0 +1,33 @@
+/* ODS Card Quick Action ([Legacy]) – values from the Figma bindings (79550:20055) */
+.ods-card-quick-action {
+  all: unset; box-sizing: border-box; position: relative; isolation: isolate; display: flex; flex-direction: column; width: 100%;
+  gap: var(--ods-spacing-layout-5); padding: var(--ods-spacing-layout-3) var(--ods-spacing-layout-2);
+  color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-large); cursor: pointer; text-align: left;
+}
+.ods-card-quick-action--small { padding: var(--ods-spacing-layout-2); border-radius: var(--ods-radius-medium); }
+.ods-card-quick-action--custom-height { height: 100%; }
+.ods-card-quick-action:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
+
+.ods-card-quick-action__bg { position: absolute; inset: 0; z-index: -1; border-radius: inherit; transition: inset 120ms ease-out; }
+.ods-card-quick-action--filled .ods-card-quick-action__bg { background: var(--ods-colours-basic-background-card); }
+.ods-card-quick-action--filled.ods-card-quick-action--subtle .ods-card-quick-action__bg { background: var(--ods-colours-basic-background-card-subtle); }
+.ods-card-quick-action--outline .ods-card-quick-action__bg { box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-basic-stroke-subtle); }
+.ods-card-quick-action:hover:not(:disabled) .ods-card-quick-action__bg { inset: calc(-1 * var(--ods-sizing-component-3)); }
+
+.ods-card-quick-action--disabled { cursor: default; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-card-quick-action--disabled.ods-card-quick-action--filled .ods-card-quick-action__bg { background: var(--ods-colours-interaction-states-disabled-background-card-disabled); }
+.ods-card-quick-action--disabled.ods-card-quick-action--outline .ods-card-quick-action__bg { box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-interaction-states-disabled-stroke-subtle-disabled); }
+.ods-card-quick-action--disabled .ods-card-quick-action__subtitle { color: inherit; }
+
+.ods-card-quick-action__content { display: flex; flex-direction: row; gap: var(--ods-spacing-component-5); flex: 1 1 auto; }
+.ods-card-quick-action__slot { display: flex; flex-direction: column; justify-content: center; flex: 1 1 auto; min-width: 0; }
+.ods-card-quick-action__arrow { display: flex; align-items: center; justify-content: center; flex: none; }
+
+/* Default content */
+.ods-card-quick-action__pref { display: flex; flex-direction: column; gap: var(--ods-spacing-component-6); }
+.ods-card-quick-action__copy { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-card-quick-action__title {
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  line-height: var(--ods-typography-body-l-line-height); font-weight: var(--ods-typography-body-l-weight); letter-spacing: var(--ods-typography-body-l-letter-spacing);
+}
+.ods-card-quick-action__tags { display: flex; flex-wrap: wrap; gap: var(--ods-spacing-component-3); }
