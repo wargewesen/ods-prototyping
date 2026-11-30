@@ -1,0 +1,40 @@
+/* ODS Speedometer – 383px, padding 12, indicator 359 */
+.ods-speedometer { position: relative; display: block; box-sizing: border-box; margin: 0; padding: var(--ods-spacing-component-4); max-width: 100%; }
+.ods-speedometer__indicator { display: block; width: 100%; height: 100%; }
+.ods-speedometer__metric, .ods-speedometer__content { position: absolute; translate: -50% -50%; }
+.ods-speedometer__metric {
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-s-regular-font-family), system-ui, sans-serif;
+  font-size: var(--ods-typography-body-s-regular-size);
+  font-weight: var(--ods-typography-body-s-regular-weight);
+  line-height: var(--ods-typography-body-s-regular-line-height);
+  letter-spacing: var(--ods-typography-body-s-regular-letter-spacing);
+}
+
+/* [Sub] Cycle Line Indicator */
+.ods-speedometer-indicator { overflow: visible; }
+.ods-speedometer-indicator__track, .ods-speedometer-indicator__progress { fill: none; stroke-linecap: round; }
+.ods-speedometer-indicator__track { stroke: var(--ods-colours-basic-background-subtle); }
+.ods-speedometer-indicator__progress { stroke: var(--ods-colours-basic-accent); }
+.ods-speedometer-indicator--secondary .ods-speedometer-indicator__progress { stroke: var(--ods-colours-basic-background); }
+.ods-speedometer-indicator__dot.is-on { fill: var(--ods-colours-basic-background); }
+.ods-speedometer-indicator__dot.is-off { fill: var(--ods-colours-basic-text); }
+
+/* [Sub] Content Slot: padding-top 4; Title S / basic-text; Body S Regular / text-recessive */
+.ods-speedometer-content { display: flex; flex-direction: column; align-items: center; padding-top: var(--ods-spacing-component-2); text-align: center; }
+.ods-speedometer-content__title {
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-title-s-font-family), system-ui, sans-serif;
+  font-size: var(--ods-typography-title-s-size);
+  font-weight: var(--ods-typography-title-s-weight);
+  line-height: var(--ods-typography-title-s-line-height);
+  letter-spacing: var(--ods-typography-title-s-letter-spacing);
+}
+.ods-speedometer-content__helper {
+  color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-body-s-regular-font-family), system-ui, sans-serif;
+  font-size: var(--ods-typography-body-s-regular-size);
+  font-weight: var(--ods-typography-body-s-regular-weight);
+  line-height: var(--ods-typography-body-s-regular-line-height);
+  letter-spacing: var(--ods-typography-body-s-regular-letter-spacing);
+}
