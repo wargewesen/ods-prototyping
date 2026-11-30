@@ -1,0 +1,16 @@
+/* ODS Checkbox – values from Figma bindings (65727:9896); label text is unbound in Figma (22/655/22 and 16/655/20) */
+.ods-checkbox { display: flex; align-items: flex-start; box-sizing: border-box; }
+.ods-checkbox--large { gap: var(--ods-spacing-component-5); padding-block: var(--ods-spacing-component-3); }
+.ods-checkbox--small { gap: var(--ods-spacing-component-3); padding-block: var(--ods-spacing-component-4); }
+.ods-checkbox__label { cursor: pointer; }
+.ods-checkbox--disabled .ods-checkbox__label { cursor: not-allowed; }
+.ods-checkbox--read-only .ods-checkbox__label { cursor: default; }
+
+.ods-checkbox__content { display: flex; flex: 1 1 auto; min-width: 0; flex-direction: column; gap: var(--ods-spacing-component-2); }
+.ods-checkbox--large .ods-checkbox__content { padding-block: var(--ods-spacing-component-2); }
+.ods-checkbox--small .ods-checkbox__content { padding-block: var(--ods-spacing-component-1); }
+
+.ods-checkbox__label { display: block; color: var(--ods-colours-basic-text); font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; font-weight: var(--ods-font-weights-655); }
+.ods-checkbox--large .ods-checkbox__label { font-size: var(--ods-font-sizes-22); line-height: var(--ods-line-heights-100); }
+.ods-checkbox--small .ods-checkbox__label { font-size: var(--ods-font-sizes-16); line-height: var(--ods-line-heights-125); }
+.ods-checkbox--disabled .ods-checkbox__label { display: block; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
