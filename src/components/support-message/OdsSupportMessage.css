@@ -1,0 +1,13 @@
+/* ODS Support Message – values taken 1:1 from the Figma bindings */
+.ods-support-message { display: flex; align-items: flex-start; gap: var(--ods-spacing-component-2); box-sizing: border-box; width: 100%; }
+.ods-support-message__icon { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); color: var(--ods-colours-basic-text-recessive); }
+.ods-support-message--error .ods-support-message__icon { color: var(--ods-colours-functional-destructive-standard); }
+.ods-support-message--success .ods-support-message__icon { color: var(--ods-colours-functional-success-standard); }
+.ods-support-message__label {
+  flex: 1 1 auto; min-width: 0; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-s-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-s-bold-size); font-weight: var(--ods-typography-body-s-bold-weight);
+  line-height: var(--ods-typography-body-s-bold-line-height); letter-spacing: var(--ods-typography-body-s-bold-letter-spacing);
+}
+.ods-support-message--disabled .ods-support-message__icon,
+.ods-support-message--disabled .ods-support-message__label { color: var(--ods-colours-interaction-states-disabled-text-recessive-disabled); }
