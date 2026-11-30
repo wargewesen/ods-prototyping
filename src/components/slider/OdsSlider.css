@@ -1,0 +1,88 @@
+/* ODS Slider – values from Figma bindings (47890:8701 + subs 8694 / 8786 / 8758).
+   Text is unbound in Figma (14/655/17.5). */
+.ods-slider { display: flex; flex-direction: column; gap: var(--ods-spacing-component-7); box-sizing: border-box; }
+.ods-slider__track-labels { display: flex; flex-direction: column; gap: var(--ods-spacing-component-4); }
+
+.ods-slider__track { position: relative; height: var(--ods-sizing-component-3); }
+.ods-slider__rail { position: absolute; inset: 0; border-radius: var(--ods-radius-full); background: var(--ods-colours-shades-neutral-shades-200); }
+.ods-slider__indicator, .ods-slider__progress {
+  position: absolute; top: 0; height: var(--ods-sizing-component-3); border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-shades-secondary-accent-shades-secondary-accent-extra-dominant);
+}
+.ods-slider__indicator { width: var(--ods-sizing-component-3); }
+.ods-slider__indicator--start { left: 0; }
+.ods-slider__indicator--end { right: 0; }
+
+/* Native range inputs: invisible, only their 48px thumbs receive pointer events (so two can overlap) */
+.ods-slider__range {
+  position: absolute; z-index: 1; left: calc(-0.5 * var(--ods-sizing-minimum-tappable-area)); right: calc(-0.5 * var(--ods-sizing-minimum-tappable-area));
+  top: 50%; height: var(--ods-sizing-minimum-tappable-area); margin: 0; transform: translateY(-50%);
+  padding-inline: calc(0.5 * var(--ods-sizing-minimum-tappable-area)); box-sizing: border-box;
+  appearance: none; background: transparent; opacity: 0; pointer-events: none; cursor: pointer;
+}
+.ods-slider__range::-webkit-slider-runnable-track { height: var(--ods-sizing-minimum-tappable-area); background: transparent; }
+.ods-slider__range::-webkit-slider-thumb { appearance: none; width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area); pointer-events: auto; cursor: pointer; }
+.ods-slider__range::-moz-range-thumb { width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area); border: 0; pointer-events: auto; cursor: pointer; }
+.ods-slider:not(.ods-slider--two-thumbs) .ods-slider__range { pointer-events: auto; }
+
+.ods-slider__thumb { position: absolute; top: 50%; transform: translate(-50%, -50%); pointer-events: none; }
+
+/* Thumb */
+.ods-slider-thumb {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area); border-radius: var(--ods-radius-full);
+}
+.ods-slider-thumb__dot {
+  box-sizing: border-box; width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-shades-secondary-accent-shades-secondary-accent-extra-dominant);
+  border: var(--ods-strokes-3) solid var(--ods-colours-basic-background);
+}
+:is(.ods-slider__range:hover + .ods-slider-thumb, .ods-slider-thumb--hovered) .ods-slider-thumb__dot {
+  background: var(--ods-colours-shades-secondary-accent-shades-secondary-accent-dominant); border-width: var(--ods-strokes-2);
+}
+:is(.ods-slider__range:active + .ods-slider-thumb, .ods-slider-thumb--pressed) .ods-slider-thumb__dot {
+  background: var(--ods-colours-shades-secondary-accent-shades-secondary-accent-recessive); border-width: var(--ods-strokes-3);
+}
+.ods-slider__range:focus-visible + .ods-slider-thumb { box-shadow: inset 0 0 0 var(--ods-strokes-2) var(--ods-colours-interaction-states-focus-focus); }
+.ods-slider--disabled { opacity: 1; }
+.ods-slider--disabled .ods-slider-thumb__dot,
+.ods-slider--disabled .ods-slider__progress,
+.ods-slider--disabled .ods-slider__indicator { background: var(--ods-colours-interaction-states-disabled-accent-disabled); }
+.ods-slider--disabled .ods-slider__range::-webkit-slider-thumb { cursor: not-allowed; }
+
+.ods-slider__labels, .ods-slider-field-group__label, .ods-slider-input-field__prefix, .ods-slider-input-field__input {
+  font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; font-size: var(--ods-font-sizes-14);
+  font-weight: var(--ods-font-weights-655); line-height: var(--ods-line-heights-125);
+}
+.ods-slider__labels { display: flex; justify-content: space-between; align-items: flex-end; color: var(--ods-colours-basic-text-recessive); }
+
+/* Input field group */
+.ods-slider-field-group { display: flex; }
+.ods-slider-field-group__item { display: flex; flex: 1 1 0; min-width: 0; flex-direction: column; gap: var(--ods-spacing-component-2); }
+.ods-slider-field-group__label { color: var(--ods-colours-basic-text-recessive); }
+.ods-slider-field-group--single { gap: var(--ods-spacing-component-10); }
+.ods-slider-field-group--single .ods-slider-field-group__item { flex-direction: row; align-items: center; gap: var(--ods-spacing-component-3); }
+.ods-slider-field-group--single .ods-slider-field-group__label,
+.ods-slider-field-group--single .ods-slider-input-field { flex: 1 1 0; }
+.ods-slider-field-group--side-by-side { gap: var(--ods-spacing-component-8); }
+.ods-slider-field-group--stacked { flex-direction: column; gap: var(--ods-spacing-component-3); }
+
+/* Input field */
+.ods-slider-input-field {
+  position: relative; display: flex; align-items: center; box-sizing: border-box; gap: var(--ods-spacing-component-2);
+  min-width: var(--ods-sizing-component-18); height: var(--ods-sizing-minimum-tappable-area);
+  padding: var(--ods-spacing-component-2) var(--ods-spacing-component-4);
+  border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke); border-radius: var(--ods-radius-medium);
+  background: var(--ods-colours-basic-background); cursor: text;
+}
+.ods-slider-input-field:hover { background: var(--ods-colours-interaction-states-hover-background-hover); border-color: var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-slider-input-field:focus-within { background: var(--ods-colours-basic-background); border-color: var(--ods-colours-interaction-states-focus-stroke-active); }
+.ods-slider-input-field:has(.ods-slider-input-field__input:focus-visible)::after {
+  content: ''; position: absolute; pointer-events: none; inset: calc(-1 * (var(--ods-spacing-component-2) + var(--ods-spacing-component-1)));
+  border: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); border-radius: var(--ods-dimension-5);
+}
+.ods-slider-input-field__prefix { color: var(--ods-colours-basic-text-recessive); }
+.ods-slider-input-field__input {
+  flex: 1 1 auto; min-width: 0; width: 100%; padding: 0; border: 0; outline: 0; background: transparent;
+  color: var(--ods-colours-basic-text); caret-color: var(--ods-colours-basic-accent);
+}
