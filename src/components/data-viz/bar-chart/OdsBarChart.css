@@ -1,0 +1,43 @@
+/* ODS Bar Chart – grid: 1px text-recessive lines, Microcopy Bold labels, 8px label gap (Figma Chart Background) */
+.ods-bar-chart {
+  position: relative; display: grid; box-sizing: border-box; margin: 0; width: 100%; height: 100%;
+  min-height: var(--ods-sizing-component-20);
+  column-gap: var(--ods-spacing-component-3); row-gap: var(--ods-spacing-component-3);
+}
+.ods-bar-chart__plot { position: relative; min-width: 0; min-height: 0; }
+.ods-bar-chart__grid { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.ods-bar-chart__grid line { stroke: var(--ods-colours-basic-text-recessive); stroke-width: var(--ods-strokes-1); shape-rendering: crispEdges; }
+.ods-bar-chart__bars { position: relative; display: flex; height: 100%; }
+.ods-bar-chart__slot { display: flex; flex: 1 1 0; min-width: 0; min-height: 0; }
+.ods-bar-chart__value-axis { position: relative; }
+.ods-bar-chart__tick { position: absolute; }
+.ods-bar-chart__categories { display: flex; min-width: 0; }
+.ods-bar-chart__category { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; text-align: center; }
+
+/* vertical (columns): [value axis | plot] / [ – | categories ]; headroom for the tooltip */
+.ods-bar-chart--vertical {
+  grid-template-columns: auto 1fr; grid-template-rows: 1fr auto;
+  grid-template-areas: "axis plot" ". cats";
+  padding-top: var(--ods-spacing-component-9);
+}
+.ods-bar-chart--vertical .ods-bar-chart__value-axis { grid-area: axis; min-width: var(--ods-sizing-component-13); }
+.ods-bar-chart--vertical .ods-bar-chart__tick { right: 0; translate: 0 50%; }
+.ods-bar-chart--vertical .ods-bar-chart__plot { grid-area: plot; }
+.ods-bar-chart--vertical .ods-bar-chart__slot { justify-content: center; padding-inline: var(--ods-spacing-component-2); }
+.ods-bar-chart--vertical .ods-bar-chart__categories { grid-area: cats; }
+.ods-bar-chart--vertical .ods-bar-chart__category { padding-inline: var(--ods-spacing-component-1); }
+
+/* horizontal (bars): [categories | plot] / [ – | value axis ]; room on the right for the tooltip */
+.ods-bar-chart--horizontal {
+  grid-template-columns: auto 1fr; grid-template-rows: 1fr auto;
+  grid-template-areas: "cats plot" ". axis";
+  padding-right: var(--ods-sizing-component-19);
+}
+.ods-bar-chart--horizontal .ods-bar-chart__value-axis { grid-area: axis; height: var(--ods-sizing-component-8); }
+.ods-bar-chart--horizontal .ods-bar-chart__tick { top: 0; translate: -50% 0; }
+.ods-bar-chart--horizontal .ods-bar-chart__plot { grid-area: plot; }
+.ods-bar-chart--horizontal .ods-bar-chart__bars { flex-direction: column; }
+.ods-bar-chart--horizontal .ods-bar-chart__slot { align-items: center; padding-block: var(--ods-spacing-component-2); }
+.ods-bar-chart--horizontal .ods-bar-chart__slot > .ods-bar-item { max-height: var(--ods-sizing-minimum-tappable-area); }
+.ods-bar-chart--horizontal .ods-bar-chart__categories { grid-area: cats; flex-direction: column; }
+.ods-bar-chart--horizontal .ods-bar-chart__category { display: flex; align-items: center; justify-content: flex-end; text-align: right; }
