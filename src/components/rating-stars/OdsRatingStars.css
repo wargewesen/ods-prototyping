@@ -1,0 +1,50 @@
+/* ODS Rating Stars – values from Figma bindings (17568:19467, 18836:11566, 5650:57129).
+   Text unbound in Figma: label 22/655/22 (interactive) · 16/655/20 (static) · helper 14/500/17.5 */
+.ods-rating-stars { display: inline-flex; flex-direction: column; align-items: flex-start; }
+.ods-rating-stars__label { color: var(--ods-colours-basic-text); font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; font-weight: var(--ods-font-weights-655); }
+.ods-rating-stars__label--large { padding: var(--ods-spacing-component-3); font-size: var(--ods-font-sizes-22); line-height: var(--ods-line-heights-100); }
+.ods-rating-stars__label--small { padding: var(--ods-spacing-component-3) var(--ods-spacing-component-1); font-size: var(--ods-font-sizes-16); line-height: var(--ods-line-heights-125); }
+.ods-rating-stars--disabled .ods-rating-stars__label { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-rating-stars__rating { display: flex; align-items: center; gap: var(--ods-spacing-component-3); }
+.ods-rating-stars__helper {
+  color: var(--ods-colours-basic-text-recessive); font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif;
+  font-size: var(--ods-font-sizes-14); font-weight: var(--ods-font-weights-500); line-height: var(--ods-line-heights-125);
+}
+.ods-rating-stars__list { display: flex; }
+.ods-rating-stars__item { position: relative; display: flex; cursor: pointer; }
+.ods-rating-stars--disabled .ods-rating-stars__item { cursor: not-allowed; }
+.ods-rating-stars--interactive:not(.ods-rating-stars--active):not(.ods-rating-stars--disabled) .ods-rating-stars__item { cursor: default; }
+.ods-rating-stars__input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; appearance: none; }
+
+/* Static */
+.ods-rating-stars__static-list { display: flex; gap: var(--ods-spacing-component-2); }
+.ods-rating-stars__static-star { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); color: var(--ods-colours-basic-text-dominant); }
+
+/* Star list item */
+.ods-star-list-item {
+  position: relative; display: inline-flex; flex: none; align-items: center; justify-content: center;
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14);
+}
+.ods-star-list-item .ods-icon { width: var(--ods-sizing-component-12); height: var(--ods-sizing-component-12); }
+.ods-star-list-item__outline { color: var(--ods-colours-basic-stroke); }
+.ods-star-list-item__filled { display: none; color: var(--ods-colours-basic-accent); }
+.ods-star-list-item--selected .ods-star-list-item__outline { display: none; }
+.ods-star-list-item--selected .ods-star-list-item__filled { display: block; }
+.ods-star-list-item--read-only .ods-star-list-item__filled { color: var(--ods-colours-basic-text); }
+.ods-star-list-item--read-only:not(.ods-star-list-item--selected) .ods-star-list-item__outline,
+.ods-star-list-item--disabled .ods-star-list-item__outline { display: none; }
+.ods-star-list-item--read-only:not(.ods-star-list-item--selected) .ods-star-list-item__filled,
+.ods-star-list-item--disabled .ods-star-list-item__filled { display: block; color: var(--ods-colours-interaction-states-disabled-background-disabled); }
+.ods-star-list-item__focus {
+  display: none; position: absolute; inset: var(--ods-spacing-component-1); pointer-events: none;
+  border: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); border-radius: var(--ods-radius-extra-small);
+}
+.ods-rating-stars__input:focus-visible + .ods-star-list-item .ods-star-list-item__focus { display: block; }
+.ods-rating-stars__input:focus-visible + .ods-star-list-item:not(.ods-star-list-item--selected) .ods-star-list-item__outline { color: var(--ods-colours-basic-text); }
+
+/* Hover preview: every star up to the hovered one shows the filled hover colour */
+.ods-rating-stars--active .ods-rating-stars__list:hover .ods-star-list-item__outline { display: none; }
+.ods-rating-stars--active .ods-rating-stars__list:hover .ods-star-list-item__filled { display: block; color: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-rating-stars--active .ods-rating-stars__list:active .ods-star-list-item__filled { color: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-rating-stars--active .ods-rating-stars__item:hover ~ .ods-rating-stars__item .ods-star-list-item__outline { display: block; }
+.ods-rating-stars--active .ods-rating-stars__item:hover ~ .ods-rating-stars__item .ods-star-list-item__filled { display: none; }
