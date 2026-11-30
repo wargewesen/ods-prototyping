@@ -1,0 +1,9 @@
+/* ODS Radio Group – values from Figma bindings (47890:9815); title text unbound in Figma (22/655/22) */
+.ods-radio-group { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); box-sizing: border-box; padding-block: var(--ods-spacing-component-3); border-radius: var(--ods-radius-extra-small); }
+.ods-radio-group__title {
+  padding: var(--ods-spacing-component-2) var(--ods-spacing-component-1); color: var(--ods-colours-basic-text);
+  font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; font-size: var(--ods-font-sizes-22);
+  font-weight: var(--ods-font-weights-655); line-height: var(--ods-line-heights-100);
+}
+.ods-radio-group__list { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); }
+.ods-radio-group__message { padding-inline: var(--ods-spacing-component-1); }
