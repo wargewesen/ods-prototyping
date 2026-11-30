@@ -1,0 +1,42 @@
+/* ODS Tooltip – values taken 1:1 from the Figma bindings (radius 4px unbound in Figma → --ods-dimension-1) */
+.ods-tooltip {
+  position: relative; display: inline-flex; flex-direction: column; align-items: center; box-sizing: border-box;
+  width: max-content; padding: var(--ods-spacing-component-2) var(--ods-spacing-component-4);
+  background: var(--ods-colours-basic-accent-secondary); color: var(--ods-colours-basic-text-on-accent-secondary);
+  border-radius: var(--ods-dimension-1);
+}
+.ods-tooltip[hidden] { display: none; }
+.ods-tooltip__label {
+  white-space: nowrap;
+  font-family: var(--ods-typography-body-s-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-s-bold-size); font-weight: var(--ods-typography-body-s-bold-weight);
+  line-height: var(--ods-typography-body-s-bold-line-height); letter-spacing: var(--ods-typography-body-s-bold-letter-spacing);
+}
+/* Pin: 12 × 6 triangle, 12px from the start/end edge (Figma) */
+.ods-tooltip::before {
+  content: ''; position: absolute; background: inherit;
+  width: var(--ods-sizing-component-6); height: calc(var(--ods-sizing-component-6) / 2);
+}
+.ods-tooltip--bottom::before { bottom: 100%; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.ods-tooltip--top::before { top: 100%; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.ods-tooltip--top.ods-tooltip--start::before, .ods-tooltip--bottom.ods-tooltip--start::before { left: var(--ods-sizing-component-6); }
+.ods-tooltip--top.ods-tooltip--end::before, .ods-tooltip--bottom.ods-tooltip--end::before { right: var(--ods-sizing-component-6); }
+.ods-tooltip--top.ods-tooltip--center::before, .ods-tooltip--bottom.ods-tooltip--center::before { left: calc(50% - var(--ods-sizing-component-6) / 2); }
+.ods-tooltip--right::before, .ods-tooltip--left::before {
+  width: calc(var(--ods-sizing-component-6) / 2); height: var(--ods-sizing-component-6);
+  top: calc(50% - var(--ods-sizing-component-6) / 2);
+}
+.ods-tooltip--right::before { right: 100%; clip-path: polygon(100% 0, 100% 100%, 0 50%); }
+.ods-tooltip--left::before { left: 100%; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+
+/* Anchored to a trigger */
+.ods-tooltip-anchor { position: relative; display: inline-flex; }
+.ods-tooltip--anchored { position: absolute; z-index: 10; pointer-events: none; }
+.ods-tooltip--anchored.ods-tooltip--bottom { top: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
+.ods-tooltip--anchored.ods-tooltip--top { bottom: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
+.ods-tooltip--anchored.ods-tooltip--top.ods-tooltip--center, .ods-tooltip--anchored.ods-tooltip--bottom.ods-tooltip--center { left: 50%; transform: translateX(-50%); }
+.ods-tooltip--anchored.ods-tooltip--top.ods-tooltip--start, .ods-tooltip--anchored.ods-tooltip--bottom.ods-tooltip--start { left: calc(50% - var(--ods-sizing-component-6) * 1.5); }
+.ods-tooltip--anchored.ods-tooltip--top.ods-tooltip--end, .ods-tooltip--anchored.ods-tooltip--bottom.ods-tooltip--end { right: calc(50% - var(--ods-sizing-component-6) * 1.5); }
+.ods-tooltip--anchored.ods-tooltip--right, .ods-tooltip--anchored.ods-tooltip--left { top: 50%; transform: translateY(-50%); }
+.ods-tooltip--anchored.ods-tooltip--right { left: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
+.ods-tooltip--anchored.ods-tooltip--left { right: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
