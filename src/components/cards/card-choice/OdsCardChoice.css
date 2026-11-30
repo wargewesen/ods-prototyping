@@ -1,0 +1,62 @@
+/* ODS Card Choice / Checkmark ([Legacy], 8 sets) – values from the Figma bindings (74752:12927 …) */
+.ods-card-choice {
+  box-sizing: border-box; position: relative; display: flex; flex-direction: column; width: var(--ods-columns-6-columns);
+  color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-large); cursor: pointer;
+}
+.ods-card-choice--small { width: var(--ods-columns-4-columns); border-radius: var(--ods-radius-medium); }
+.ods-card-choice--custom-height { height: 100%; }
+.ods-card-choice--disabled { cursor: default; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-card-choice--read-only { cursor: default; }
+
+/* Container + "card bg" */
+.ods-card-choice__container {
+  box-sizing: border-box; position: relative; isolation: isolate; display: flex; flex-direction: column; flex: 1 1 auto;
+  padding: var(--ods-spacing-component-8); border-radius: inherit;
+}
+.ods-card-choice--small .ods-card-choice__container { padding: var(--ods-spacing-component-7); }
+.ods-card-choice--image .ods-card-choice__container { padding: var(--ods-spacing-layout-3); }
+.ods-card-choice--image.ods-card-choice--small .ods-card-choice__container { padding: var(--ods-spacing-layout-2); }
+.ods-card-choice__bg { position: absolute; inset: 0; z-index: -1; border-radius: inherit; transition: inset 120ms ease-out; }
+.ods-card-choice--image .ods-card-choice__bg { border-top-left-radius: 0; border-top-right-radius: 0; }
+.ods-card-choice--filled .ods-card-choice__bg { background: var(--ods-colours-basic-background-card); }
+.ods-card-choice--filled.ods-card-choice--subtle .ods-card-choice__bg { background: var(--ods-colours-basic-background-card-subtle); }
+.ods-card-choice--outline .ods-card-choice__stroke { box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-basic-stroke-subtle); }
+.ods-card-choice--disabled.ods-card-choice--filled .ods-card-choice__bg,
+.ods-card-choice--read-only.ods-card-choice--filled .ods-card-choice__bg { background: var(--ods-colours-interaction-states-disabled-background-card-disabled); }
+.ods-card-choice--disabled.ods-card-choice--outline .ods-card-choice__stroke { box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-interaction-states-disabled-stroke-subtle-disabled); }
+.ods-card-choice:not(.ods-card-choice--disabled):not(.ods-card-choice--read-only):hover .ods-card-choice__bg { inset: calc(-1 * var(--ods-sizing-component-3)); }
+.ods-card-choice--image:not(.ods-card-choice--disabled):not(.ods-card-choice--read-only):hover .ods-card-choice__bg { top: 0; }
+
+/* Selected stroke (2px, whole card) */
+.ods-card-choice__stroke { position: absolute; inset: 0; pointer-events: none; border-radius: inherit; }
+.ods-card-choice:has(input:checked) .ods-card-choice__stroke { box-shadow: inset 0 0 0 var(--ods-strokes-2) var(--ods-colours-basic-stroke); }
+.ods-card-choice--disabled:has(input:checked) .ods-card-choice__stroke { box-shadow: inset 0 0 0 var(--ods-strokes-2) var(--ods-colours-interaction-states-disabled-stroke-disabled); }
+/* Focus: ODS focus ring around the card when its input is keyboard-focused */
+.ods-card-choice:has(input:focus-visible) { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
+
+/* Image (4:3) */
+.ods-card-choice__media { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; flex: none; border-radius: inherit; }
+.ods-card-choice__img-wrap { position: absolute; inset: 0; overflow: hidden; border-top-left-radius: inherit; border-top-right-radius: inherit; transition: inset 120ms ease-out; }
+.ods-card-choice__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ods-card-choice--disabled .ods-card-choice__img { opacity: 0.4; }
+.ods-card-choice--image:not(.ods-card-choice--disabled):not(.ods-card-choice--read-only):hover .ods-card-choice__img-wrap { inset: calc(-1 * var(--ods-sizing-component-3)); bottom: 0; }
+
+/* Content row */
+.ods-card-choice__content { display: flex; flex-direction: row; gap: var(--ods-spacing-component-5); flex: 1 1 auto; }
+.ods-card-choice__slot { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.ods-card-choice__selector { display: flex; flex: none; align-items: flex-start; justify-content: center; }
+.ods-card-choice--align-middle .ods-card-choice__selector { align-items: center; }
+.ods-card-choice__native { position: absolute; width: var(--ods-sizing-component-1); height: var(--ods-sizing-component-1); margin: calc(-1 * var(--ods-sizing-component-1)); padding: 0; overflow: hidden; clip: rect(0 0 0 0); border: 0; white-space: nowrap; }
+.ods-card-choice__checkmark { visibility: hidden; }
+.ods-card-choice:has(input:checked) .ods-card-choice__checkmark { visibility: visible; }
+
+/* Default content */
+.ods-card-choice__pref { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-card-choice__title {
+  font-family: var(--ods-typography-title-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-l-size);
+  line-height: var(--ods-typography-title-l-line-height); font-weight: var(--ods-typography-title-l-weight); letter-spacing: var(--ods-typography-title-l-letter-spacing);
+}
+.ods-card-choice__body {
+  font-family: var(--ods-typography-body-m-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-regular-size);
+  line-height: var(--ods-typography-body-m-regular-line-height); font-weight: var(--ods-typography-body-m-regular-weight); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing);
+}
