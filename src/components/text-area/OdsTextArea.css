@@ -1,0 +1,61 @@
+/* ODS Text Area – values taken from the Figma bindings (47892:5553) */
+.ods-text-area { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); width: 100%; box-sizing: border-box; }
+
+.ods-text-area__field {
+  position: relative; display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); box-sizing: border-box;
+  min-height: var(--ods-sizing-component-20);
+  padding: var(--ods-spacing-component-6) var(--ods-spacing-component-7);
+  background: var(--ods-colours-basic-background);
+  border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke);
+  border-radius: var(--ods-radius-medium);
+  cursor: text; overflow: hidden;
+}
+.ods-text-area--small .ods-text-area__field { gap: 0; }
+.ods-text-area--handle .ods-text-area__field { resize: vertical; }
+.ods-text-area__field:hover { background: var(--ods-colours-interaction-states-hover-background-hover); border-color: var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-text-area__field:focus-within { background: var(--ods-colours-basic-background); border-color: var(--ods-colours-interaction-states-focus-stroke-active); }
+.ods-text-area__field:has(.ods-text-area__input:focus-visible) { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-2); }
+.ods-text-area--error .ods-text-area__field,
+.ods-text-area--error .ods-text-area__field:focus-within { border-width: var(--ods-sizing-component-3); border-color: var(--ods-colours-functional-destructive-standard); }
+.ods-text-area--error .ods-text-area__field:hover { border-color: var(--ods-colours-functional-destructive-hovered); }
+.ods-text-area--read-only .ods-text-area__field,
+.ods-text-area--disabled .ods-text-area__field { background: var(--ods-colours-interaction-states-disabled-background-disabled); border-color: var(--ods-colours-interaction-states-disabled-stroke-disabled); }
+.ods-text-area--disabled .ods-text-area__field { cursor: default; resize: none; }
+
+.ods-text-area__eyebrow { display: flex; gap: var(--ods-spacing-component-1); color: var(--ods-colours-basic-text-recessive); cursor: inherit; }
+.ods-text-area--disabled .ods-text-area__eyebrow { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+/* Resting label: Large → Subtitle, Small → Body M Bold */
+.ods-text-area--large .ods-text-area__eyebrow,
+.ods-text-area--large .ods-text-area__input {
+  font-family: var(--ods-typography-subtitle-font-family), system-ui, sans-serif; font-size: var(--ods-typography-subtitle-size);
+  font-weight: var(--ods-typography-subtitle-weight); line-height: var(--ods-typography-subtitle-line-height);
+}
+.ods-text-area--small .ods-text-area__eyebrow,
+.ods-text-area--small .ods-text-area__input,
+.ods-text-area--large.ods-text-area--floating .ods-text-area__eyebrow,
+.ods-text-area--large .ods-text-area__field:focus-within .ods-text-area__eyebrow {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-text-area--small.ods-text-area--floating .ods-text-area__eyebrow,
+.ods-text-area--small .ods-text-area__field:focus-within .ods-text-area__eyebrow {
+  font-family: var(--ods-typography-body-s-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-s-bold-size);
+  font-weight: var(--ods-typography-body-s-bold-weight); line-height: var(--ods-typography-body-s-bold-line-height);
+}
+
+.ods-text-area__input {
+  flex: 1 1 auto; min-height: 0; width: 100%; margin: 0; padding: 0; border: 0; outline: none; background: none; resize: none;
+  color: var(--ods-colours-basic-text); caret-color: var(--ods-colours-basic-accent);
+  scrollbar-width: thin; scrollbar-color: var(--ods-colours-basic-stroke-subtle) transparent;
+}
+.ods-text-area--no-scrollbar .ods-text-area__input { scrollbar-width: none; }
+.ods-text-area__input::placeholder { color: var(--ods-colours-basic-text-recessive); opacity: 1; }
+.ods-text-area--disabled .ods-text-area__input { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+
+.ods-text-area__support { display: flex; justify-content: flex-end; gap: var(--ods-spacing-component-3); padding-left: var(--ods-spacing-component-7); }
+.ods-text-area__counter {
+  flex: none; width: var(--ods-sizing-component-17); margin-left: auto; text-align: right; color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-body-s-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-s-regular-size);
+  font-weight: var(--ods-typography-body-s-regular-weight); line-height: var(--ods-typography-body-s-regular-line-height);
+}
+.ods-text-area--disabled .ods-text-area__counter { color: var(--ods-colours-interaction-states-disabled-text-recessive-disabled); }
