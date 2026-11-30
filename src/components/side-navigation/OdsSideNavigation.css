@@ -1,0 +1,28 @@
+/* ODS Side Navigation – Figma 108163:8403 */
+.ods-side-navigation {
+  box-sizing: border-box; display: flex; flex-direction: column; height: 100%; min-height: 0;
+  background: var(--ods-colours-basic-background); border-right: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle);
+  color: var(--ods-colours-basic-text);
+}
+.ods-side-navigation--expanded { width: 100%; }
+.ods-side-navigation--collapsed { width: var(--ods-sizing-component-16); }
+
+.ods-side-navigation__top-bar {
+  display: flex; align-items: center; justify-content: flex-end; gap: var(--ods-spacing-component-3);
+  padding: var(--ods-spacing-component-3) var(--ods-spacing-component-3) var(--ods-spacing-component-3) var(--ods-spacing-component-5);
+}
+.ods-side-navigation--collapsed .ods-side-navigation__top-bar { padding-right: var(--ods-spacing-component-2); }
+.ods-side-navigation__header-slot { display: flex; align-items: center; flex: 1 1 auto; min-width: 0; }
+
+.ods-side-navigation__scroll { flex: 1 1 auto; min-height: 0; padding: var(--ods-spacing-component-4); }
+.ods-side-navigation--collapsed .ods-side-navigation__scroll { padding: var(--ods-spacing-component-4) var(--ods-spacing-component-5) var(--ods-spacing-component-4) var(--ods-spacing-component-3); }
+.ods-side-navigation--scrollable .ods-side-navigation__scroll { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--ods-colours-basic-stroke-subtle) transparent; }
+.ods-side-navigation__list { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); margin: 0; padding: 0; list-style: none; }
+
+.ods-side-navigation__bottom-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--ods-spacing-component-3);
+  padding: var(--ods-spacing-component-5) var(--ods-spacing-component-4); background: var(--ods-colours-basic-background);
+}
+.ods-side-navigation__bottom-left-slot { display: flex; align-items: center; padding: var(--ods-spacing-component-2); }
+.ods-side-navigation--collapsed .ods-side-navigation__bottom-bar { padding-inline: 0; justify-content: center; }
+.ods-side-navigation__bottom-action-slot { display: flex; flex: 1 1 auto; justify-content: flex-end; align-items: center; }

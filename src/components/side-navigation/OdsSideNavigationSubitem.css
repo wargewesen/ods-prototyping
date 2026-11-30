@@ -1,0 +1,19 @@
+/* [Sub] ODS Side Navigation Subitem – Figma 108163:9604 */
+.ods-side-navigation-subitem__li { list-style: none; }
+.ods-side-navigation-subitem {
+  position: relative; box-sizing: border-box; display: flex; align-items: center; gap: var(--ods-spacing-component-4);
+  min-height: var(--ods-sizing-minimum-tappable-area); padding-left: var(--ods-spacing-layout-2); border-radius: var(--ods-radius-extra-small);
+  color: var(--ods-colours-basic-text-recessive); text-decoration: none;
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight);
+}
+.ods-side-navigation-subitem__label { flex: 1 1 auto; min-width: 0; }
+.ods-side-navigation-subitem__icons { display: inline-flex; align-items: center; justify-content: center; flex: none; width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area); }
+.ods-side-navigation-subitem__line { position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: var(--ods-sizing-component-3); height: var(--ods-sizing-component-10); border-radius: var(--ods-radius-extra-small); background: var(--ods-colours-basic-text-dominant); }
+.ods-side-navigation-subitem:hover { color: var(--ods-colours-interaction-states-hover-text-recessive-hover); }
+.ods-side-navigation-subitem:active { color: var(--ods-colours-interaction-states-pressed-text-recessive-pressed); }
+.ods-side-navigation-subitem--active,
+.ods-side-navigation-subitem--active:hover { color: var(--ods-colours-basic-text-dominant); }
+.ods-side-navigation-subitem--active:active { color: var(--ods-colours-interaction-states-pressed-text-dominant-pressed); }
+.ods-side-navigation-subitem--locked, .ods-side-navigation-subitem--locked:hover { cursor: not-allowed; color: var(--ods-colours-basic-text-recessive); }
+.ods-side-navigation-subitem:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: calc(var(--ods-strokes-1) + var(--ods-strokes-2)); }
