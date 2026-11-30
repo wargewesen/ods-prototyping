@@ -1,0 +1,11 @@
+/* ODS Non-modal Dialog – values taken 1:1 from the Figma bindings */
+.ods-non-modal-dialog {
+  border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle);
+  box-shadow: var(--ods-elevation-fab-standard-x) var(--ods-elevation-fab-standard-y) var(--ods-elevation-fab-standard-blur) var(--ods-elevation-fab-standard-spread) var(--ods-elevation-fab-standard-colour);
+}
+.ods-non-modal-dialog-layer {
+  position: fixed; inset: auto var(--ods-spacing-layout-2) var(--ods-spacing-layout-2) auto; z-index: 1;
+  max-width: calc(100vw - 2 * var(--ods-spacing-layout-2)); max-height: calc(100vh - 2 * var(--ods-spacing-layout-2));
+  margin: 0; padding: 0; border: 0; background: none; overflow: visible;
+}
+.ods-non-modal-dialog-layer > .ods-non-modal-dialog { max-height: calc(100vh - 2 * var(--ods-spacing-layout-2)); }
