@@ -1,0 +1,7 @@
+/* ODS Skeleton – values taken 1:1 from the Figma bindings */
+.ods-skeleton { display: block; box-sizing: border-box; background: var(--ods-colours-basic-background-subtle); }
+.ods-skeleton--full { flex: none; width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area); border-radius: var(--ods-radius-full); }
+.ods-skeleton--small { width: 100%; min-height: var(--ods-sizing-component-2); height: var(--ods-sizing-component-14); border-radius: var(--ods-radius-small); }
+.ods-skeleton--medium { width: 100%; min-height: var(--ods-sizing-component-14); height: var(--ods-sizing-component-18); border-radius: var(--ods-radius-medium); }
+/* Figma default height 270px has no token: 160 + 88 + 22 */
+.ods-skeleton--large { width: 100%; min-height: var(--ods-sizing-component-18); height: calc(var(--ods-sizing-component-20) + var(--ods-sizing-component-18) + var(--ods-sizing-component-9)); border-radius: var(--ods-radius-large); }
