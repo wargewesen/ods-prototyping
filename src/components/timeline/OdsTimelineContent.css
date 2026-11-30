@@ -1,0 +1,14 @@
+/* [Sub] ODS Timeline Content – values taken 1:1 from the Figma bindings */
+.ods-timeline-content { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); width: 100%; }
+.ods-timeline-content__main { display: flex; align-items: center; gap: var(--ods-spacing-component-1); }
+.ods-timeline-content__left, .ods-timeline-content__right {
+  flex: 1 1 0; min-width: 0; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-timeline-content__right { text-align: end; }
+.ods-timeline-content__description {
+  margin: 0; color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-body-m-regular-font-family), sans-serif; font-size: var(--ods-typography-body-m-regular-size);
+  font-weight: var(--ods-typography-body-m-regular-weight); line-height: var(--ods-typography-body-m-regular-line-height); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing);
+}

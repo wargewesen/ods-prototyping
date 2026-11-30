@@ -1,0 +1,17 @@
+/* [Sub] ODS Timeline Indicator – values taken 1:1 from the Figma bindings */
+.ods-timeline-indicator { display: inline-flex; flex: none; align-items: center; justify-content: center; min-width: var(--ods-sizing-component-12); min-height: var(--ods-sizing-component-12); }
+.ods-timeline-indicator__bg { display: flex; align-items: center; justify-content: center; border-radius: var(--ods-radius-full); }
+.ods-timeline-indicator__content { display: flex; align-items: center; justify-content: center; box-sizing: border-box; border-radius: var(--ods-radius-full); color: var(--ods-colours-basic-text-on-accent); }
+.ods-timeline-indicator__content { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }
+.ods-timeline-indicator--small .ods-timeline-indicator__content { width: var(--ods-sizing-component-4); height: var(--ods-sizing-component-4); }
+
+.ods-timeline-indicator--current .ods-timeline-indicator__bg { padding: var(--ods-spacing-component-2); background: var(--ods-colours-shades-accents-accent-subtle); }
+.ods-timeline-indicator--current .ods-timeline-indicator__content { width: var(--ods-sizing-component-6); height: var(--ods-sizing-component-6); background: var(--ods-colours-basic-accent); }
+.ods-timeline-indicator--current.ods-timeline-indicator--small .ods-timeline-indicator__content { width: var(--ods-sizing-component-4); height: var(--ods-sizing-component-4); }
+.ods-timeline-indicator--next .ods-timeline-indicator__content { background: var(--ods-colours-shades-neutral-shades-200); }
+.ods-timeline-indicator--pending .ods-timeline-indicator__content { border: var(--ods-strokes-1) dashed var(--ods-colours-basic-stroke); }
+.ods-timeline-indicator--success .ods-timeline-indicator__content { background: var(--ods-colours-functional-success-standard); }
+.ods-timeline-indicator--error .ods-timeline-indicator__content { background: var(--ods-colours-functional-destructive-standard); }
+.ods-timeline-indicator--error.ods-timeline-indicator--small .ods-timeline-indicator__content { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); background: none; color: var(--ods-colours-functional-destructive-standard); }
+.ods-timeline-indicator--standard .ods-timeline-indicator__icon { width: var(--ods-sizing-component-6); height: var(--ods-sizing-component-6); }
+.ods-timeline-indicator--error.ods-timeline-indicator--small .ods-timeline-indicator__icon { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }

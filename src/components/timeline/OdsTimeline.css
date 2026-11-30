@@ -1,0 +1,25 @@
+/* ODS Timeline – values taken 1:1 from the Figma bindings */
+.ods-timeline { display: flex; box-sizing: border-box; width: 100%; min-height: var(--ods-sizing-minimum-tappable-area); }
+.ods-timeline--horizontal { flex-direction: column; }
+.ods-timeline--vertical { flex-direction: row; }
+.ods-timeline__step { display: flex; align-items: center; }
+.ods-timeline--horizontal .ods-timeline__step { flex-direction: row; }
+.ods-timeline--vertical .ods-timeline__step { flex-direction: column; flex: none; }
+.ods-timeline__divider { flex: 1 1 auto; }
+.ods-timeline__body { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.ods-timeline__status {
+  display: flex; align-items: center; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-microcopy-bold-font-family), sans-serif; font-size: var(--ods-typography-microcopy-bold-size);
+  font-weight: var(--ods-typography-microcopy-bold-weight); line-height: var(--ods-typography-microcopy-bold-line-height); letter-spacing: var(--ods-typography-microcopy-bold-letter-spacing);
+}
+.ods-timeline__content, .ods-timeline__action { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+
+.ods-timeline--horizontal .ods-timeline__status { padding-inline-start: var(--ods-spacing-component-3); }
+.ods-timeline--horizontal .ods-timeline__content { padding: var(--ods-spacing-component-3); }
+.ods-timeline--horizontal .ods-timeline__action { padding: 0 var(--ods-spacing-component-5) var(--ods-spacing-component-0) var(--ods-spacing-component-3); }
+
+/* Vertical: the status sits on the indicator's centre line (32px box, 16px text) */
+.ods-timeline--vertical .ods-timeline__status { min-height: var(--ods-sizing-component-12); }
+.ods-timeline--vertical .ods-timeline__content { padding: var(--ods-spacing-component-3) var(--ods-spacing-component-0) var(--ods-spacing-component-3) 0; }
+.ods-timeline--vertical .ods-timeline__action { padding: var(--ods-spacing-component-3) var(--ods-spacing-component-3) var(--ods-spacing-component-5) 0; }
+.ods-timeline--vertical .ods-timeline__divider { align-self: center; width: var(--ods-sizing-component-1); }
