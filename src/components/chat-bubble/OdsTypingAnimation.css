@@ -1,0 +1,17 @@
+/* [Sub] ODS Typing Animation – values taken 1:1 from the Figma bindings */
+.ods-typing-animation { display: inline-flex; align-items: center; justify-content: center; gap: var(--ods-spacing-component-1); padding: var(--ods-spacing-component-5); }
+.ods-typing-animation__dot {
+  width: var(--ods-sizing-component-3); height: var(--ods-sizing-component-3); border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-text-recessive);
+}
+.ods-typing-animation--one .ods-typing-animation__dot:nth-child(1),
+.ods-typing-animation--two .ods-typing-animation__dot:nth-child(2),
+.ods-typing-animation--three .ods-typing-animation__dot:nth-child(3) { background: var(--ods-colours-basic-text); }
+.ods-typing-animation--animated .ods-typing-animation__dot { animation: ods-typing-animation 1.2s infinite; }
+.ods-typing-animation--animated .ods-typing-animation__dot:nth-child(2) { animation-delay: 0.4s; }
+.ods-typing-animation--animated .ods-typing-animation__dot:nth-child(3) { animation-delay: 0.8s; }
+@keyframes ods-typing-animation {
+  0%, 33% { background: var(--ods-colours-basic-text); }
+  34%, 100% { background: var(--ods-colours-basic-text-recessive); }
+}
+@media (prefers-reduced-motion: reduce) { .ods-typing-animation--animated .ods-typing-animation__dot { animation: none; } }

@@ -1,0 +1,30 @@
+/* ODS Chat Bubble – values taken 1:1 from the Figma bindings (incl. the Figma-only Chat Text bubbles) */
+.ods-chat-bubble { display: flex; align-items: flex-start; gap: var(--ods-spacing-component-2); box-sizing: border-box; width: 100%; font-family: var(--ods-typography-body-m-regular-font-family), sans-serif; }
+.ods-chat-bubble__avatar { display: flex; flex: none; min-width: var(--ods-sizing-component-10); min-height: var(--ods-sizing-component-10); }
+.ods-chat-bubble__content { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.ods-chat-bubble--outgoing .ods-chat-bubble__content { align-items: flex-end; }
+.ods-chat-bubble__group { display: flex; flex-direction: column; align-items: flex-start; gap: var(--ods-spacing-component-2); padding-right: var(--ods-spacing-component-9); }
+.ods-chat-bubble--outgoing .ods-chat-bubble__group { align-items: flex-end; padding-right: 0; padding-left: var(--ods-spacing-component-9); }
+.ods-chat-bubble__message {
+  box-sizing: border-box; max-width: 100%; padding: var(--ods-spacing-component-3) var(--ods-spacing-component-5);
+  border-radius: var(--ods-radius-small);
+  background: var(--ods-colours-basic-background-subtle); color: var(--ods-colours-basic-text);
+  font-size: var(--ods-typography-body-m-regular-size); font-weight: var(--ods-typography-body-m-regular-weight);
+  line-height: var(--ods-typography-body-m-regular-line-height); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing);
+  overflow-wrap: anywhere;
+}
+.ods-chat-bubble--incoming .ods-chat-bubble__message--first { border-top-left-radius: var(--ods-radius-zero); }
+.ods-chat-bubble--outgoing .ods-chat-bubble__message { background: var(--ods-colours-basic-accent-secondary); color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-chat-bubble--outgoing .ods-chat-bubble__message--first { border-top-right-radius: var(--ods-radius-zero); }
+.ods-chat-bubble__message--slot { padding: 0; overflow: hidden; }
+.ods-chat-bubble__message--typing { padding: 0; }
+.ods-chat-bubble__footer { display: flex; align-items: center; }
+.ods-chat-bubble--outgoing .ods-chat-bubble__footer { justify-content: flex-end; }
+.ods-chat-bubble__helper-text {
+  display: flex; align-items: center; height: var(--ods-sizing-minimum-tappable-area); box-sizing: border-box;
+  padding: var(--ods-spacing-component-4) var(--ods-spacing-component-3) var(--ods-spacing-component-4) 0;
+  color: var(--ods-colours-basic-text-recessive);
+  font-size: var(--ods-typography-body-s-regular-size); font-weight: var(--ods-typography-body-s-regular-weight);
+  line-height: var(--ods-typography-body-s-regular-line-height); letter-spacing: var(--ods-typography-body-s-regular-letter-spacing);
+}
+.ods-chat-bubble__actions { display: flex; align-items: center; padding: var(--ods-spacing-component-1) 0; }
