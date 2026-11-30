@@ -1,0 +1,77 @@
+/* ODS Choice Card – values from Figma bindings (119028:6199) */
+.ods-choice-card {
+  position: relative; box-sizing: border-box; display: flex; flex-direction: column; width: 100%;
+  cursor: pointer; color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-medium);
+}
+.ods-choice-card--custom-height { height: 100%; }
+.ods-choice-card__input { position: absolute; opacity: 0; width: var(--ods-sizing-component-1); height: var(--ods-sizing-component-1); margin: 0; pointer-events: none; }
+
+.ods-choice-card__container {
+  box-sizing: border-box; display: flex; flex: 1 1 auto; overflow: hidden;
+  background: var(--ods-colours-basic-background); border-radius: var(--ods-radius-medium);
+}
+.ods-choice-card--outline .ods-choice-card__container { background: none; border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+
+.ods-choice-card__content { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.ods-choice-card__top { display: flex; flex-direction: row; flex: 1 1 auto; gap: var(--ods-spacing-component-5); }
+.ods-choice-card--control-left .ods-choice-card__top { padding-inline-end: var(--ods-spacing-component-7); }
+
+.ods-choice-card__slot {
+  box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0;
+  padding: var(--ods-spacing-component-7) var(--ods-spacing-component-0) var(--ods-spacing-component-7) var(--ods-spacing-component-7);
+}
+.ods-choice-card--control-left .ods-choice-card__slot { padding: var(--ods-spacing-component-7) var(--ods-spacing-component-7) var(--ods-spacing-component-7) var(--ods-spacing-component-0); }
+.ods-choice-card__heading {
+  font-family: var(--ods-typography-title-s-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-s-size);
+  line-height: var(--ods-typography-title-s-line-height); font-weight: var(--ods-typography-title-s-weight); letter-spacing: var(--ods-typography-title-s-letter-spacing);
+}
+
+.ods-choice-card__indicators { display: flex; flex-direction: column; flex: none; align-items: flex-start; }
+.ods-choice-card__indicators--right { padding: var(--ods-spacing-component-6) var(--ods-spacing-component-7) var(--ods-spacing-component-7) 0; }
+.ods-choice-card__indicators--left { padding: var(--ods-spacing-component-6) var(--ods-spacing-component-0) var(--ods-spacing-component-7) var(--ods-spacing-component-7); }
+.ods-choice-card__checkmark {
+  display: flex; align-items: center; justify-content: center;
+  width: var(--ods-sizing-component-12); height: var(--ods-sizing-component-12);
+}
+
+/* Anchored Image Slot – 120px wide, 180px image centred and bottom-aligned, clipped */
+.ods-choice-card__anchored {
+  position: relative; display: flex; flex: none; align-self: stretch; overflow: hidden;
+  width: calc(var(--ods-dimension-24) + var(--ods-dimension-6)); border-radius: var(--ods-radius-large);
+}
+.ods-choice-card__anchored-img {
+  position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: calc(var(--ods-dimension-40) + var(--ods-dimension-5)); height: calc(var(--ods-dimension-40) + var(--ods-dimension-5)); object-fit: cover;
+}
+
+.ods-choice-card__bottom {
+  box-sizing: border-box; display: flex; flex-direction: row;
+  padding: 0 var(--ods-spacing-component-7) var(--ods-spacing-component-7) var(--ods-spacing-component-7);
+}
+
+/* Selected – 2px "Selection Border" */
+.ods-choice-card__selection-border {
+  display: none; position: absolute; inset: 0; pointer-events: none;
+  border: var(--ods-strokes-2) solid var(--ods-colours-basic-stroke); border-radius: var(--ods-radius-medium);
+}
+.ods-choice-card--selected .ods-choice-card__selection-border { display: block; }
+
+/* States */
+.ods-choice-card:hover .ods-choice-card__container { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-choice-card:active .ods-choice-card__container { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-choice-card--outline:hover .ods-choice-card__container { border-color: var(--ods-colours-interaction-states-hover-stroke-subtle-hover); }
+.ods-choice-card--outline:active .ods-choice-card__container { border-color: var(--ods-colours-interaction-states-pressed-stroke-subtle-pressed); }
+.ods-choice-card--outline.ods-choice-card--selected .ods-choice-card__container { border-color: var(--ods-colours-basic-stroke-subtle); }
+/* Figma "#NE Focus": 2px ring 8px outside (radius 16 + 8 = 24) */
+.ods-choice-card:has(.ods-choice-card__input:focus-visible) {
+  outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+  outline-offset: calc(var(--ods-spacing-component-2) + var(--ods-spacing-component-1));
+}
+
+/* Disabled */
+.ods-choice-card--disabled { cursor: not-allowed; }
+.ods-choice-card--disabled .ods-choice-card__container,
+.ods-choice-card--disabled:hover .ods-choice-card__container,
+.ods-choice-card--disabled:active .ods-choice-card__container { background: var(--ods-colours-interaction-states-disabled-background-disabled); }
+.ods-choice-card--outline.ods-choice-card--disabled .ods-choice-card__container { border-color: var(--ods-colours-interaction-states-disabled-stroke-subtle-disabled); }
+.ods-choice-card--outline.ods-choice-card--disabled.ods-choice-card--selected .ods-choice-card__container { border-color: var(--ods-colours-basic-stroke-subtle); }

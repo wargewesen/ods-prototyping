@@ -1,0 +1,2 @@
+/* [Sub] ODS Control Container – hug wrapper around the ODS Radio / Checkbox / Switch Icon (119028:5958) */
+.ods-control-container { display: inline-flex; flex: none; pointer-events: none; }
