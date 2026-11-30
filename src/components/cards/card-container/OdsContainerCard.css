@@ -1,0 +1,58 @@
+/* ODS Container Card – values from Figma bindings (118996:19021) */
+.ods-container-card {
+  box-sizing: border-box; display: flex; flex-direction: row; width: 100%; overflow: hidden;
+  color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-large);
+}
+.ods-container-card--filled { background: var(--ods-colours-basic-background); }
+.ods-container-card--outline { border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+.ods-container-card--custom-height { height: 100%; }
+.ods-container-card--image-top, .ods-container-card--image-bottom, .ods-container-card--image-full { flex-direction: column; }
+.ods-container-card--image-left, .ods-container-card--image-right { align-items: center; }
+.ods-container-card--custom-height.ods-container-card--image-left,
+.ods-container-card--custom-height.ods-container-card--image-right { align-items: stretch; }
+
+/* Image */
+.ods-container-card__image { position: relative; flex: none; overflow: hidden; }
+.ods-container-card--image-top .ods-container-card__image,
+.ods-container-card--image-bottom .ods-container-card__image,
+.ods-container-card--image-full .ods-container-card__image { width: 100%; aspect-ratio: 16 / 9; }
+.ods-container-card--custom-height.ods-container-card--image-full .ods-container-card__image { flex: 1 1 auto; aspect-ratio: auto; }
+.ods-container-card--image-left .ods-container-card__image,
+.ods-container-card--image-right .ods-container-card__image { flex: 1 1 0; align-self: stretch; }
+.ods-container-card--ghost:not(.ods-container-card--image-full) .ods-container-card__image { border-radius: var(--ods-radius-large); }
+.ods-container-card__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.ods-container-card__image-overlay-slot {
+  position: absolute; inset: 0; box-sizing: border-box; display: flex; flex-direction: row; align-items: flex-start;
+  gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-7);
+}
+
+/* Content */
+.ods-container-card__content { display: flex; flex-direction: row; gap: var(--ods-spacing-component-5); flex: 1 1 auto; min-width: 0; }
+.ods-container-card--image-left .ods-container-card__content,
+.ods-container-card--image-right .ods-container-card__content { flex: 1 1 0; }
+.ods-container-card__slots { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.ods-container-card__content-slot { box-sizing: border-box; display: flex; flex-direction: column; padding: var(--ods-spacing-component-7); }
+.ods-container-card--custom-height .ods-container-card__content-slot { flex: 1 1 auto; }
+.ods-container-card__action-slot {
+  box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start;
+  padding: var(--ods-spacing-component-5) var(--ods-spacing-component-7) var(--ods-spacing-component-7);
+}
+.ods-container-card__example { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-container-card__heading {
+  font-family: var(--ods-typography-title-s-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-s-size);
+  line-height: var(--ods-typography-title-s-line-height); font-weight: var(--ods-typography-title-s-weight); letter-spacing: var(--ods-typography-title-s-letter-spacing);
+}
+.ods-container-card__body {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+
+/* Anchored Image Slot – 176px wide, 160px image bottom-aligned, clipped */
+.ods-container-card__anchored {
+  position: relative; display: flex; flex: none; align-self: stretch; overflow: hidden;
+  width: calc(var(--ods-dimension-40) + var(--ods-dimension-4)); border-radius: var(--ods-radius-large);
+}
+.ods-container-card__anchored-img {
+  position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: var(--ods-dimension-40); height: var(--ods-dimension-40); object-fit: cover;
+}
