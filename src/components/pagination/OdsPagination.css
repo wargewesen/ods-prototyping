@@ -1,0 +1,13 @@
+/* ODS Pagination / Compressed / Table – values from Figma bindings */
+.ods-pagination { display: inline-flex; align-items: center; }
+.ods-pagination__list { display: flex; align-items: center; margin: 0; padding: 0; list-style: none; }
+.ods-pagination__compressed { display: inline-flex; align-items: center; }
+.ods-pagination-compressed { display: flex; align-items: center; gap: var(--ods-spacing-component-10); }
+.ods-pagination-table { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--ods-spacing-component-7); width: 100%; }
+.ods-pagination-table--end { justify-content: flex-end; }
+/* Figma-only Items Per Page: content padding 0 12 0 16, gap 8; "10" + "per page" gap 2 */
+.ods-pagination__items-per-page .ods-pagination-pill__content { padding: 0 var(--ods-spacing-component-4) 0 var(--ods-spacing-component-5); }
+.ods-pagination__per-page { display: inline-flex; gap: var(--ods-spacing-component-1); }
+.ods-pagination__items-per-page .ods-pagination-pill__chevron,
+.ods-pagination__go-to-page .ods-pagination-pill__chevron { color: var(--ods-colours-basic-text-recessive); }
+.ods-pagination__items-per-page .ods-pagination-pill__flyout { left: 0; transform: none; }

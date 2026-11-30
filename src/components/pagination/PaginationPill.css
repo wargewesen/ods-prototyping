@@ -1,0 +1,24 @@
+/* Pill trigger used by Pagination Item Dropdown / Items Per Page / Go To Page */
+.ods-pagination-pill { position: relative; display: inline-flex; flex: none; }
+.ods-pagination-pill__trigger {
+  all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; flex-direction: column; justify-content: center;
+  height: var(--ods-sizing-minimum-tappable-area); min-width: var(--ods-sizing-component-15); padding: 0 var(--ods-spacing-component-1);
+  border-radius: var(--ods-radius-full); color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-pagination-pill__content {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--ods-spacing-component-3);
+  min-height: var(--ods-sizing-component-13); padding: 0 var(--ods-spacing-component-5); border-radius: var(--ods-radius-full);
+  white-space: nowrap;
+}
+.ods-pagination-pill__trigger:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-pagination-pill__trigger:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+/* Figma "#NE Focus": ring 6px outside the 48px pill */
+.ods-pagination-pill__trigger:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: calc(var(--ods-spacing-component-2) + var(--ods-spacing-component-1)); }
+.ods-pagination-pill__trigger:disabled { cursor: not-allowed; background: none; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-pagination-pill__trigger:disabled * { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-pagination-pill__chevron { color: currentColor; }
+.ods-pagination-pill__flyout { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); z-index: 2; margin-top: var(--ods-spacing-component-2); }
+.ods-pagination-pill__recessive { color: var(--ods-colours-basic-text-recessive); }
+.ods-pagination-item-dropdown__count { display: inline-flex; gap: var(--ods-spacing-component-2); }

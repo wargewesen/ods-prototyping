@@ -1,0 +1,18 @@
+/* [Sub] ODS Page Number – Figma 15662:6800 */
+.ods-page-number {
+  all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; flex-direction: column; align-items: center; flex: none;
+  min-width: var(--ods-sizing-component-14); min-height: var(--ods-sizing-component-14);
+  padding: var(--ods-spacing-component-4) 0 var(--ods-spacing-component-2); border-radius: var(--ods-radius-small);
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-page-number__label { display: inline-flex; align-items: center; justify-content: center; min-height: var(--ods-sizing-component-10); }
+.ods-page-number__dot { display: block; width: var(--ods-sizing-component-3); height: var(--ods-sizing-component-3); border-radius: var(--ods-radius-full); background: currentColor; }
+.ods-page-number:hover { color: var(--ods-colours-interaction-states-hover-text-hover); }
+.ods-page-number:active { color: var(--ods-colours-interaction-states-pressed-text-pressed); }
+.ods-page-number--selected { color: var(--ods-colours-basic-accent); }
+.ods-page-number--selected:hover { color: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-page-number--selected:active { color: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-page-number:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: 0; }
+.ods-page-number--dots { cursor: default; color: var(--ods-colours-basic-text); }
