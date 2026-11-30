@@ -1,0 +1,15 @@
+/* ODS Checkbox Group – values from Figma bindings (47890:11174); title text unbound in Figma (22/655/22) */
+.ods-checkbox-group { display: flex; flex-direction: column; box-sizing: border-box; padding-block: var(--ods-spacing-component-3); border-radius: var(--ods-radius-extra-small); }
+.ods-checkbox-group--large { gap: var(--ods-spacing-component-3); }
+.ods-checkbox-group--small { gap: var(--ods-spacing-component-2); }
+
+.ods-checkbox-group__title {
+  padding: var(--ods-spacing-component-2) var(--ods-spacing-component-1);
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; font-size: var(--ods-font-sizes-22);
+  font-weight: var(--ods-font-weights-655); line-height: var(--ods-line-heights-100);
+}
+.ods-checkbox-group__nested { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); }
+.ods-checkbox-group--large .ods-checkbox-group__second-level { padding-left: var(--ods-spacing-component-10); }
+.ods-checkbox-group--small .ods-checkbox-group__second-level { padding-left: var(--ods-spacing-component-8); }
+.ods-checkbox-group__message { padding-inline: var(--ods-spacing-component-1); }

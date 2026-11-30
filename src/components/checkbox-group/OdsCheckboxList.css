@@ -1,0 +1,4 @@
+/* [Sub] ODS Checkbox List Large / Small */
+.ods-checkbox-list { display: flex; flex-direction: column; }
+.ods-checkbox-list--large { gap: var(--ods-spacing-component-1); }
+.ods-checkbox-list--small { gap: var(--ods-spacing-component-0); }
