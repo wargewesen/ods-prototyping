@@ -1,0 +1,51 @@
+/* ODS Footer + sub components – Figma page 2755:57797. Black/white sections via data-ods-scheme, breakpoint via data-ods-breakpoint. */
+.ods-footer { display: flex; flex-direction: column; width: 100%; box-sizing: border-box; }
+.ods-footer *, .ods-footer *::before, .ods-footer *::after { box-sizing: border-box; }
+
+/* [Sub] Footer Menu Item */
+.ods-footer-menu-item { display: inline-flex; align-items: center; min-height: var(--ods-sizing-minimum-tappable-area); color: var(--ods-colours-basic-text); text-decoration: none; border-radius: var(--ods-radius-extra-small); font-family: var(--ods-typography-body-m-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-regular-size); line-height: var(--ods-typography-body-m-regular-line-height); font-weight: var(--ods-typography-body-m-regular-weight); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing); }
+.ods-footer-menu-item--small { font-family: var(--ods-typography-body-s-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-s-regular-size); line-height: var(--ods-typography-body-s-regular-line-height); font-weight: var(--ods-typography-body-s-regular-weight); letter-spacing: var(--ods-typography-body-s-regular-letter-spacing); }
+.ods-footer-menu-item--fill { display: flex; width: 100%; }
+.ods-footer-menu-item:hover { color: var(--ods-colours-interaction-states-hover-text-hover); text-decoration: underline; }
+.ods-footer-menu-item:active { color: var(--ods-colours-interaction-states-pressed-text-pressed); }
+.ods-footer-menu-item:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-1); }
+.ods-footer-menu-item--disabled, .ods-footer-menu-item--disabled:hover { cursor: not-allowed; text-decoration: none; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+
+/* [Sub] Footer Minimal */
+.ods-footer-minimal { width: 100%; background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text); }
+.ods-footer-minimal__container { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--ods-spacing-component-9); max-width: calc(var(--ods-columns-12-columns) + 2 * var(--ods-spacing-component-7)); margin: 0 auto; padding: var(--ods-spacing-component-4) var(--ods-spacing-component-7); }
+.ods-footer-minimal__copyright { display: flex; align-items: center; min-height: var(--ods-sizing-component-14); margin: 0; font-family: var(--ods-typography-body-m-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-regular-size); line-height: var(--ods-typography-body-m-regular-line-height); font-weight: var(--ods-typography-body-m-regular-weight); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing); }
+.ods-footer-minimal__list { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--ods-spacing-component-10); margin: 0; padding: 0; list-style: none; }
+.ods-footer-minimal--medium .ods-footer-minimal__container { flex-direction: column; gap: 0; }
+.ods-footer-minimal--small .ods-footer-minimal__container { flex-direction: column; flex-wrap: nowrap; gap: 0; max-width: none; }
+.ods-footer-minimal--small .ods-footer-minimal__list { flex-direction: column; align-items: stretch; width: 100%; }
+
+/* Figma-only Footer Logo */
+.ods-footer-logo { width: 100%; background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text); padding: var(--ods-spacing-component-8) var(--ods-spacing-component-7); }
+.ods-footer--small .ods-footer-logo { padding-block: var(--ods-spacing-layout-3); }
+.ods-footer-logo--with-social-icons { padding-block: var(--ods-spacing-layout-5); }
+.ods-footer-logo__container { display: flex; align-items: center; justify-content: center; gap: var(--ods-spacing-component-7); max-width: var(--ods-columns-12-columns); margin: 0 auto; }
+.ods-footer-logo--with-social-icons .ods-footer-logo__container, .ods-footer-logo--with-slot .ods-footer-logo__container { justify-content: space-between; }
+.ods-footer--small .ods-footer-logo--with-social-icons .ods-footer-logo__container, .ods-footer--small .ods-footer-logo--with-slot .ods-footer-logo__container { flex-direction: column; align-items: center; }
+.ods-footer-logo__logo .ods-logo { width: var(--ods-sizing-component-15); height: var(--ods-sizing-component-15); }
+.ods-footer-logo__social { display: flex; flex-direction: column; gap: var(--ods-spacing-component-5); padding-right: var(--ods-spacing-component-10); }
+.ods-footer--small .ods-footer-logo__social { padding-right: 0; align-items: center; }
+.ods-footer-logo__social-label { padding: 0 var(--ods-spacing-component-5); font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size); line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing); }
+.ods-footer-logo__social-icons { display: flex; gap: var(--ods-spacing-component-5); margin: 0; padding: 0; list-style: none; }
+
+/* [Sub] Extended Nav + Figma-only Footer Category / Category Small */
+.ods-extended-nav { width: 100%; background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text); padding: var(--ods-spacing-component-7) 0; }
+.ods-extended-nav__container { display: flex; align-items: flex-start; max-width: var(--ods-columns-12-columns); margin: 0 auto; }
+.ods-extended-nav--medium .ods-extended-nav__container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--ods-spacing-component-7); }
+.ods-extended-nav--small { padding: 0 var(--ods-spacing-component-7) var(--ods-spacing-component-5); }
+.ods-extended-nav--small .ods-extended-nav__container { flex-direction: column; align-items: stretch; max-width: none; }
+.ods-footer-category { flex: 1 1 0; min-width: 0; padding-right: var(--ods-spacing-layout-3); }
+.ods-footer-category__label { margin: 0; padding: var(--ods-spacing-component-5) 0; font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size); line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing); }
+.ods-footer-category__list { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
+.ods-footer-category__list[hidden] { display: none; }
+.ods-footer-category-small { display: flex; flex-direction: column; }
+.ods-footer-category-small .ods-footer-category__list { padding-bottom: var(--ods-spacing-component-3); }
+.ods-footer-category-small__label { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: var(--ods-spacing-component-7); min-height: var(--ods-sizing-component-14); padding: var(--ods-spacing-component-2) 0; color: var(--ods-colours-basic-text); font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size); line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing); }
+.ods-footer-category-small__icon { display: inline-flex; align-items: center; justify-content: center; width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area); }
+.ods-footer-category-small__label:hover { color: var(--ods-colours-interaction-states-hover-text-hover); }
+.ods-footer-category-small__label:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); }
