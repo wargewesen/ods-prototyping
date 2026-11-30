@@ -1,0 +1,90 @@
+/* ODS Card Product ([Legacy]) + sub components – values from the Figma bindings (83786:17516) */
+.ods-card-product { box-sizing: border-box; display: flex; flex-direction: column; gap: var(--ods-spacing-component-5); color: var(--ods-colours-basic-text); }
+.ods-card-product--small-h { flex-direction: row; width: var(--ods-columns-6-columns); }
+.ods-card-product--small-v { width: var(--ods-columns-3-columns); }
+.ods-card-product--medium, .ods-card-product--large { width: var(--ods-columns-6-columns); }
+.ods-card-product:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); border-radius: var(--ods-radius-medium); }
+
+/* Image card */
+.ods-card-product__card {
+  box-sizing: border-box; position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: stretch;
+  gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-5); border-radius: var(--ods-radius-medium);
+}
+.ods-card-product--small-h .ods-card-product__card, .ods-card-product--small-h .ods-card-product__description { flex: 1 1 0; min-width: 0; }
+.ods-card-product--small-h .ods-card-product__card { align-self: flex-start; }
+.ods-card-product--medium .ods-card-product__card {
+  gap: var(--ods-spacing-component-4); border-radius: var(--ods-radius-large);
+  padding: var(--ods-spacing-component-4) var(--ods-spacing-component-7) var(--ods-spacing-component-7);
+}
+.ods-card-product--large .ods-card-product__card {
+  gap: var(--ods-spacing-component-5); border-radius: var(--ods-radius-large);
+  padding: var(--ods-spacing-component-6) var(--ods-spacing-component-8) var(--ods-spacing-component-8);
+}
+.ods-card-product__bg { position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--ods-colours-basic-background-card); transition: inset 120ms ease-out; }
+.ods-card-product:hover .ods-card-product__bg { inset: calc(-1 * var(--ods-sizing-component-3)); }
+.ods-card-product__image { display: flex; align-items: center; justify-content: center; height: var(--ods-dimension-40); }
+.ods-card-product--medium .ods-card-product__image { height: calc(var(--ods-dimension-40) + var(--ods-dimension-10)); }
+.ods-card-product--large .ods-card-product__image { height: calc(var(--ods-dimension-32) * 2); }
+.ods-card-product__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ods-card-product__swatches { padding-top: var(--ods-spacing-component-4); }
+.ods-card-product--large .ods-card-product__swatches { padding-top: var(--ods-spacing-component-5); }
+
+/* Description */
+.ods-card-product__description { display: flex; flex-direction: column; gap: var(--ods-spacing-component-7); }
+.ods-card-product--small-h .ods-card-product__description { padding-top: var(--ods-spacing-component-3); }
+.ods-card-product__slot { display: flex; flex-direction: column; min-width: 0; }
+.ods-card-product__energy { display: flex; align-items: center; }
+.ods-card-product__actions { display: flex; flex-direction: row; align-items: center; gap: var(--ods-spacing-component-5); }
+
+/* Preferred content */
+.ods-card-product__desc, .ods-card-product__price { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-card-product__heading, .ods-card-product__price-value {
+  font-family: var(--ods-typography-subtitle-font-family), system-ui, sans-serif; font-size: var(--ods-typography-subtitle-size);
+  line-height: var(--ods-typography-subtitle-line-height); font-weight: var(--ods-typography-subtitle-weight); letter-spacing: var(--ods-typography-subtitle-letter-spacing);
+}
+.ods-card-product__body, .ods-card-product__spec {
+  color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-body-m-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-regular-size);
+  line-height: var(--ods-typography-body-m-regular-line-height); font-weight: var(--ods-typography-body-m-regular-weight); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing);
+}
+.ods-card-product__specs { display: flex; flex-direction: column; gap: var(--ods-spacing-component-0); margin: 0; padding: 0; list-style: none; }
+.ods-card-product__spec { display: flex; align-items: flex-start; gap: var(--ods-spacing-component-2); }
+.ods-card-product__spec .ods-icon { margin-top: var(--ods-spacing-component-1); color: var(--ods-colours-basic-text); }
+.ods-card-product__features { display: flex; flex-wrap: wrap; gap: var(--ods-spacing-component-2); }
+.ods-card-product__price-main { display: flex; flex-direction: column; gap: var(--ods-spacing-component-2); }
+.ods-card-product__price-label { color: var(--ods-colours-basic-text-recessive); }
+.ods-card-product__support, .ods-product-card-colors__count {
+  color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-microcopy-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-microcopy-regular-size);
+  line-height: var(--ods-typography-microcopy-regular-line-height); font-weight: var(--ods-typography-microcopy-regular-weight); letter-spacing: var(--ods-typography-microcopy-regular-letter-spacing);
+}
+
+/* [Sub] ODS Product Card Tag */
+.ods-product-card-tag {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  padding: var(--ods-spacing-component-2) var(--ods-spacing-component-3); border-radius: var(--ods-radius-extra-small);
+  color: var(--ods-colours-basic-text); background: var(--ods-colours-basic-background);
+}
+.ods-product-card-tag--discount { color: var(--ods-colours-basic-text-on-accent); background: var(--ods-colours-basic-accent); }
+.ods-product-card-tag--pre-order { color: var(--ods-colours-basic-text-on-accent); background: var(--ods-colours-functional-success-standard); }
+
+/* [Sub] ODS Product Card Colors */
+.ods-product-card-colors {
+  box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: var(--ods-spacing-component-2);
+  height: var(--ods-sizing-component-7); padding: 0 var(--ods-spacing-component-3);
+}
+.ods-product-card-colors__list { display: flex; align-items: center; gap: var(--ods-spacing-component-2); }
+.ods-product-card-colors__swatch {
+  box-sizing: border-box; width: var(--ods-sizing-component-5); height: var(--ods-sizing-component-5); border-radius: var(--ods-radius-full);
+  border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); background: var(--ods-core-colours-base-white);
+}
+.ods-product-card-colors__swatch--2 { background: var(--ods-core-colours-base-black); }
+.ods-product-card-colors__swatch--3 { background: var(--ods-colours-shades-neutral-shades-300); }
+.ods-product-card-colors__swatch--4 { background: var(--ods-colours-shades-accent-shades-accent-subtle); }
+.ods-product-card-colors__swatch--5 { background: var(--ods-colours-shades-secondary-accent-shades-secondary-accent-subtle); }
+
+/* [Sub] ODS Top Content Large / Small */
+.ods-top-content { box-sizing: border-box; display: flex; flex-direction: row; align-items: center; justify-content: space-between; height: var(--ods-sizing-component-11); }
+.ods-top-content--large { height: var(--ods-sizing-component-14); }
+.ods-top-content__tag { display: flex; flex-direction: column; align-items: flex-start; }
+.ods-top-content__energy { display: flex; flex: none; }
