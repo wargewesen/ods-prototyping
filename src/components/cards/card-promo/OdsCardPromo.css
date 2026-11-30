@@ -1,0 +1,55 @@
+/* ODS Card Promo ([Legacy]) + content panels – values from the Figma bindings (70154:2978) */
+.ods-card-promo {
+  box-sizing: border-box; position: relative; isolation: isolate; overflow: hidden; display: flex; width: 100%;
+  color: var(--ods-colours-basic-text);
+}
+.ods-card-promo--xl-desktop {
+  flex-direction: row; align-items: center; border-radius: var(--ods-radius-extra-extra-large);
+  padding: var(--ods-spacing-component-8) 0 var(--ods-spacing-component-8) var(--ods-spacing-component-8);
+}
+.ods-card-promo--s-mobile {
+  flex-direction: column; justify-content: flex-end; gap: var(--ods-spacing-layout-6);
+  padding: var(--ods-spacing-component-3); border-radius: var(--ods-radius-medium);
+}
+.ods-card-promo__media { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.ods-card-promo__fade {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: -1; height: 40%;
+  background: linear-gradient(to bottom, transparent, var(--ods-core-colours-base-black));
+}
+.ods-card-promo__spacer { flex: 1 1 auto; min-height: calc(var(--ods-dimension-40) * 2); }
+
+/* Content panels */
+.ods-content-panel { box-sizing: border-box; position: relative; display: flex; flex-direction: column; background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text); }
+.ods-content-panel--desktop {
+  justify-content: space-between; gap: var(--ods-spacing-layout-5); flex: none;
+  width: calc(var(--ods-dimension-40) * 2 + var(--ods-dimension-10)); min-height: calc(var(--ods-dimension-40) * 3 + var(--ods-dimension-14) + var(--ods-dimension-6));
+  border-radius: var(--ods-radius-large);
+}
+.ods-content-panel--mobile { justify-content: flex-end; gap: var(--ods-spacing-component-8); padding: var(--ods-spacing-component-5); border-radius: var(--ods-radius-small); }
+.ods-content-panel__card-content { display: flex; flex-direction: column; gap: var(--ods-spacing-component-7); }
+.ods-content-panel--desktop .ods-content-panel__card-content { gap: var(--ods-spacing-component-10); padding: var(--ods-spacing-component-7) var(--ods-spacing-component-8) 0; }
+.ods-content-panel__content { display: flex; flex-direction: column; gap: var(--ods-spacing-component-4); }
+.ods-content-panel--desktop .ods-content-panel__content { gap: var(--ods-spacing-component-8); }
+.ods-content-panel__title {
+  font-family: var(--ods-typography-title-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-l-size);
+  line-height: var(--ods-typography-title-l-line-height); font-weight: var(--ods-typography-title-l-weight); letter-spacing: var(--ods-typography-title-l-letter-spacing);
+}
+.ods-content-panel__segments { display: flex; flex-direction: column; gap: var(--ods-spacing-component-5); }
+.ods-content-panel-segment { display: flex; flex-direction: column; gap: var(--ods-spacing-component-5); min-height: var(--ods-sizing-component-13); }
+.ods-content-panel-segment__text, .ods-content-panel__segment-text {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-content-panel__segment-text { min-height: var(--ods-sizing-component-13); }
+.ods-content-panel__actions-container { display: flex; flex-direction: column; gap: var(--ods-spacing-component-5); padding-bottom: var(--ods-spacing-component-7); }
+.ods-content-panel__actions { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: var(--ods-spacing-component-5); }
+.ods-content-panel--desktop .ods-content-panel__actions { padding: 0 var(--ods-spacing-component-8); }
+.ods-content-panel--mobile .ods-content-panel__actions { align-items: flex-end; }
+.ods-content-panel__controls { display: flex; flex-direction: row; align-items: center; }
+.ods-content-panel__scrollbar {
+  position: absolute; top: 0; right: 0; bottom: 0; display: flex; justify-content: center; box-sizing: border-box;
+  width: var(--ods-sizing-component-11); padding: var(--ods-spacing-component-9) var(--ods-spacing-component-3) 0;
+}
+.ods-content-panel__thumb { width: var(--ods-sizing-component-3); height: var(--ods-sizing-component-15); border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-stroke-subtle); }
+
+/* Carousel timer stand-in */
