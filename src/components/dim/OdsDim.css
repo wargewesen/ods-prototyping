@@ -1,0 +1,7 @@
+/* ODS Dim – values taken 1:1 from the Figma bindings */
+.ods-dim {
+  position: absolute; inset: 0; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--ods-colours-basic-modal-overlay);
+}
+.ods-dim--fixed { position: fixed; }
