@@ -1,0 +1,44 @@
+/* [Sub] ODS Card Engagement – values from Figma bindings (26121:4622) */
+.ods-card-engagement {
+  all: unset; box-sizing: border-box; position: relative; display: flex; flex-direction: column; width: 100%;
+  min-height: calc(var(--ods-dimension-24) + var(--ods-dimension-6)); /* 120 */
+  cursor: pointer; color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-medium); text-align: start;
+}
+.ods-card-engagement__background {
+  position: absolute; inset: 0; border-radius: var(--ods-radius-medium); overflow: hidden;
+  background: var(--ods-colours-basic-background-card);
+  transition: inset 0.15s ease;
+}
+/* Image container: 120px on the trailing side, 144px image left/centre aligned and clipped */
+.ods-card-engagement__image {
+  position: absolute; top: 0; right: 0; bottom: 0; width: calc(var(--ods-dimension-24) + var(--ods-dimension-6));
+  overflow: hidden; border-radius: 0 var(--ods-radius-medium) var(--ods-radius-medium) 0;
+  transition: top 0.15s ease, right 0.15s ease, bottom 0.15s ease, width 0.15s ease;
+}
+.ods-card-engagement__image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: left center; }
+.ods-card-engagement__label-container {
+  position: relative; box-sizing: border-box; display: flex; flex: 1 1 auto; align-items: center;
+  padding: var(--ods-spacing-component-4) var(--ods-dimension-36) var(--ods-spacing-component-4) var(--ods-spacing-component-7);
+}
+.ods-card-engagement__label {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+
+/* Hovered: background and image grow 4px outwards */
+.ods-card-engagement:hover .ods-card-engagement__background { inset: calc(-1 * var(--ods-spacing-component-2)); }
+.ods-card-engagement:hover .ods-card-engagement__image {
+  top: calc(-1 * var(--ods-spacing-component-2)); bottom: calc(-1 * var(--ods-spacing-component-2)); right: calc(-1 * var(--ods-spacing-component-2));
+  width: calc(var(--ods-dimension-24) + var(--ods-dimension-6) + var(--ods-spacing-component-2));
+}
+/* Pressed: back to the standard size */
+.ods-card-engagement:active .ods-card-engagement__background { inset: 0; }
+.ods-card-engagement:active .ods-card-engagement__image { top: 0; bottom: 0; right: 0; width: calc(var(--ods-dimension-24) + var(--ods-dimension-6)); }
+/* Figma "#NE Focus": 2px ring 4px outside (radius 16 + 2 = 18) */
+.ods-card-engagement:focus-visible {
+  outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+  outline-offset: var(--ods-spacing-component-1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ods-card-engagement__background, .ods-card-engagement__image { transition: none; }
+}

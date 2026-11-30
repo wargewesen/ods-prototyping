@@ -1,0 +1,3 @@
+/* ODS Card Carousel – values from Figma bindings (47894:5904) */
+.ods-card-carousel { display: flex; flex-direction: column; align-items: center; gap: var(--ods-spacing-component-3); width: 100%; }
+.ods-card-carousel__slide { display: flex; width: 100%; }
