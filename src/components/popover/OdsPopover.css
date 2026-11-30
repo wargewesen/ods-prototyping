@@ -1,0 +1,57 @@
+/* ODS Popover – values taken 1:1 from the Figma bindings.
+   Figma width 336px is unbound → 7 × --ods-sizing-component-14 (48px); radius 4px unbound → --ods-dimension-1 */
+.ods-popover {
+  position: relative; display: flex; flex-direction: column; box-sizing: border-box;
+  width: calc(var(--ods-sizing-component-14) * 7); max-width: 100%;
+  padding: var(--ods-spacing-component-4);
+  background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text);
+  border-radius: var(--ods-dimension-1);
+  font-family: var(--ods-typography-body-s-regular-font-family), sans-serif;
+}
+.ods-popover[hidden] { display: none; }
+.ods-popover__title-row { display: flex; align-items: center; gap: var(--ods-spacing-component-3); min-height: var(--ods-sizing-minimum-tappable-area); }
+.ods-popover__title { display: flex; align-items: center; flex: 1 1 auto; min-width: 0; }
+.ods-popover__label {
+  font-family: var(--ods-typography-body-s-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-s-bold-size); font-weight: var(--ods-typography-body-s-bold-weight);
+  line-height: var(--ods-typography-body-s-bold-line-height); letter-spacing: var(--ods-typography-body-s-bold-letter-spacing);
+}
+.ods-popover__body, .ods-popover__content { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-popover__text {
+  margin: 0;
+  font-size: var(--ods-typography-body-s-regular-size); font-weight: var(--ods-typography-body-s-regular-weight);
+  line-height: var(--ods-typography-body-s-regular-line-height); letter-spacing: var(--ods-typography-body-s-regular-letter-spacing);
+}
+.ods-popover__content-slot { display: flex; flex-direction: column; }
+.ods-popover__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ods-spacing-component-3) var(--ods-spacing-component-7); }
+
+/* Pin: 12 × 6 triangle, 12px from the start/end edge */
+.ods-popover::before {
+  content: ''; position: absolute; background: inherit;
+  width: var(--ods-sizing-component-6); height: calc(var(--ods-sizing-component-6) / 2);
+}
+.ods-popover--bottom::before { bottom: 100%; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.ods-popover--top::before { top: 100%; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.ods-popover--top.ods-popover--start::before, .ods-popover--bottom.ods-popover--start::before { left: var(--ods-sizing-component-6); }
+.ods-popover--top.ods-popover--end::before, .ods-popover--bottom.ods-popover--end::before { right: var(--ods-sizing-component-6); }
+.ods-popover--top.ods-popover--center::before, .ods-popover--bottom.ods-popover--center::before { left: calc(50% - var(--ods-sizing-component-6) / 2); }
+.ods-popover--right::before, .ods-popover--left::before { width: calc(var(--ods-sizing-component-6) / 2); height: var(--ods-sizing-component-6); }
+.ods-popover--right::before { right: 100%; clip-path: polygon(100% 0, 100% 100%, 0 50%); }
+.ods-popover--left::before { left: 100%; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.ods-popover--right.ods-popover--start::before, .ods-popover--left.ods-popover--start::before { top: var(--ods-sizing-component-6); }
+.ods-popover--right.ods-popover--end::before, .ods-popover--left.ods-popover--end::before { bottom: var(--ods-sizing-component-6); }
+.ods-popover--right.ods-popover--center::before, .ods-popover--left.ods-popover--center::before { top: calc(50% - var(--ods-sizing-component-6) / 2); }
+
+/* Anchored to a trigger */
+.ods-popover-anchor { position: relative; display: inline-flex; }
+.ods-popover--anchored { position: absolute; z-index: 10; max-width: calc(100vw - 2 * var(--ods-spacing-component-5)); }
+.ods-popover--anchored.ods-popover--bottom { top: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
+.ods-popover--anchored.ods-popover--top { bottom: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
+.ods-popover--anchored.ods-popover--right { left: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
+.ods-popover--anchored.ods-popover--left { right: calc(100% + var(--ods-sizing-component-6) / 2 + var(--ods-spacing-component-2)); }
+.ods-popover--anchored.ods-popover--top.ods-popover--start, .ods-popover--anchored.ods-popover--bottom.ods-popover--start { left: calc(50% - var(--ods-sizing-component-6) * 1.5); }
+.ods-popover--anchored.ods-popover--top.ods-popover--end, .ods-popover--anchored.ods-popover--bottom.ods-popover--end { right: calc(50% - var(--ods-sizing-component-6) * 1.5); }
+.ods-popover--anchored.ods-popover--top.ods-popover--center, .ods-popover--anchored.ods-popover--bottom.ods-popover--center { left: 50%; transform: translateX(-50%); }
+.ods-popover--anchored.ods-popover--right.ods-popover--start, .ods-popover--anchored.ods-popover--left.ods-popover--start { top: calc(50% - var(--ods-sizing-component-6) * 1.5); }
+.ods-popover--anchored.ods-popover--right.ods-popover--end, .ods-popover--anchored.ods-popover--left.ods-popover--end { bottom: calc(50% - var(--ods-sizing-component-6) * 1.5); }
+.ods-popover--anchored.ods-popover--right.ods-popover--center, .ods-popover--anchored.ods-popover--left.ods-popover--center { top: 50%; transform: translateY(-50%); }
