@@ -1,0 +1,55 @@
+/* ODS Input Stepper – values taken from the Figma bindings (65666:2033 / button 65666:2000) */
+.ods-input-stepper { position: relative; display: inline-flex; align-items: center; justify-content: space-between; box-sizing: border-box; border-radius: var(--ods-radius-full); }
+.ods-input-stepper--small { height: var(--ods-sizing-component-14); }
+.ods-input-stepper--large { height: var(--ods-sizing-component-15); }
+.ods-input-stepper--large .ods-input-stepper__value { padding-inline: var(--ods-spacing-component-3); }
+
+/* Outline background: Small is inset 4px (112×40), Large fills the 64px height */
+.ods-input-stepper--outline::before {
+  content: ''; position: absolute; inset: 0; z-index: 0; border-radius: var(--ods-radius-full); pointer-events: none;
+  background: var(--ods-colours-basic-background); border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke);
+}
+.ods-input-stepper--outline.ods-input-stepper--small::before { inset: var(--ods-spacing-component-2); }
+.ods-input-stepper--outline:has(.ods-input-stepper__value:focus)::before { border-color: var(--ods-colours-interaction-states-focus-stroke-active); }
+.ods-input-stepper--disabled::before,
+.ods-input-stepper--read-only::before,
+.ods-input-stepper--ghost.ods-input-stepper--read-only::before {
+  content: ''; position: absolute; inset: 0; z-index: 0; border-radius: var(--ods-radius-full); pointer-events: none;
+  background: var(--ods-colours-interaction-states-disabled-background-disabled);
+}
+.ods-input-stepper--outline.ods-input-stepper--disabled::before,
+.ods-input-stepper--outline.ods-input-stepper--read-only::before { border: var(--ods-sizing-component-1) solid var(--ods-colours-interaction-states-disabled-stroke-disabled); }
+.ods-input-stepper--ghost.ods-input-stepper--disabled::before { background: none; }
+.ods-input-stepper--small.ods-input-stepper--read-only::before,
+.ods-input-stepper--small.ods-input-stepper--disabled::before { inset: var(--ods-spacing-component-2); }
+
+.ods-input-stepper:has(.ods-input-stepper__value:focus-visible) { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); }
+
+.ods-input-stepper__value {
+  position: relative; z-index: 1; min-width: var(--ods-sizing-component-10); text-align: center; outline: none;
+  color: var(--ods-colours-basic-text); font-variant-numeric: tabular-nums;
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-input-stepper--large .ods-input-stepper__value {
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+}
+.ods-input-stepper--disabled .ods-input-stepper__value { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+
+.ods-input-stepper__button {
+  position: relative; z-index: 1; display: inline-flex; flex: none; align-items: center; justify-content: center;
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14); padding: 0; border: 0; background: none; cursor: pointer;
+  color: var(--ods-colours-basic-text);
+}
+.ods-input-stepper__button .ods-icon { position: relative; }
+.ods-input-stepper__button-bg { position: absolute; width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); border-radius: var(--ods-radius-full); }
+.ods-input-stepper--large .ods-input-stepper__button-bg { width: var(--ods-sizing-component-13); height: var(--ods-sizing-component-13); }
+.ods-input-stepper__button:hover .ods-input-stepper__button-bg { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-input-stepper__button:active .ods-input-stepper__button-bg { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-input-stepper__button:focus-visible { outline: none; }
+.ods-input-stepper__button:focus-visible .ods-input-stepper__button-bg { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); }
+.ods-input-stepper__button:disabled { cursor: default; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-input-stepper__button:disabled .ods-input-stepper__button-bg { background: none; }
+.ods-input-stepper--disabled .ods-input-stepper__button .ods-input-stepper__button-bg,
+.ods-input-stepper--read-only .ods-input-stepper__button .ods-input-stepper__button-bg { background: var(--ods-colours-interaction-states-disabled-background-disabled); }
