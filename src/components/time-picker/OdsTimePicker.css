@@ -1,0 +1,4 @@
+/* ODS Time Picker */
+.ods-time-picker { position: relative; display: flex; flex-direction: column; gap: var(--ods-spacing-component-4); width: 100%; }
+.ods-time-picker__flyout { position: absolute; z-index: 10; top: calc(var(--ods-sizing-input-height) + var(--ods-spacing-component-4)); left: 0; }
+.ods-time-picker--small .ods-time-picker__flyout { top: calc(var(--ods-sizing-component-14) + var(--ods-sizing-component-5) + var(--ods-spacing-component-4)); }

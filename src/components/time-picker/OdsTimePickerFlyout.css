@@ -1,0 +1,33 @@
+/* [Sub] ODS Time Picker Flyout Large / Small + Figma-only list items */
+.ods-time-picker-flyout {
+  display: flex; box-sizing: border-box;
+  width: 312px; height: 396px; /* Figma Large flyout 312×396 – no tokens */
+  padding: 0 var(--ods-spacing-component-4);
+  background: var(--ods-colours-basic-background);
+  border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke);
+  border-radius: var(--ods-radius-medium);
+}
+.ods-time-picker-flyout--small { height: 266px; /* Figma Small flyout height – no token */ padding: 0 var(--ods-spacing-component-3); }
+.ods-time-picker-flyout__list {
+  display: flex; flex: 1 1 0; flex-direction: column; min-width: 0; overflow-y: auto;
+  padding: var(--ods-spacing-component-5) var(--ods-spacing-component-2);
+  scrollbar-width: thin; scrollbar-color: var(--ods-colours-basic-stroke-subtle) transparent;
+}
+.ods-time-picker-flyout__list--no-scrollbar { scrollbar-width: none; }
+.ods-time-picker-item {
+  display: flex; flex: none; align-items: center; justify-content: space-between; gap: var(--ods-spacing-component-3); box-sizing: border-box;
+  min-height: var(--ods-sizing-input-height); padding: var(--ods-spacing-component-3) var(--ods-spacing-component-5) var(--ods-spacing-component-3) var(--ods-spacing-component-3);
+  border-radius: var(--ods-radius-small); color: var(--ods-colours-basic-text); cursor: pointer; outline: none;
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+  font-variant-numeric: tabular-nums;
+}
+.ods-time-picker-flyout--small .ods-time-picker-item {
+  min-height: var(--ods-sizing-minimum-tappable-area); padding: 0 var(--ods-spacing-component-5) 0 var(--ods-spacing-component-3);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-time-picker-item:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-time-picker-item:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-time-picker-item:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: calc(var(--ods-sizing-component-2) * -1); }
+.ods-time-picker-flyout--small .ods-time-picker-item__check.ods-icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
