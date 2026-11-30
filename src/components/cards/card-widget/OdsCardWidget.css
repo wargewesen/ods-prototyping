@@ -1,0 +1,42 @@
+/* ODS Card Widget ([Legacy]) – values from the Figma bindings (83793:777) */
+.ods-card-widget {
+  box-sizing: border-box; position: relative; display: flex; flex-direction: column; width: 100%; aspect-ratio: 1 / 1;
+  color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-medium);
+}
+.ods-card-widget:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
+
+.ods-card-widget__media { position: relative; flex: 1 1 auto; min-height: 0; }
+.ods-card-widget__img-wrap { position: absolute; inset: 0; overflow: hidden; transition: inset 120ms ease-out; }
+.ods-card-widget--top-image .ods-card-widget__img-wrap { border-radius: var(--ods-radius-medium) var(--ods-radius-medium) 0 0; }
+.ods-card-widget--bottom-image .ods-card-widget__img-wrap { border-radius: 0 0 var(--ods-radius-medium) var(--ods-radius-medium); }
+.ods-card-widget__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ods-card-widget__logo {
+  position: absolute; width: var(--ods-sizing-component-12); height: var(--ods-sizing-component-12);
+  border-radius: var(--ods-radius-full); object-fit: cover;
+}
+.ods-card-widget--top-image .ods-card-widget__logo { top: var(--ods-sizing-component-7); right: var(--ods-sizing-component-7); }
+.ods-card-widget--bottom-image .ods-card-widget__logo { bottom: var(--ods-sizing-component-7); left: var(--ods-sizing-component-7); }
+
+.ods-card-widget__content {
+  box-sizing: border-box; position: relative; isolation: isolate; display: flex; flex-direction: column; flex: none;
+  min-height: var(--ods-sizing-component-15);
+  padding: var(--ods-spacing-component-5) var(--ods-spacing-component-7) var(--ods-spacing-component-3);
+}
+.ods-card-widget--no-image .ods-card-widget__content { flex: 1 1 auto; gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-5) var(--ods-spacing-component-7); }
+.ods-card-widget__bg { position: absolute; inset: 0; z-index: -1; background: var(--ods-colours-basic-background-card); transition: inset 120ms ease-out; }
+.ods-card-widget--subtle .ods-card-widget__bg { background: var(--ods-colours-basic-background-card-subtle); }
+.ods-card-widget--no-image .ods-card-widget__bg { border-radius: var(--ods-radius-medium); }
+.ods-card-widget--top-image .ods-card-widget__bg { border-radius: 0 0 var(--ods-radius-medium) var(--ods-radius-medium); }
+.ods-card-widget--bottom-image .ods-card-widget__bg { border-radius: var(--ods-radius-medium) var(--ods-radius-medium) 0 0; }
+
+/* Hover: image and background grow 4px on their outer sides */
+.ods-card-widget:hover .ods-card-widget__bg, .ods-card-widget:hover .ods-card-widget__img-wrap { inset: calc(-1 * var(--ods-sizing-component-3)); }
+.ods-card-widget--top-image:hover .ods-card-widget__img-wrap, .ods-card-widget--bottom-image:hover .ods-card-widget__bg { bottom: 0; }
+.ods-card-widget--top-image:hover .ods-card-widget__bg, .ods-card-widget--bottom-image:hover .ods-card-widget__img-wrap { top: 0; }
+
+.ods-card-widget__pref { display: flex; flex-direction: column; min-width: 0; }
+.ods-card-widget__title, .ods-card-widget__subtitle {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-card-widget__subtitle { color: var(--ods-colours-basic-text-recessive); }
