@@ -1,0 +1,41 @@
+/* ODS Tag Static – values taken 1:1 from the Figma bindings */
+.ods-tag-static {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; vertical-align: middle;
+  background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text);
+}
+.ods-tag-static__label { white-space: nowrap; }
+
+/* Size=Standard */
+.ods-tag-static--size-standard { gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-2) var(--ods-spacing-component-3); border-radius: var(--ods-radius-extra-small); }
+.ods-tag-static--size-standard .ods-tag-static__label {
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+/* Size=Medium / Small: 12px icon, 4px radius (Figma raw 4 → --ods-dimension-1) */
+.ods-tag-static--size-medium, .ods-tag-static--size-small { gap: var(--ods-spacing-component-2); border-radius: var(--ods-dimension-1); }
+.ods-tag-static--size-medium .ods-tag-static__icon, .ods-tag-static--size-small .ods-tag-static__icon { width: var(--ods-sizing-component-6); height: var(--ods-sizing-component-6); }
+.ods-tag-static--size-medium { padding: var(--ods-spacing-component-1) var(--ods-spacing-component-3); }
+.ods-tag-static--size-medium .ods-tag-static__label {
+  font-family: var(--ods-typography-body-s-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-s-bold-size); font-weight: var(--ods-typography-body-s-bold-weight);
+  line-height: var(--ods-typography-body-s-bold-line-height); letter-spacing: var(--ods-typography-body-s-bold-letter-spacing);
+}
+.ods-tag-static--size-small { padding: var(--ods-spacing-component-1) var(--ods-spacing-component-2); }
+.ods-tag-static--size-small .ods-tag-static__label {
+  font-family: var(--ods-typography-microcopy-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-microcopy-bold-size); font-weight: var(--ods-typography-microcopy-bold-weight);
+  line-height: var(--ods-typography-microcopy-bold-line-height); letter-spacing: var(--ods-typography-microcopy-bold-letter-spacing);
+}
+
+/* Type */
+.ods-tag-static--subtle, .ods-tag-static--secondary-subtle { background: var(--ods-colours-shades-accents-accent-secondary-subtle); }
+.ods-tag-static--medium { background: var(--ods-colours-shades-accents-accent-secondary-medium); }
+.ods-tag-static--promotion { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }
+.ods-tag-static--savings { background: var(--ods-colours-shades-accents-accent-subtle); color: var(--ods-colours-shades-accents-text-on-accent-subtle); }
+.ods-tag-static--strong { background: var(--ods-colours-shades-accents-accent-secondary-strong); color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-tag-static--success { background: var(--ods-colours-functional-success-subtle); color: var(--ods-colours-functional-success-standard); }
+.ods-tag-static--warning { background: var(--ods-colours-functional-warning-subtle); color: var(--ods-colours-functional-warning-standard); }
+.ods-tag-static--error { background: var(--ods-colours-functional-destructive-subtle); color: var(--ods-colours-functional-destructive-standard); }
+/* Disabled (all types) */
+.ods-tag-static.ods-tag-static--disabled { background: var(--ods-colours-interaction-states-disabled-background-disabled); color: var(--ods-colours-interaction-states-disabled-text-disabled); }

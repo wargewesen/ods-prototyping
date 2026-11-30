@@ -1,0 +1,37 @@
+/* ODS Tag Dismissible – values taken 1:1 from the Figma bindings */
+.ods-tag-dismissible {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; vertical-align: middle;
+  min-width: var(--ods-sizing-component-14); min-height: var(--ods-sizing-component-14);
+  padding: var(--ods-spacing-component-3); border-radius: var(--ods-radius-extra-small);
+}
+.ods-tag-dismissible__tag {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-2) var(--ods-spacing-component-3);
+  border-radius: var(--ods-radius-extra-small);
+  background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text);
+}
+.ods-tag-dismissible__label {
+  white-space: nowrap;
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-tag-dismissible__close {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; box-sizing: border-box;
+  width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); margin: 0; padding: 0; border: 0;
+  border-radius: var(--ods-radius-extra-small); background: none; color: inherit; cursor: pointer;
+}
+.ods-tag-dismissible__close:disabled { cursor: default; }
+.ods-tag-dismissible__close:focus-visible { outline: var(--ods-sizing-component-1) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-1); }
+.ods-tag-dismissible__close:hover:not(:disabled) { background: var(--ods-colours-interaction-states-hover-background-subtle-hover); }
+.ods-tag-dismissible__close:active:not(:disabled) { background: var(--ods-colours-interaction-states-pressed-background-subtle-pressed); }
+
+/* Type=Subtle */
+.ods-tag-dismissible--subtle .ods-tag-dismissible__tag { background: var(--ods-colours-basic-background-subtle); }
+/* Type=Strong */
+.ods-tag-dismissible--strong .ods-tag-dismissible__tag { background: var(--ods-colours-basic-accent-secondary); color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-tag-dismissible--strong .ods-tag-dismissible__close:hover:not(:disabled) { background: var(--ods-colours-interaction-states-hover-accent-secondary-hover); }
+.ods-tag-dismissible--strong .ods-tag-dismissible__close:active:not(:disabled) { background: var(--ods-colours-interaction-states-pressed-accent-secondary-pressed); }
+.ods-tag-dismissible--strong .ods-tag-dismissible__close:focus-visible { outline-color: var(--ods-colours-basic-text-on-accent-secondary); }
+/* Disabled */
+.ods-tag-dismissible--disabled .ods-tag-dismissible__tag { background: var(--ods-colours-interaction-states-disabled-background-disabled); color: var(--ods-colours-interaction-states-disabled-text-disabled); }
