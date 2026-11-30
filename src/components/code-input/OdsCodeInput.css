@@ -1,0 +1,33 @@
+/* ODS Code Input – values taken from the Figma bindings (47892:1834 / Input Item 47892:1794) */
+.ods-code-input { display: inline-flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-code-input__items { display: flex; gap: var(--ods-spacing-component-3); }
+.ods-code-input__item {
+  position: relative; display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+  width: 44px; /* Figma item width 44 – no token */
+  height: var(--ods-sizing-input-height);
+  background: var(--ods-colours-basic-background);
+  border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke);
+  border-radius: var(--ods-radius-small);
+}
+.ods-code-input__item:hover { background: var(--ods-colours-interaction-states-hover-background-hover); border-color: var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-code-input__item:focus-within { background: var(--ods-colours-basic-background); border-color: var(--ods-colours-interaction-states-focus-stroke-active); }
+.ods-code-input__item:has(.ods-code-input__input:focus-visible) { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-2); }
+.ods-code-input--error .ods-code-input__item { border-width: var(--ods-sizing-component-3); border-color: var(--ods-colours-functional-destructive-standard); }
+.ods-code-input--disabled .ods-code-input__item,
+.ods-code-input--read-only .ods-code-input__item { background: var(--ods-colours-interaction-states-disabled-background-disabled); border-color: var(--ods-colours-interaction-states-disabled-stroke-disabled); }
+
+.ods-code-input__input {
+  width: 100%; height: 100%; margin: 0; padding: 0; border: 0; outline: none; background: none; text-align: center;
+  color: var(--ods-colours-basic-text); caret-color: var(--ods-colours-basic-accent);
+  font-family: var(--ods-typography-paragraph-font-family), system-ui, sans-serif; font-size: var(--ods-typography-paragraph-size);
+  font-weight: var(--ods-typography-paragraph-weight); line-height: var(--ods-typography-paragraph-line-height);
+}
+.ods-code-input__input::placeholder { color: var(--ods-colours-basic-text-recessive); opacity: 1; }
+.ods-code-input__item:focus-within .ods-code-input__input::placeholder { color: transparent; }
+.ods-code-input--disabled .ods-code-input__input,
+.ods-code-input--disabled .ods-code-input__input::placeholder { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-code-input--masked .ods-code-input__item--filled .ods-code-input__input { color: transparent; }
+.ods-code-input__dot {
+  position: absolute; width: var(--ods-sizing-component-4); height: var(--ods-sizing-component-4);
+  border-radius: var(--ods-radius-medium); background: var(--ods-colours-basic-text); pointer-events: none;
+}
