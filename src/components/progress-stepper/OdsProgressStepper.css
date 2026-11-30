@@ -1,0 +1,24 @@
+/* ODS Progress Stepper – Figma 83657:4449 */
+.ods-progress-stepper { display: flex; box-sizing: border-box; min-height: var(--ods-sizing-minimum-tappable-area); flex: 1 1 0; min-width: 0; }
+.ods-progress-stepper__step { display: flex; align-items: center; }
+.ods-progress-stepper__divider { flex: 1 1 auto; }
+.ods-progress-stepper__content { display: flex; flex-direction: column; justify-content: center; gap: var(--ods-spacing-component-1); min-width: 0; }
+.ods-progress-stepper__label {
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight);
+}
+.ods-progress-stepper__text {
+  color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-body-m-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-regular-size);
+  line-height: var(--ods-typography-body-m-regular-line-height); font-weight: var(--ods-typography-body-m-regular-weight);
+}
+/* Variant=Horizontal */
+.ods-progress-stepper--horizontal { flex-direction: column; }
+.ods-progress-stepper--horizontal .ods-progress-stepper__step { flex-direction: row; width: 100%; }
+.ods-progress-stepper--horizontal .ods-progress-stepper__content { padding: 0 var(--ods-spacing-component-3) 0 var(--ods-spacing-component-5); }
+/* Variant=Vertical */
+.ods-progress-stepper--vertical { flex-direction: row; flex: none; }
+.ods-progress-stepper--vertical .ods-progress-stepper__step { flex-direction: column; align-self: stretch; }
+.ods-progress-stepper--vertical .ods-progress-stepper__divider { align-self: center; width: var(--ods-sizing-component-1); min-height: var(--ods-sizing-component-16); }
+.ods-progress-stepper--vertical .ods-progress-stepper__content { justify-content: flex-start; flex: 1 1 auto; padding: var(--ods-spacing-component-5) var(--ods-spacing-component-3) 0 0; }

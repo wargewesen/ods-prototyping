@@ -1,0 +1,47 @@
+/* [Sub] ODS Progress Stepper Item – Figma 83657:4478 */
+.ods-progress-stepper-item {
+  all: unset; box-sizing: border-box; position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center;
+  min-width: var(--ods-sizing-minimum-tappable-area); min-height: var(--ods-sizing-minimum-tappable-area);
+}
+.ods-progress-stepper-item--interactive { cursor: pointer; }
+.ods-progress-stepper-item__background { display: inline-flex; align-items: center; border-radius: var(--ods-radius-full); }
+.ods-progress-stepper-item__content {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--ods-radius-full);
+  color: var(--ods-colours-basic-text);
+}
+.ods-progress-stepper-item--standard .ods-progress-stepper-item__content { min-width: var(--ods-sizing-component-12); min-height: var(--ods-sizing-component-12); padding: 0 var(--ods-spacing-component-2); }
+.ods-progress-stepper-item--small .ods-progress-stepper-item__content { width: var(--ods-sizing-component-9); height: var(--ods-sizing-component-9); }
+.ods-progress-stepper-item__digits {
+  min-width: var(--ods-sizing-component-10); text-align: center;
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight);
+}
+.ods-progress-stepper-item--standard .ods-progress-stepper-item__icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
+.ods-progress-stepper-item--small .ods-progress-stepper-item__icon { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }
+
+/* Type=Current – accent circle inside a subtle-accent halo (4px) */
+.ods-progress-stepper-item--current .ods-progress-stepper-item__background { padding: var(--ods-spacing-component-2); background: var(--ods-colours-shades-accents-accent-subtle); }
+.ods-progress-stepper-item--current .ods-progress-stepper-item__content { background: var(--ods-colours-basic-accent); color: var(--ods-colours-basic-text-on-accent); }
+.ods-progress-stepper-item--current.ods-progress-stepper-item--interactive:hover .ods-progress-stepper-item__content { background: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-progress-stepper-item--current.ods-progress-stepper-item--interactive:active .ods-progress-stepper-item__content { background: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+/* Type=Next */
+.ods-progress-stepper-item--next .ods-progress-stepper-item__content { background: var(--ods-colours-shades-neutral-shades-200); }
+.ods-progress-stepper-item--next.ods-progress-stepper-item--interactive:hover .ods-progress-stepper-item__content { background: var(--ods-colours-shades-neutral-shades-300); }
+.ods-progress-stepper-item--next.ods-progress-stepper-item--interactive:active .ods-progress-stepper-item__content { background: var(--ods-colours-shades-neutral-shades-400); }
+/* Type=Pending – dashed outline (Figma dash 2/2) */
+.ods-progress-stepper-item--pending .ods-progress-stepper-item__content { background: var(--ods-colours-basic-background); border: var(--ods-strokes-1) dashed var(--ods-colours-basic-stroke); }
+.ods-progress-stepper-item--pending.ods-progress-stepper-item--interactive:hover .ods-progress-stepper-item__content { background: var(--ods-colours-interaction-states-hover-background-hover); border-color: var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-progress-stepper-item--pending.ods-progress-stepper-item--interactive:active .ods-progress-stepper-item__content { background: var(--ods-colours-interaction-states-pressed-background-pressed); border-color: var(--ods-colours-interaction-states-pressed-stroke-pressed); }
+/* Type=Success / Error */
+.ods-progress-stepper-item--success .ods-progress-stepper-item__content { background: var(--ods-colours-functional-success-standard); color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-progress-stepper-item--success.ods-progress-stepper-item--interactive:hover .ods-progress-stepper-item__content { background: var(--ods-colours-functional-success-hovered); }
+.ods-progress-stepper-item--success.ods-progress-stepper-item--interactive:active .ods-progress-stepper-item__content { background: var(--ods-colours-functional-success-pressed); }
+.ods-progress-stepper-item--error .ods-progress-stepper-item__content { background: var(--ods-colours-functional-destructive-standard); color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-progress-stepper-item--error.ods-progress-stepper-item--interactive:hover .ods-progress-stepper-item__content { background: var(--ods-colours-functional-destructive-hovered); }
+.ods-progress-stepper-item--error.ods-progress-stepper-item--interactive:active .ods-progress-stepper-item__content { background: var(--ods-colours-functional-destructive-pressed); }
+
+/* Figma "#NE Focus": 44px ring (2px inside the 48px box) */
+.ods-progress-stepper-item:focus-visible::after {
+  content: ''; position: absolute; inset: var(--ods-spacing-component-1); border-radius: var(--ods-radius-full);
+  border: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+}
