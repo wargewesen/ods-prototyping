@@ -31,3 +31,18 @@ small { color: var(--ods-colours-basic-text-recessive); font-family: ui-monospac
 .stroke { height: 0; border-top: solid var(--ods-colours-basic-text); }
 .elevations { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 24px; }
 .elevation { height: 96px; border-radius: var(--ods-radius-medium); background: var(--ods-colours-basic-background-card); display: grid; place-items: center; }
+
+/* top nav + component gallery */
+.topnav { display: flex; gap: 4px; padding: 8px 24px; background: var(--ods-colours-basic-background); border-bottom: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+.topnav a { padding: 6px 12px; border-radius: var(--ods-radius-small); color: var(--ods-colours-basic-text); text-decoration: none; }
+.topnav a[aria-current='true'] { background: var(--ods-colours-basic-background-subtle); font-weight: 700; }
+.gallery { display: grid; grid-template-columns: 260px 1fr; min-height: calc(100vh - 50px); }
+.gallery-nav { display: flex; flex-direction: column; padding: 12px; gap: 2px; overflow: auto; max-height: calc(100vh - 50px); position: sticky; top: 0; background: var(--ods-colours-basic-background); border-right: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+.gallery-nav button { text-align: left; border: 0; background: none; padding: 6px 10px; border-radius: var(--ods-radius-small); font: inherit; color: var(--ods-colours-basic-text); cursor: pointer; }
+.gallery-nav button[aria-current='true'] { background: var(--ods-colours-basic-background-subtle); font-weight: 700; }
+.gallery-group { color: var(--ods-colours-basic-text-recessive); }
+.gallery-main { padding: 24px 32px; background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text); }
+.gallery-main h1 { margin-top: 0; }
+.gallery-demo { margin-bottom: 40px; }
+.gallery-demo h2 { font-size: 14px; color: var(--ods-colours-basic-text-recessive); text-transform: none; }
+.gallery-canvas { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; padding: 24px; border: var(--ods-strokes-1) dashed var(--ods-colours-basic-stroke-subtle); border-radius: var(--ods-radius-medium); }

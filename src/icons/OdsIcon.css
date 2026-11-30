@@ -1,0 +1,3 @@
+.ods-icon { display: inline-block; flex: none; fill: none; vertical-align: middle; }
+.ods-icon--standard { width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); }
+.ods-icon--small { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }

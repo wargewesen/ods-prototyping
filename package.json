@@ -14,7 +14,9 @@
     "verify": "node scripts/verify-tokens.mjs; s=$?; node scripts/verify-runtime.mjs; r=$?; node scripts/report.mjs; exit $((s|r))",
     "verify:static": "node scripts/verify-tokens.mjs",
     "verify:runtime": "node scripts/verify-runtime.mjs",
-    "verify:dist": "npm run build && CSS_FILE=$(ls dist/assets/*.css) node scripts/verify-runtime.mjs"
+    "verify:dist": "npm run build && CSS_FILE=$(ls dist/assets/*.css) node scripts/verify-runtime.mjs",
+    "lint:tokens": "node scripts/lint-tokens.mjs",
+    "typecheck": "tsc --noEmit -p ."
   },
   "dependencies": {
     "react": "^19.3.1",

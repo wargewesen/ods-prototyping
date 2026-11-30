@@ -1,0 +1,13 @@
+/* ODS Divider – values taken 1:1 from the Figma bindings */
+.ods-divider { display: flex; box-sizing: border-box; }
+.ods-divider__line { display: block; flex: 1 1 auto; background: var(--ods-colours-basic-stroke-subtle); }
+
+.ods-divider--horizontal { flex-direction: column; width: 100%; }
+.ods-divider--horizontal .ods-divider__line { height: var(--ods-sizing-component-1); }
+.ods-divider--horizontal.ods-divider--inset { padding-inline: var(--ods-spacing-component-5); }
+.ods-divider--horizontal.ods-divider--spacing { padding-block: var(--ods-spacing-component-9); }
+
+.ods-divider--vertical { flex-direction: row; align-self: stretch; align-items: stretch; justify-content: center; }
+.ods-divider--vertical .ods-divider__line { width: var(--ods-sizing-component-1); }
+.ods-divider--vertical.ods-divider--inset { padding-block: var(--ods-spacing-component-5); }
+.ods-divider--vertical.ods-divider--spacing { padding-inline: var(--ods-spacing-component-9); }
