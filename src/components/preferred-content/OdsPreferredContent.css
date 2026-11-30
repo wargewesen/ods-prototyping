@@ -1,0 +1,44 @@
+/* [Pref Cont] ODS … – slot content building blocks. Values from Figma bindings (page 48002:2213);
+   text uses the bound Figma text styles (Body L, Title L/S, Subtitle, Body M Regular) via the typography tokens. */
+.ods-pc-text { margin: 0; color: var(--ods-colours-basic-text); }
+.ods-pc-text--body-l { font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size); font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height); }
+.ods-pc-text--title-l { font-family: var(--ods-typography-title-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-l-size); font-weight: var(--ods-typography-title-l-weight); line-height: var(--ods-typography-title-l-line-height); }
+.ods-pc-text--title-s { font-family: var(--ods-typography-title-s-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-s-size); font-weight: var(--ods-typography-title-s-weight); line-height: var(--ods-typography-title-s-line-height); }
+.ods-pc-text--subtitle { font-family: var(--ods-typography-subtitle-font-family), system-ui, sans-serif; font-size: var(--ods-typography-subtitle-size); font-weight: var(--ods-typography-subtitle-weight); line-height: var(--ods-typography-subtitle-line-height); }
+.ods-pc-text--body-m { font-family: var(--ods-typography-body-m-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-regular-size); font-weight: var(--ods-typography-body-m-regular-weight); line-height: var(--ods-typography-body-m-regular-line-height); }
+
+.ods-pc-stack { display: flex; flex-direction: column; }
+.ods-pc-gap-3 { gap: var(--ods-spacing-component-3); }
+.ods-pc-gap-5 { gap: var(--ods-spacing-component-5); }
+.ods-pc-gap-7 { gap: var(--ods-spacing-component-7); }
+
+/* Dialog image */
+.ods-dialog-preferred-content__image { display: flex; overflow: hidden; height: var(--ods-sizing-component-20); }
+.ods-dialog-preferred-content__image > img { width: 100%; height: 100%; object-fit: cover; }
+.ods-dialog-preferred-content__placeholder { flex: 1 1 auto; background: var(--ods-colours-shades-neutral-shades-200); }
+
+/* Text Body: padding 0 / 8 / 16 / 24 (spacing-3 / 5 / 7) */
+.ods-text-body { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; padding: 0 var(--ods-spacing-component-3) var(--ods-spacing-component-5) var(--ods-spacing-component-7); }
+
+.ods-sheet-title-label { display: flex; align-items: center; }
+.ods-content-label { display: inline-flex; align-items: center; justify-content: flex-end; }
+.ods-group-of-tags { display: flex; gap: var(--ods-spacing-component-3); padding-left: var(--ods-spacing-component-10); }
+
+/* Actions */
+.ods-dialog-sheet-preferred-actions { display: flex; gap: var(--ods-spacing-component-3); }
+.ods-dialog-sheet-preferred-actions--side-by-side, .ods-dialog-sheet-preferred-actions--side-by-side-fill { flex-wrap: wrap; justify-content: flex-end; align-items: center; }
+.ods-dialog-sheet-preferred-actions--side-by-side-fill > * { flex: 1 1 0; }
+.ods-dialog-sheet-preferred-actions--stacked { flex-direction: column; align-items: stretch; }
+.ods-dialog-sheet-preferred-actions--stacked > * { width: 100%; }
+
+.ods-cards-preferred-actions { display: inline-flex; gap: var(--ods-spacing-component-3); }
+.ods-cards-preferred-actions--double-action { display: flex; flex-wrap: wrap; }
+.ods-cards-preferred-actions--more-actions-expanded { flex-direction: column; gap: var(--ods-spacing-component-1); }
+.ods-cards-preferred-actions__list { display: flex; gap: var(--ods-spacing-component-3); }
+.ods-cards-preferred-actions--more-actions-expanded .ods-cards-preferred-actions__list { flex-direction: column; align-items: flex-start; gap: var(--ods-spacing-component-1); }
+
+/* Card anchored image content (sparklines are ODS Sparkline) */
+.ods-card-anchored-image-preferred-content { display: inline-flex; flex-wrap: wrap; gap: var(--ods-spacing-component-10); }
+.ods-card-anchored-image-preferred-content--progress-bar { align-items: flex-end; }
+.ods-card-anchored-image-preferred-content__col { display: flex; flex-direction: column; gap: var(--ods-spacing-component-5); width: min-content; min-width: var(--ods-sizing-component-19); }
+.ods-card-anchored-image-preferred-content__col--data { padding-top: var(--ods-spacing-component-7); }
