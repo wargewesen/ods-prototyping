@@ -1,0 +1,14 @@
+/* ODS Aspect Ratio Keeper – pure geometry (ratios have no tokens) */
+.ods-aspect-ratio-keeper { position: relative; display: block; box-sizing: border-box; width: 100%; overflow: hidden; }
+.ods-aspect-ratio-keeper > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ods-aspect-ratio-keeper--9-16 { aspect-ratio: 9 / 16; }
+.ods-aspect-ratio-keeper--1-2 { aspect-ratio: 1 / 2; }
+.ods-aspect-ratio-keeper--2-3 { aspect-ratio: 2 / 3; }
+.ods-aspect-ratio-keeper--4-5 { aspect-ratio: 4 / 5; }
+.ods-aspect-ratio-keeper--1-1 { aspect-ratio: 1 / 1; }
+.ods-aspect-ratio-keeper--5-4 { aspect-ratio: 5 / 4; }
+.ods-aspect-ratio-keeper--4-3 { aspect-ratio: 4 / 3; }
+.ods-aspect-ratio-keeper--3-2 { aspect-ratio: 3 / 2; }
+.ods-aspect-ratio-keeper--16-9 { aspect-ratio: 16 / 9; }
+.ods-aspect-ratio-keeper--2-1 { aspect-ratio: 2 / 1; }
+.ods-aspect-ratio-keeper--3-1 { aspect-ratio: 3 / 1; }
