@@ -1,0 +1,8 @@
+/* [Sub] ODS Search Result List L-XXL / S-M */
+.ods-search-result-list { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-5) 0; }
+.ods-search-result-list__label {
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+}
+.ods-search-result-list__items { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); }

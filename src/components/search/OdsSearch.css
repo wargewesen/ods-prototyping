@@ -1,0 +1,29 @@
+/* ODS Search – values taken from the Figma bindings (60635:6420, inputs 60635:5997 / 60635:6151) */
+.ods-search { display: flex; flex-direction: column; width: 100%; box-sizing: border-box; }
+.ods-search [hidden] { display: none; }
+.ods-search__input { position: relative; display: flex; flex-direction: column; }
+/* Hover/disabled background extends 16px beyond the field */
+.ods-search__input::before { content: ''; position: absolute; inset: 0 calc(var(--ods-spacing-component-5) * -1) var(--ods-spacing-component-2); border-radius: var(--ods-radius-medium); pointer-events: none; }
+.ods-search:not(.ods-search--disabled) .ods-search__input:hover::before { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-search--disabled .ods-search__input::before { background: var(--ods-colours-interaction-states-disabled-background-disabled); }
+.ods-search__input:has(.ods-search__field:focus-visible)::before { outline: var(--ods-sizing-component-2) solid var(--ods-colours-basic-stroke); outline-offset: var(--ods-spacing-component-2); }
+
+.ods-search__container { position: relative; display: flex; align-items: center; gap: var(--ods-spacing-component-4); padding: var(--ods-spacing-component-5) 0; }
+.ods-search--s-m .ods-search__container { gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-4) 0; }
+.ods-search__field {
+  flex: 1 1 auto; min-width: 0; min-height: var(--ods-sizing-component-14); margin: 0; padding: 0; border: 0; outline: none; background: none; appearance: none;
+  color: var(--ods-colours-basic-text); caret-color: var(--ods-colours-basic-accent);
+  font-family: var(--ods-typography-title-m-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-m-size);
+  font-weight: var(--ods-typography-title-m-weight); line-height: var(--ods-typography-title-m-line-height);
+}
+.ods-search--s-m .ods-search__field {
+  min-height: 0;
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+}
+.ods-search__field::-webkit-search-cancel-button { appearance: none; }
+.ods-search__field::placeholder { color: var(--ods-colours-basic-text-recessive); opacity: 1; }
+.ods-search--disabled .ods-search__field::placeholder { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-search__icon { display: inline-flex; flex: none; align-items: center; justify-content: center; width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14); color: var(--ods-colours-basic-text); }
+.ods-search--disabled .ods-search__icon { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-search__divider { position: relative; padding-top: var(--ods-spacing-component-2); }
