@@ -1,0 +1,61 @@
+/* ODS Card Image ([Legacy]) – values from the Figma bindings (39881:3163) */
+.ods-card-image {
+  box-sizing: border-box; position: relative; display: flex; flex-direction: column;
+  color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-large);
+  box-shadow: var(--ods-elevation-level-4-x) var(--ods-elevation-level-4-y) var(--ods-elevation-level-4-blur) var(--ods-elevation-level-4-spread) var(--ods-elevation-level-4-colour);
+}
+.ods-card-image--left, .ods-card-image--right { flex-direction: row; }
+.ods-card-image--small { width: var(--ods-columns-3-columns); border-radius: var(--ods-radius-medium); }
+.ods-card-image--medium, .ods-card-image--large { width: var(--ods-columns-6-columns); }
+.ods-card-image--hero { width: var(--ods-columns-12-columns); border-radius: var(--ods-radius-extra-extra-large); }
+.ods-card-image--custom-height { height: 100%; }
+
+/* Image + Aspect Ratio (4:3 for Top/Bottom, fills the height for Left/Right) */
+.ods-card-image__media { position: relative; flex: none; border-radius: inherit; }
+.ods-card-image--top .ods-card-image__media, .ods-card-image--bottom .ods-card-image__media { width: 100%; aspect-ratio: 4 / 3; }
+.ods-card-image--left .ods-card-image__media, .ods-card-image--right .ods-card-image__media { flex: 1 1 0; min-width: 0; }
+.ods-card-image__img-wrap { position: absolute; inset: 0; overflow: hidden; transition: inset 120ms ease-out; }
+.ods-card-image__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ods-card-image--top .ods-card-image__img-wrap { border-top-left-radius: inherit; border-top-right-radius: inherit; }
+.ods-card-image--bottom .ods-card-image__img-wrap { border-bottom-left-radius: inherit; border-bottom-right-radius: inherit; }
+.ods-card-image--left .ods-card-image__img-wrap { border-top-left-radius: inherit; border-bottom-left-radius: inherit; }
+.ods-card-image--right .ods-card-image__img-wrap { border-top-right-radius: inherit; border-bottom-right-radius: inherit; }
+
+/* Logo Image – 64px (Medium/Hero) or 48px (Small/Large), top-left */
+.ods-card-image__logo {
+  position: absolute; top: var(--ods-sizing-component-12); left: var(--ods-sizing-component-12); overflow: hidden;
+  width: var(--ods-sizing-component-15); height: var(--ods-sizing-component-15); border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-background);
+}
+.ods-card-image--small .ods-card-image__logo, .ods-card-image--large .ods-card-image__logo {
+  top: var(--ods-sizing-component-10); left: var(--ods-sizing-component-10);
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14);
+}
+.ods-card-image__logo-img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Content */
+.ods-card-image__content {
+  box-sizing: border-box; position: relative; isolation: isolate; display: flex; flex-direction: column; flex: 1 1 auto;
+  gap: var(--ods-spacing-layout-5); border-radius: inherit;
+  padding: var(--ods-spacing-component-9) var(--ods-spacing-component-8) var(--ods-spacing-component-8);
+}
+.ods-card-image--left .ods-card-image__content, .ods-card-image--right .ods-card-image__content { flex: 1 1 0; min-width: 0; }
+.ods-card-image--small .ods-card-image__content { padding: var(--ods-spacing-component-7); }
+.ods-card-image--large .ods-card-image__content, .ods-card-image--hero .ods-card-image__content { padding: var(--ods-spacing-layout-6); }
+.ods-card-image__bg { position: absolute; inset: 0; z-index: -1; background: var(--ods-colours-basic-background-card); transition: inset 120ms ease-out; }
+.ods-card-image--top .ods-card-image__bg { border-bottom-left-radius: inherit; border-bottom-right-radius: inherit; }
+.ods-card-image--bottom .ods-card-image__bg { border-top-left-radius: inherit; border-top-right-radius: inherit; }
+.ods-card-image--left .ods-card-image__bg { border-top-right-radius: inherit; border-bottom-right-radius: inherit; }
+.ods-card-image--right .ods-card-image__bg { border-top-left-radius: inherit; border-bottom-left-radius: inherit; }
+.ods-card-image__copy { display: flex; flex-direction: column; min-width: 0; }
+.ods-card-image--custom-height .ods-card-image__copy { flex: 1 1 auto; }
+.ods-card-image__actions { display: flex; flex-direction: column; align-items: flex-start; }
+
+/* Hover: image and background grow 4px on their outer sides */
+.ods-card-image:hover .ods-card-image__bg, .ods-card-image:hover .ods-card-image__img-wrap { inset: calc(-1 * var(--ods-sizing-component-3)); }
+.ods-card-image--top:hover .ods-card-image__img-wrap, .ods-card-image--bottom:hover .ods-card-image__bg { bottom: 0; }
+.ods-card-image--top:hover .ods-card-image__bg, .ods-card-image--bottom:hover .ods-card-image__img-wrap { top: 0; }
+.ods-card-image--left:hover .ods-card-image__img-wrap, .ods-card-image--right:hover .ods-card-image__bg { right: 0; }
+.ods-card-image--left:hover .ods-card-image__bg, .ods-card-image--right:hover .ods-card-image__img-wrap { left: 0; }
+
+.ods-card-image:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }

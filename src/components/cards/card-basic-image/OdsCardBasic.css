@@ -1,0 +1,31 @@
+/* ODS Card Basic ([Legacy]) – values from the Figma bindings (52940:9078) */
+.ods-card-basic {
+  box-sizing: border-box; position: relative; display: flex; flex-direction: column;
+  color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-large);
+  box-shadow: var(--ods-elevation-level-4-x) var(--ods-elevation-level-4-y) var(--ods-elevation-level-4-blur) var(--ods-elevation-level-4-spread) var(--ods-elevation-level-4-colour);
+}
+.ods-card-basic--large { width: var(--ods-columns-6-columns); }
+.ods-card-basic--medium, .ods-card-basic--small { width: var(--ods-columns-3-columns); }
+.ods-card-basic--small { border-radius: var(--ods-radius-medium); }
+.ods-card-basic--custom-height { height: 100%; }
+
+.ods-card-basic__content {
+  box-sizing: border-box; position: relative; isolation: isolate; display: flex; flex-direction: column; flex: 1 1 auto;
+  gap: var(--ods-spacing-layout-5); padding: var(--ods-spacing-layout-6);
+}
+.ods-card-basic--medium .ods-card-basic__content { padding: var(--ods-spacing-layout-3); }
+.ods-card-basic--small .ods-card-basic__content { padding: var(--ods-spacing-layout-2); }
+
+/* "card bg" – grows 4px on every side on hover */
+.ods-card-basic__bg {
+  position: absolute; inset: 0; z-index: -1; border-radius: inherit;
+  background: var(--ods-colours-basic-background-card); transition: inset 120ms ease-out;
+}
+.ods-card-basic__content { border-radius: inherit; }
+.ods-card-basic:hover .ods-card-basic__bg { inset: calc(-1 * var(--ods-sizing-component-3)); }
+
+.ods-card-basic__copy { display: flex; flex-direction: column; min-width: 0; }
+.ods-card-basic--custom-height .ods-card-basic__copy { flex: 1 1 auto; }
+.ods-card-basic__actions { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; }
+
+.ods-card-basic:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
