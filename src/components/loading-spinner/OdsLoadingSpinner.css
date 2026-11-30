@@ -1,0 +1,46 @@
+/* ODS Loading Spinner – values taken 1:1 from the Figma bindings */
+.ods-loading-spinner { display: inline-flex; align-items: center; box-sizing: border-box; }
+.ods-loading-spinner--none,
+.ods-loading-spinner--vertical { flex-direction: column; gap: var(--ods-spacing-component-4); }
+.ods-loading-spinner--horizontal { flex-direction: row; gap: var(--ods-spacing-component-5); }
+
+.ods-loading-spinner__container { display: flex; flex: none; }
+.ods-loading-spinner--large .ods-loading-spinner__container { width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14); }
+.ods-loading-spinner--small .ods-loading-spinner__container { width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); }
+.ods-loading-spinner--x-small .ods-loading-spinner__container { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }
+.ods-loading-spinner__svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.ods-loading-spinner__arc {
+  stroke-width: 3.6; /* Figma ring innerRadius 0.85 (geometry, no token) */
+  transform-box: view-box; transform-origin: 50% 50%;
+  transform: rotate(-90deg);
+  animation: 1.5s linear infinite both;
+}
+.ods-loading-spinner--x-small .ods-loading-spinner__arc { stroke-width: 3.84; /* innerRadius 0.84 */ }
+.ods-loading-spinner--standard .ods-loading-spinner__arc { stroke: var(--ods-colours-basic-accent); }
+.ods-loading-spinner--white .ods-loading-spinner__arc { stroke: var(--ods-colours-basic-text-on-accent); }
+.ods-loading-spinner--black .ods-loading-spinner__arc { stroke: var(--ods-colours-basic-accent-secondary); }
+
+/* Figma Position=1…6 rotations (CSS angle = −Figma rotation), one keyframe set per arc */
+.ods-loading-spinner__arc--1 { animation-name: ods-loading-spinner-arc-1; }
+.ods-loading-spinner__arc--2 { animation-name: ods-loading-spinner-arc-2; }
+.ods-loading-spinner__arc--3 { animation-name: ods-loading-spinner-arc-3; }
+.ods-loading-spinner__arc--4 { animation-name: ods-loading-spinner-arc-4; }
+@keyframes ods-loading-spinner-arc-1 { 0% { transform: rotate(-90deg); } 20% { transform: rotate(-60deg); } 40% { transform: rotate(-45deg); } 60% { transform: rotate(70deg); } 80% { transform: rotate(210deg); } 100% { transform: rotate(270deg); } }
+@keyframes ods-loading-spinner-arc-2 { 0% { transform: rotate(-90deg); } 20% { transform: rotate(0deg); } 40% { transform: rotate(0deg); } 60% { transform: rotate(94deg); } 80% { transform: rotate(210deg); } 100% { transform: rotate(270deg); } }
+@keyframes ods-loading-spinner-arc-3 { 0% { transform: rotate(-90deg); } 20% { transform: rotate(0deg); } 40% { transform: rotate(90deg); } 60% { transform: rotate(150deg); } 80% { transform: rotate(225deg); } 100% { transform: rotate(270deg); } }
+@keyframes ods-loading-spinner-arc-4 { 0% { transform: rotate(-90deg); } 20% { transform: rotate(0deg); } 40% { transform: rotate(165deg); } 60% { transform: rotate(225deg); } 80% { transform: rotate(240deg); } 100% { transform: rotate(270deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .ods-loading-spinner__arc { animation-duration: 3s; }
+}
+
+.ods-loading-spinner__label {
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height);
+  letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+  color: var(--ods-colours-basic-text);
+  white-space: nowrap;
+}
+.ods-loading-spinner--white .ods-loading-spinner__label { color: var(--ods-colours-basic-background); }
