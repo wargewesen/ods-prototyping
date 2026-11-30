@@ -1,0 +1,10 @@
+/* ODS Carousel Timer – values taken 1:1 from the Figma bindings */
+.ods-carousel-timer { display: flex; align-items: flex-start; gap: var(--ods-spacing-component-3); width: 100%; }
+.ods-carousel-timer__segment {
+  position: relative; display: flex; justify-content: flex-end; flex: 1 1 0; min-width: 0; height: var(--ods-sizing-component-3);
+  overflow: hidden; border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-stroke-subtle);
+}
+.ods-carousel-timer__progress { position: absolute; top: 0; left: 0; height: var(--ods-sizing-component-3); background: var(--ods-colours-basic-text); }
+.ods-carousel-timer__progress--animated { width: 0%; animation: ods-carousel-timer-fill linear forwards; }
+@keyframes ods-carousel-timer-fill { from { width: 0%; } to { width: 100%; } }
+.ods-carousel-timer__indicator { position: relative; flex: none; width: var(--ods-sizing-component-3); height: var(--ods-sizing-component-3); border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-text); }
