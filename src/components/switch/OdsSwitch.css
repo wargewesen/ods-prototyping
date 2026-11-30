@@ -1,0 +1,15 @@
+/* ODS Switch – values from Figma bindings (83682:1905); label text unbound in Figma (22/655/22 and 16/655/20) */
+.ods-switch { display: flex; align-items: flex-start; box-sizing: border-box; cursor: pointer; }
+.ods-switch--large { gap: var(--ods-spacing-component-5); }
+.ods-switch--small { gap: var(--ods-spacing-component-3); padding-block: var(--ods-spacing-component-4); }
+.ods-switch--disabled { cursor: not-allowed; }
+.ods-switch--locked { cursor: default; }
+.ods-switch__control { display: flex; flex: none; }
+.ods-switch--large .ods-switch__control { padding-block: var(--ods-spacing-component-2); }
+.ods-switch__label {
+  flex: 1 1 auto; min-width: 0; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; font-weight: var(--ods-font-weights-655);
+}
+.ods-switch--large .ods-switch__label { padding-block: var(--ods-spacing-component-4); font-size: var(--ods-font-sizes-22); line-height: var(--ods-line-heights-100); }
+.ods-switch--small .ods-switch__label { padding-block: var(--ods-spacing-component-1); font-size: var(--ods-font-sizes-16); line-height: var(--ods-line-heights-125); }
+.ods-switch--disabled .ods-switch__label { color: var(--ods-colours-interaction-states-disabled-text-disabled); }

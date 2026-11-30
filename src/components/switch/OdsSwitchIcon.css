@@ -1,0 +1,65 @@
+/* ODS Switch Icon – values from Figma bindings (83682:2045).
+   Track width is unbound in Figma (76 / 44 px) and has no token: kept as literal geometry. */
+.ods-switch-icon { position: relative; display: inline-flex; flex: none; box-sizing: border-box; }
+.ods-switch-icon--large { width: 76px; height: var(--ods-sizing-component-13); }
+.ods-switch-icon--small { width: 44px; height: var(--ods-sizing-component-10); }
+
+.ods-switch-icon__input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; appearance: none; }
+.ods-switch-icon--disabled .ods-switch-icon__input { cursor: not-allowed; }
+.ods-switch-icon--read-only .ods-switch-icon__input,
+.ods-switch-icon--loading .ods-switch-icon__input { cursor: default; }
+
+.ods-switch-icon__track {
+  display: flex; flex: 1 1 auto; box-sizing: border-box; align-items: center; justify-content: flex-start;
+  padding: var(--ods-spacing-component-2); border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-background);
+  box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-basic-stroke);
+}
+.ods-switch-icon__handle {
+  display: flex; flex: none; align-items: center; justify-content: center; box-sizing: border-box;
+  border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-text); color: var(--ods-colours-basic-accent);
+  transition: margin-left 120ms ease;
+}
+.ods-switch-icon--large .ods-switch-icon__handle { width: var(--ods-sizing-component-12); height: var(--ods-sizing-component-12); }
+.ods-switch-icon--small .ods-switch-icon__handle { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }
+.ods-switch-icon--large .ods-switch-icon__check { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }
+.ods-switch-icon--small .ods-switch-icon__check { width: var(--ods-sizing-component-6); height: var(--ods-sizing-component-6); }
+
+.ods-switch-icon__focus {
+  display: none; position: absolute; pointer-events: none; inset: calc(-1 * (var(--ods-spacing-component-2) + var(--ods-spacing-component-1)));
+  border: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); border-radius: var(--ods-radius-full);
+}
+.ods-switch-icon__input:focus-visible ~ .ods-switch-icon__focus { display: block; }
+
+/* Selected: handle to the end */
+.ods-switch-icon--selected .ods-switch-icon__track { justify-content: flex-end; background: var(--ods-colours-basic-accent); box-shadow: none; }
+.ods-switch-icon--selected .ods-switch-icon__handle { background: var(--ods-colours-basic-background); }
+
+/* Loading: handle centred, no fill, spinner */
+.ods-switch-icon--loading .ods-switch-icon__track { justify-content: center; }
+.ods-switch-icon--loading .ods-switch-icon__handle { background: transparent; }
+
+/* Hover / pressed (also forwarded from a `.ods-control-hover` parent) */
+:is(.ods-switch-icon:hover, .ods-control-hover:hover .ods-switch-icon).ods-switch-icon--interactive .ods-switch-icon__track {
+  background: var(--ods-colours-interaction-states-hover-background-hover); box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-interaction-states-hover-stroke-hover);
+}
+:is(.ods-switch-icon:hover, .ods-control-hover:hover .ods-switch-icon).ods-switch-icon--interactive .ods-switch-icon__handle { background: var(--ods-colours-interaction-states-hover-text-hover); }
+:is(.ods-switch-icon:hover, .ods-control-hover:hover .ods-switch-icon).ods-switch-icon--interactive.ods-switch-icon--selected .ods-switch-icon__track { background: var(--ods-colours-interaction-states-hover-accent-hover); box-shadow: none; }
+:is(.ods-switch-icon:hover, .ods-control-hover:hover .ods-switch-icon).ods-switch-icon--interactive.ods-switch-icon--selected .ods-switch-icon__handle { background: var(--ods-colours-basic-background); color: var(--ods-colours-interaction-states-hover-accent-hover); }
+:is(.ods-switch-icon:active, .ods-control-hover:active .ods-switch-icon).ods-switch-icon--interactive .ods-switch-icon__track {
+  background: var(--ods-colours-interaction-states-pressed-background-pressed); box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-interaction-states-pressed-stroke-pressed);
+}
+:is(.ods-switch-icon:active, .ods-control-hover:active .ods-switch-icon).ods-switch-icon--interactive .ods-switch-icon__handle { background: var(--ods-colours-interaction-states-pressed-text-pressed); }
+:is(.ods-switch-icon:active, .ods-control-hover:active .ods-switch-icon).ods-switch-icon--interactive.ods-switch-icon--selected .ods-switch-icon__track { background: var(--ods-colours-interaction-states-pressed-accent-pressed); box-shadow: none; }
+:is(.ods-switch-icon:active, .ods-control-hover:active .ods-switch-icon).ods-switch-icon--interactive.ods-switch-icon--selected .ods-switch-icon__handle { background: var(--ods-colours-basic-background); color: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+
+/* Disabled / Read Only */
+:is(.ods-switch-icon--disabled, .ods-switch-icon--read-only) .ods-switch-icon__track {
+  background: var(--ods-colours-interaction-states-disabled-background-disabled);
+  box-shadow: inset 0 0 0 var(--ods-strokes-1) var(--ods-colours-interaction-states-disabled-stroke-disabled);
+}
+.ods-switch-icon--disabled .ods-switch-icon__handle { background: var(--ods-colours-interaction-states-disabled-text-disabled); }
+:is(.ods-switch-icon--disabled, .ods-switch-icon--read-only).ods-switch-icon--selected .ods-switch-icon__track { background: var(--ods-colours-interaction-states-disabled-accent-disabled); box-shadow: none; }
+.ods-switch-icon--disabled.ods-switch-icon--selected .ods-switch-icon__handle { background: var(--ods-colours-interaction-states-disabled-text-on-accent-disabled); color: var(--ods-colours-interaction-states-disabled-accent-disabled); }
+.ods-switch-icon--read-only .ods-switch-icon__handle,
+.ods-switch-icon--read-only.ods-switch-icon--selected .ods-switch-icon__handle { background: var(--ods-colours-basic-text); color: var(--ods-colours-basic-text-on-accent); }
