@@ -1,0 +1,65 @@
+/* ODS Radio Icon – values from Figma bindings (65727:6421). Selected state = input:checked (or --selected when presentational). */
+.ods-radio-icon {
+  position: relative; display: inline-flex; flex: none; box-sizing: border-box;
+  align-items: center; justify-content: center; padding: var(--ods-spacing-component-1);
+}
+.ods-radio-icon--large { width: var(--ods-sizing-component-12); height: var(--ods-sizing-component-12); }
+.ods-radio-icon--small { width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); }
+
+.ods-radio-icon__input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; appearance: none; }
+.ods-radio-icon--disabled .ods-radio-icon__input { cursor: not-allowed; }
+.ods-radio-icon--read-only .ods-radio-icon__input { cursor: default; }
+
+.ods-radio-icon__circle {
+  display: flex; flex: 1 1 auto; align-self: stretch; box-sizing: border-box; align-items: center; justify-content: center;
+  border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke); border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-background);
+}
+.ods-radio-icon__dot {
+  display: none; flex: none; width: var(--ods-sizing-component-4); height: var(--ods-sizing-component-4);
+  border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-text-on-accent);
+}
+.ods-radio-icon__focus {
+  display: none; position: absolute; pointer-events: none; inset: calc(-1 * var(--ods-spacing-component-2));
+  border: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); border-radius: var(--ods-radius-full);
+}
+.ods-radio-icon__input:focus-visible ~ .ods-radio-icon__focus { display: block; }
+
+/* Unselected */
+.ods-radio-icon--error .ods-radio-icon__circle { border-width: var(--ods-strokes-3); border-color: var(--ods-colours-functional-destructive-standard); }
+/* Selected */
+:is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle { border: 0; background: var(--ods-colours-basic-accent); }
+:is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle .ods-radio-icon__dot { display: block; }
+.ods-radio-icon--error :is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle { background: var(--ods-colours-functional-destructive-standard); }
+
+/* Hover (also forwarded from a `.ods-control-hover` parent): fills the full 32/24px, dot grows */
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive { padding: var(--ods-spacing-component-0); }
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive .ods-radio-icon__circle {
+  background: var(--ods-colours-interaction-states-hover-background-hover); border-color: var(--ods-colours-interaction-states-hover-stroke-hover);
+}
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive.ods-radio-icon--error .ods-radio-icon__circle { border-color: var(--ods-colours-functional-destructive-hovered); }
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive :is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle { background: var(--ods-colours-interaction-states-hover-accent-hover); }
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive.ods-radio-icon--error :is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle { background: var(--ods-colours-functional-destructive-hovered); }
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive .ods-radio-icon__dot { background: var(--ods-colours-interaction-states-hover-text-on-accent-hover); }
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive.ods-radio-icon--large .ods-radio-icon__dot { width: var(--ods-sizing-component-6); height: var(--ods-sizing-component-6); }
+:is(.ods-radio-icon:hover, .ods-control-hover:hover .ods-radio-icon).ods-radio-icon--interactive.ods-radio-icon--small .ods-radio-icon__dot { width: var(--ods-sizing-component-5); height: var(--ods-sizing-component-5); }
+
+/* Pressed */
+:is(.ods-radio-icon:active, .ods-control-hover:active .ods-radio-icon).ods-radio-icon--interactive { padding: var(--ods-spacing-component-1); }
+:is(.ods-radio-icon:active, .ods-control-hover:active .ods-radio-icon).ods-radio-icon--interactive .ods-radio-icon__circle {
+  background: var(--ods-colours-interaction-states-pressed-background-pressed); border-color: var(--ods-colours-interaction-states-pressed-stroke-pressed);
+}
+:is(.ods-radio-icon:active, .ods-control-hover:active .ods-radio-icon).ods-radio-icon--interactive.ods-radio-icon--error .ods-radio-icon__circle { border-color: var(--ods-colours-functional-destructive-pressed); }
+:is(.ods-radio-icon:active, .ods-control-hover:active .ods-radio-icon).ods-radio-icon--interactive :is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle { background: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+:is(.ods-radio-icon:active, .ods-control-hover:active .ods-radio-icon).ods-radio-icon--interactive.ods-radio-icon--error :is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle { background: var(--ods-colours-functional-destructive-pressed); }
+:is(.ods-radio-icon:active, .ods-control-hover:active .ods-radio-icon).ods-radio-icon--interactive .ods-radio-icon__dot {
+  width: var(--ods-sizing-component-4); height: var(--ods-sizing-component-4); background: var(--ods-colours-interaction-states-pressed-text-on-accent-pressed);
+}
+
+/* Disabled / Read Only */
+:is(.ods-radio-icon--disabled, .ods-radio-icon--read-only) .ods-radio-icon__circle {
+  background: var(--ods-colours-interaction-states-disabled-background-disabled); border-color: var(--ods-colours-interaction-states-disabled-stroke-disabled);
+}
+:is(.ods-radio-icon--disabled, .ods-radio-icon--read-only) :is(.ods-radio-icon__input:checked + *, .ods-radio-icon--selected > *).ods-radio-icon__circle { background: var(--ods-colours-interaction-states-disabled-accent-disabled); }
+.ods-radio-icon--disabled .ods-radio-icon__dot { background: var(--ods-colours-interaction-states-disabled-text-on-accent-disabled); }
+.ods-radio-icon--read-only .ods-radio-icon__dot { background: var(--ods-colours-basic-text); }
