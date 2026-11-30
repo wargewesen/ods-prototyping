@@ -1,0 +1,96 @@
+/* ODS Action Card – values from Figma bindings (118996:21430). Root sets data-ods-card="neutral-card". */
+.ods-action-card {
+  all: unset; box-sizing: border-box; display: flex; flex-direction: column; width: 100%; cursor: pointer;
+  position: relative; text-align: start; color: var(--ods-colours-basic-text);
+  border-radius: var(--ods-radius-large);
+}
+.ods-action-card--custom-height { height: 100%; }
+
+.ods-action-card__container {
+  box-sizing: border-box; display: flex; flex-direction: row; flex: 1 1 auto; width: 100%; overflow: hidden;
+  background: var(--ods-colours-basic-background); border-radius: var(--ods-radius-large);
+}
+.ods-action-card--image-left .ods-action-card__container,
+.ods-action-card--image-right .ods-action-card__container,
+.ods-action-card--image-full .ods-action-card__container { align-items: center; }
+.ods-action-card--custom-height .ods-action-card__container { align-items: stretch; }
+.ods-action-card--image-top .ods-action-card__container,
+.ods-action-card--image-bottom .ods-action-card__container { flex-direction: column; }
+
+/* Type=Outline – 1px subtle stroke, transparent background (Image=Full keeps the background) */
+.ods-action-card--outline .ods-action-card__container {
+  background: none;
+  border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle);
+}
+.ods-action-card--outline.ods-action-card--image-full .ods-action-card__container { background: var(--ods-colours-basic-background); }
+
+/* States */
+.ods-action-card:hover .ods-action-card__container { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-action-card:active .ods-action-card__container { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-action-card:hover .ods-action-card__image-overlay { background: var(--ods-colours-interaction-states-hover-image-overlay-hover); }
+.ods-action-card:active .ods-action-card__image-overlay { background: var(--ods-colours-interaction-states-pressed-image-overlay-pressed); }
+/* Figma "#NE Focus": 2px ring 8px outside the card (6px offset + 2px stroke, radius 28) */
+.ods-action-card:focus-visible {
+  outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+  outline-offset: calc(var(--ods-spacing-component-2) + var(--ods-spacing-component-1));
+}
+.ods-action-card--outline:focus-visible .ods-action-card__container { border-color: var(--ods-colours-interaction-states-focus-stroke-active); }
+
+/* Disabled: background-disabled, content at 50% */
+.ods-action-card--disabled { cursor: not-allowed; }
+.ods-action-card--disabled .ods-action-card__container,
+.ods-action-card--disabled:hover .ods-action-card__container,
+.ods-action-card--disabled:active .ods-action-card__container { background: var(--ods-colours-interaction-states-disabled-background-disabled); }
+.ods-action-card--disabled .ods-action-card__image-overlay { background: none !important; }
+.ods-action-card--disabled .ods-action-card__content { opacity: 0.5; }
+
+/* Image */
+.ods-action-card__image { position: relative; display: block; flex: none; overflow: hidden; }
+.ods-action-card--image-top .ods-action-card__image,
+.ods-action-card--image-bottom .ods-action-card__image,
+.ods-action-card--image-full .ods-action-card__image { width: 100%; aspect-ratio: 16 / 9; }
+.ods-action-card--image-left .ods-action-card__image,
+.ods-action-card--image-right .ods-action-card__image { flex: 1 1 0; align-self: stretch; }
+.ods-action-card--image-full.ods-action-card--custom-height .ods-action-card__image { aspect-ratio: auto; align-self: stretch; }
+.ods-action-card__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.ods-action-card__image-overlay { position: absolute; inset: 0; }
+.ods-action-card__image-overlay-slot {
+  position: absolute; inset: 0; box-sizing: border-box; display: flex; flex-direction: row; align-items: flex-start;
+  gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-7);
+}
+
+/* Content */
+.ods-action-card__content { display: flex; flex-direction: row; flex: 1 1 auto; min-width: 0; }
+.ods-action-card--image-left .ods-action-card__content,
+.ods-action-card--image-right .ods-action-card__content { flex: 1 1 0; }
+.ods-action-card--custom-height .ods-action-card__content { align-self: stretch; }
+.ods-action-card__content-slot {
+  box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0;
+  padding: var(--ods-spacing-component-7);
+}
+.ods-action-card__example { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-action-card__heading {
+  font-family: var(--ods-typography-title-s-font-family), system-ui, sans-serif; font-size: var(--ods-typography-title-s-size);
+  line-height: var(--ods-typography-title-s-line-height); font-weight: var(--ods-typography-title-s-weight); letter-spacing: var(--ods-typography-title-s-letter-spacing);
+}
+.ods-action-card__body {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+
+/* Anchored Image Slot – 160px wide, image centred and clipped to the card height */
+.ods-action-card__anchored {
+  position: relative; display: flex; align-items: center; justify-content: center; flex: none; align-self: stretch;
+  min-width: var(--ods-dimension-40); overflow: hidden; border-radius: var(--ods-radius-large);
+}
+.ods-action-card__anchored-img {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: var(--ods-dimension-40); height: var(--ods-dimension-40); object-fit: cover;
+}
+
+/* Indicator Slot */
+.ods-action-card__indicator {
+  display: flex; align-items: center; flex: none; align-self: stretch;
+  padding: var(--ods-spacing-component-7) var(--ods-spacing-component-7) var(--ods-spacing-component-7) 0;
+}
+.ods-action-card__arrow.ods-icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
