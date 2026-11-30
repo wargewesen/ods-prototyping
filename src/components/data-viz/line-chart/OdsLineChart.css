@@ -1,0 +1,37 @@
+/* ODS Line Chart – line 3px neutral-700 round caps, ODS Point sizes 12/16/20, focus ring 2px, chart line 1px */
+.ods-line-chart { position: relative; display: block; box-sizing: border-box; margin: 0; width: 100%; }
+.ods-line-chart__canvas { position: relative; width: 100%; outline: none; }
+.ods-line-chart__svg { display: block; overflow: visible; }
+
+.ods-line-chart__line {
+  fill: none; stroke: var(--ods-colours-shades-neutral-shades-700);
+  stroke-width: calc(var(--ods-strokes-1) * 3); stroke-linecap: round; stroke-linejoin: round;
+}
+.ods-line-chart__line--dashed { stroke-dasharray: var(--ods-radius-extra-small) var(--ods-radius-extra-small); stroke-linecap: butt; }
+.ods-line-chart__guide { stroke: var(--ods-colours-shades-neutral-shades-700); stroke-width: var(--ods-strokes-1); shape-rendering: crispEdges; }
+
+.ods-line-chart__hit { fill: transparent; cursor: pointer; }
+
+/* Point Type=Solid, Selected=False, State=Default: 12px neutral-700 */
+.ods-line-chart__point { r: calc(var(--ods-sizing-component-6) / 2); fill: var(--ods-colours-shades-neutral-shades-700); pointer-events: none; }
+/* Point Type=Outline: neutral-50 fill, 2px neutral-700 stroke inside */
+.ods-line-chart__point--outline {
+  r: calc(var(--ods-sizing-component-6) / 2 - var(--ods-strokes-2) / 2);
+  fill: var(--ods-colours-shades-neutral-shades-50); stroke: var(--ods-colours-shades-neutral-shades-700); stroke-width: var(--ods-strokes-2);
+}
+.ods-line-chart__ring { r: 0; fill: none; stroke: var(--ods-colours-interaction-states-focus-focus); stroke-width: var(--ods-strokes-2); pointer-events: none; }
+
+/* Hovered: 20px neutral-800 · Pressed: 16px neutral-900 · Focused: 12px neutral-900 + 20px ring */
+.ods-line-chart__column.is-hovered .ods-line-chart__point { r: calc(var(--ods-sizing-component-8) / 2); fill: var(--ods-colours-shades-neutral-shades-800); stroke: none; }
+.ods-line-chart__column:active .ods-line-chart__point { r: calc(var(--ods-sizing-component-7) / 2); fill: var(--ods-colours-shades-neutral-shades-900); stroke: none; }
+.ods-line-chart__column.is-focused .ods-line-chart__point { fill: var(--ods-colours-shades-neutral-shades-900); }
+.ods-line-chart__column.is-focused .ods-line-chart__ring { r: calc(var(--ods-sizing-component-8) / 2 - var(--ods-strokes-2) / 2); }
+
+/* Selected: 16px accent · hover 20px accent-hover · pressed 16px accent-pressed · focused + 24px ring */
+.ods-line-chart__column.is-selected .ods-line-chart__point { r: calc(var(--ods-sizing-component-7) / 2); fill: var(--ods-colours-basic-accent); stroke: none; }
+.ods-line-chart__column.is-selected.is-hovered .ods-line-chart__point { r: calc(var(--ods-sizing-component-8) / 2); fill: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-line-chart__column.is-selected:active .ods-line-chart__point { r: calc(var(--ods-sizing-component-7) / 2); fill: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-line-chart__column.is-selected.is-focused .ods-line-chart__ring { r: calc(var(--ods-sizing-component-10) / 2 - var(--ods-strokes-2) / 2); }
+
+.ods-line-chart__tooltip { position: absolute; top: 0; translate: -50% 0; }
+.ods-line-chart__label { position: absolute; bottom: 0; translate: -50% 0; }
