@@ -1,0 +1,41 @@
+/* [Sub] ODS Flyout List Item Large / Small – values taken 1:1 from the Figma bindings */
+.ods-flyout-list-item {
+  position: relative; display: flex; align-items: center; gap: var(--ods-spacing-component-3); box-sizing: border-box; width: 100%;
+  border-radius: var(--ods-radius-small); color: var(--ods-colours-basic-text); cursor: pointer; outline: none;
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.ods-flyout-list-item--large { min-height: var(--ods-sizing-input-height); padding: var(--ods-spacing-component-3) var(--ods-spacing-component-5) var(--ods-spacing-component-3) var(--ods-spacing-component-3); }
+.ods-flyout-list-item--small { min-height: var(--ods-sizing-minimum-tappable-area); padding: 0 var(--ods-spacing-component-5) 0 var(--ods-spacing-component-3); }
+.ods-flyout-list-item--buttons { padding-right: var(--ods-spacing-component-3); }
+.ods-flyout-list-item:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-flyout-list-item:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-flyout-list-item:focus-visible::after {
+  content: ''; position: absolute; inset: calc(-1 * var(--ods-spacing-component-2) - var(--ods-strokes-2)); pointer-events: none;
+  border: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+  border-radius: calc(var(--ods-radius-small) + var(--ods-spacing-component-2) + var(--ods-strokes-2));
+}
+.ods-flyout-list-item--disabled { cursor: default; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-flyout-list-item--disabled:hover, .ods-flyout-list-item--disabled:active { background: none; }
+.ods-flyout-list-item__text { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); flex: 1 1 auto; min-width: 0; }
+.ods-flyout-list-item__helper { color: var(--ods-colours-basic-text-recessive); }
+.ods-flyout-list-item--disabled .ods-flyout-list-item__helper { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-flyout-list-item__icon { width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); }
+.ods-flyout-list-item--small .ods-flyout-list-item__icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
+.ods-flyout-list-item__buttons { display: flex; gap: var(--ods-spacing-component-1); }
+
+.ods-flyout-list-item--large .ods-flyout-list-item__label {
+  font-family: var(--ods-typography-subtitle-font-family), sans-serif;
+  font-size: var(--ods-typography-subtitle-size); font-weight: var(--ods-typography-subtitle-weight);
+  line-height: var(--ods-typography-subtitle-line-height); letter-spacing: var(--ods-typography-subtitle-letter-spacing);
+}
+.ods-flyout-list-item--large .ods-flyout-list-item__helper,
+.ods-flyout-list-item--small .ods-flyout-list-item__label {
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-flyout-list-item--small .ods-flyout-list-item__helper {
+  font-family: var(--ods-typography-microcopy-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-microcopy-bold-size); font-weight: var(--ods-typography-microcopy-bold-weight);
+  line-height: var(--ods-typography-microcopy-bold-line-height); letter-spacing: var(--ods-typography-microcopy-bold-letter-spacing);
+}

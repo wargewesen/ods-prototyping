@@ -1,0 +1,7 @@
+/* ODS Flyout Menu – values taken 1:1 from the Figma bindings */
+.ods-flyout-menu { position: relative; display: inline-flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-flyout-menu__trigger-wrap { display: inline-flex; }
+.ods-flyout-menu__flyout { position: absolute; top: 100%; left: 0; z-index: 10; }
+.ods-flyout-menu__level-2 { position: absolute; left: calc(100% - var(--ods-spacing-component-3)); }
+.ods-flyout-menu--large .ods-flyout-menu__level-2 { top: calc(var(--ods-spacing-component-5) + var(--ods-sizing-input-height) + var(--ods-strokes-1)); }
+.ods-flyout-menu--small .ods-flyout-menu__level-2 { top: calc(var(--ods-spacing-component-4) + var(--ods-sizing-minimum-tappable-area) + var(--ods-strokes-1)); }

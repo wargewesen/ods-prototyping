@@ -1,0 +1,16 @@
+/* [Sub] ODS Flyout List Container Large / Small – values taken 1:1 from the Figma bindings.
+   Widths 320px / 240px are unbound in Figma → 2 × / 1.5 × --ods-sizing-component-20 (160px) */
+.ods-flyout-list-container {
+  display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden;
+  background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text);
+  border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke); border-radius: var(--ods-radius-medium);
+  box-shadow: var(--ods-elevation-level-0-x) var(--ods-elevation-level-0-y) var(--ods-elevation-level-0-blur) var(--ods-elevation-level-0-spread) var(--ods-elevation-level-0-colour);
+}
+.ods-flyout-list-container--large { width: calc(var(--ods-sizing-component-20) * 2); }
+.ods-flyout-list-container--small { width: calc(var(--ods-sizing-component-20) * 1.5); }
+.ods-flyout-list-container__list { display: flex; flex-direction: column; align-items: stretch; padding: var(--ods-spacing-component-5); }
+.ods-flyout-list-container--small .ods-flyout-list-container__list { padding: var(--ods-spacing-component-4); }
+.ods-flyout-list-container[aria-busy] .ods-flyout-list-container__list { align-items: center; }
+.ods-flyout-list-container--scroll .ods-flyout-list-container__list { overflow-y: auto; }
+.ods-flyout-list-container--large.ods-flyout-list-container--scroll { max-height: calc(var(--ods-sizing-input-height) * 5 + var(--ods-spacing-component-5) * 2); }
+.ods-flyout-list-container--small.ods-flyout-list-container--scroll { max-height: calc(var(--ods-sizing-minimum-tappable-area) * 5 + var(--ods-spacing-component-4) * 2); }
