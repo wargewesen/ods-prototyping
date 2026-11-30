@@ -18,7 +18,7 @@ const slot4 = showSlots ? instance.getSlot('Content Slot 4#12251:406') : undefin
 const slot5 = showSlots ? instance.getSlot('Content Slot 5#12251:435') : undefined
 const slot6 = showSlots ? instance.getSlot('Content Slot 6#12251:464') : undefined
 const slot7 = showSlots ? instance.getSlot('Content Slot 7#12251:493') : undefined
-const item = (n: number, slot: ReturnType<typeof instance.getSlot>) => n <= sections ? figma.code`{ label: "Section ${n}", value: 1${slot ? figma.code`, content: <>${slot}</>` : ''} }, ` : ''
+const item = (n: number, slot: ReturnType<typeof instance.getSlot>) => n <= (sections ?? 0) ? figma.code`{ label: "Section ${n}", value: 1${slot ? figma.code`, content: <>${slot}</>` : ''} }, ` : ''
 
 export default {
   example: figma.code`<OdsDonutChart label="Donut chart" data={[${item(1, slot1)}${item(2, slot2)}${item(3, slot3)}${item(4, slot4)}${item(5, slot5)}${item(6, slot6)}${item(7, slot7)}]} thickness="${thickness}"${showTextSlot ? '' : ' showTextSlot={false}'}${showSlots ? '' : ' showSlicesSlots={false}'} />`,
