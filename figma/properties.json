@@ -1,0 +1,10385 @@
+{
+ "47890:13180": [
+  {
+   "name": "Header Text",
+   "key": "Header Text#2798:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Header"
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#108234:0",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Expanded",
+   "key": "Expanded",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "19231:45353": [
+  {
+   "name": "Show Title",
+   "key": "Show Title#8219:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Text",
+   "key": "Show Text#8219:5",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Links",
+   "key": "Show Links#8219:10",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show 2nd Link",
+   "key": "Show 2nd Link#8219:15",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title",
+   "key": "Title#8219:20",
+   "type": "TEXT",
+   "options": null,
+   "default": "Notification title"
+  },
+  {
+   "name": "Text",
+   "key": "Text#8219:25",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor "
+  },
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#8219:35",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Success",
+    "Informative"
+   ],
+   "default": "Success"
+  }
+ ],
+ "19231:45378": [
+  {
+   "name": "Show Title",
+   "key": "Show Title#8219:40",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Text",
+   "key": "Show Text#8219:45",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Links",
+   "key": "Show Links#8219:50",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show 2nd Link",
+   "key": "Show 2nd Link#8219:55",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#8219:60",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title",
+   "key": "Title#8219:65",
+   "type": "TEXT",
+   "options": null,
+   "default": "Notification title"
+  },
+  {
+   "name": "Text",
+   "key": "Text#8219:70",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor "
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Error",
+    "Warning",
+    "Success",
+    "Informative"
+   ],
+   "default": "Success"
+  }
+ ],
+ "19231:45427": [
+  {
+   "name": "Show Title",
+   "key": "Show Title#8219:75",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Text",
+   "key": "Show Text#8219:80",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Links",
+   "key": "Show Links#8219:85",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show 2nd Link",
+   "key": "Show 2nd Link#8219:90",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title",
+   "key": "Title#8219:100",
+   "type": "TEXT",
+   "options": null,
+   "default": "Notification title"
+  },
+  {
+   "name": "Text",
+   "key": "Text#8219:105",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. "
+  },
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#19231:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Error",
+    "Warning",
+    "Success",
+    "Informative"
+   ],
+   "default": "Success"
+  }
+ ],
+ "70153:119": [
+  {
+   "name": "Show Right Icon",
+   "key": "Show Right Icon#20146:19",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Description",
+   "key": "Show Description#20431:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title",
+   "key": "Title#23610:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Title "
+  },
+  {
+   "name": "Description",
+   "key": "Description#23610:37",
+   "type": "TEXT",
+   "options": null,
+   "default": "Description text"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#24215:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Right Icon",
+   "key": "Right Icon#24248:28",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Top Icon + Text",
+    "Left Icon + Text",
+    "Text Only"
+   ],
+   "default": "Top Icon + Text"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Filled",
+    "Outline",
+    "Ghost"
+   ],
+   "default": "Filled"
+  },
+  {
+   "name": "Custom Width",
+   "key": "Custom Width",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Fill"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "6271:61164": [
+  {
+   "name": "Aspect Ratio",
+   "key": "Aspect Ratio",
+   "type": "VARIANT",
+   "options": [
+    "9:16",
+    "1:2",
+    "2:3",
+    "4:5",
+    "1:1",
+    "5:4",
+    "4:3",
+    "3:2",
+    "16:9",
+    "2:1",
+    "3:1"
+   ],
+   "default": "9:16"
+  }
+ ],
+ "13796:418211": [
+  {
+   "name": "Show Background",
+   "key": "Show Background#8090:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Badge",
+   "key": "Show Badge#8098:10",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#9856:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Avatar",
+    "Icon",
+    "Initials"
+   ],
+   "default": "Avatar"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Medium",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Badge Type",
+   "key": "Badge Type",
+   "type": "VARIANT",
+   "options": [
+    "Number",
+    "Icon"
+   ],
+   "default": "Number"
+  }
+ ],
+ "6927:162432": [
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Success",
+    "Error"
+   ],
+   "default": "Success"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small",
+    "Standard"
+   ],
+   "default": "Large"
+  }
+ ],
+ "6653:2322": [
+  {
+   "name": "Notification Number",
+   "key": "Notification Number#4144:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "1"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Notification",
+    "Neutral"
+   ],
+   "default": "Notification"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small",
+    "Standard"
+   ],
+   "default": "Large"
+  }
+ ],
+ "74807:18896": [
+  {
+   "name": "Show Overflow",
+   "key": "Show Overflow#2046:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Page 2",
+   "key": "Show Page 2#2046:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Page 3",
+   "key": "Show Page 3#2046:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Items",
+   "key": "Items",
+   "type": "VARIANT",
+   "options": [
+    "Current Page Only",
+    "Up To 4"
+   ],
+   "default": "Current Page Only"
+  }
+ ],
+ "83657:1289": [
+  {
+   "name": "Label",
+   "key": "Label#2644:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Button label"
+  },
+  {
+   "name": "Left Icon",
+   "key": "Left Icon#3579:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Right Icon",
+   "key": "Right Icon#3579:81",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Button Icon",
+   "key": "Button Icon#3579:567",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Outline",
+    "Subtle",
+    "Ghost"
+   ],
+   "default": "Primary"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Text Wrap",
+   "key": "Text Wrap",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Button Type",
+   "key": "Button Type",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Icon Only"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "118996:21430": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#15:3",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Image Overlay Slot",
+   "key": "Image Overlay Slot#15:4",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Image Overlay Slot",
+   "key": "Show Image Overlay Slot#54:481",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Indicator Slot",
+   "key": "Indicator Slot#54:771",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Anchored Image Slot",
+   "key": "Anchored Image Slot#433:0",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Indicator Slot",
+   "key": "Show Indicator Slot#434:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Anchored Image Slot",
+   "key": "Show Anchored Image Slot#435:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Filled",
+    "Outline"
+   ],
+   "default": "Filled"
+  },
+  {
+   "name": "Image",
+   "key": "Image",
+   "type": "VARIANT",
+   "options": [
+    "None",
+    "Top",
+    "Left",
+    "Bottom",
+    "Right",
+    "Full"
+   ],
+   "default": "None"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "119028:5958": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Radio",
+    "Checkbox",
+    "Switch"
+   ],
+   "default": "Radio"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "false",
+    "true"
+   ],
+   "default": "false"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "false",
+    "true"
+   ],
+   "default": "false"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  }
+ ],
+ "119028:6199": [
+  {
+   "name": "Slot",
+   "key": "Slot#15:3",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Bottom Content Slot",
+   "key": "Bottom Content Slot#220:367",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Bottom Content Slot",
+   "key": "Show Bottom Content Slot#220:130327",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Anchored Image Slot",
+   "key": "Show Anchored Image Slot#405:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Anchored Image Slot",
+   "key": "Anchored Image Slot#908:31",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Filled",
+    "Outline"
+   ],
+   "default": "Filled"
+  },
+  {
+   "name": "Select Type",
+   "key": "Select Type",
+   "type": "VARIANT",
+   "options": [
+    "Control",
+    "Checkmark"
+   ],
+   "default": "Control"
+  },
+  {
+   "name": "Control Position",
+   "key": "Control Position",
+   "type": "VARIANT",
+   "options": [
+    "Right",
+    "Left"
+   ],
+   "default": "Right"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "118996:19021": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#15:3",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Image Overlay Slot",
+   "key": "Image Overlay Slot#15:4",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#24:2352",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Image Overlay Slot",
+   "key": "Show Image Overlay Slot#54:722",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#1088:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Anchored Image Slot",
+   "key": "Anchored Image Slot#1090:18",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Anchored Image Slot",
+   "key": "Show Anchored Image Slot#1090:34",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Filled",
+    "Ghost",
+    "Outline"
+   ],
+   "default": "Filled"
+  },
+  {
+   "name": "Image",
+   "key": "Image",
+   "type": "VARIANT",
+   "options": [
+    "None",
+    "Top",
+    "Left",
+    "Bottom",
+    "Right",
+    "Full"
+   ],
+   "default": "None"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "47894:5904": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#10742:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  }
+ ],
+ "26121:4622": [
+  {
+   "name": "Label",
+   "key": "Label#1129:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "60728:3704": [
+  {
+   "name": "Show Second Card",
+   "key": "Show Second Card#18237:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Third Card",
+   "key": "Show Third Card#18237:5",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Action",
+   "key": "Show Action#18292:15",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "View All",
+   "key": "View All",
+   "type": "VARIANT",
+   "options": [
+    "Centered",
+    "Right Side",
+    "Left Side"
+   ],
+   "default": "Centered"
+  }
+ ],
+ "60728:3613": [
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#1837:20",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#1837:37",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Text",
+   "key": "Text#1839:54",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet consectetur."
+  },
+  {
+   "name": "Show Text",
+   "key": "Show Text#1839:88",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#11636:7",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Image Slot",
+   "key": "Image Slot#13192:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Title Label",
+   "key": "Title Label#17774:25",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet consectetur."
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Show Image Slot",
+   "key": "Show Image Slot",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  }
+ ],
+ "52940:9078": [
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#16270:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#16270:1",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#16327:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium",
+    "Large"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "39881:3163": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#1652:177",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#16270:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#16270:1",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Logo",
+   "key": "Show Logo#16567:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium",
+    "Large",
+    "Hero"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Image Position",
+   "key": "Image Position",
+   "type": "VARIANT",
+   "options": [
+    "Top",
+    "Bottom",
+    "Right",
+    "Left"
+   ],
+   "default": "Top"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "52946:8287": [
+  {
+   "name": "Show Image Slot",
+   "key": "Show Image Slot#14:221",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Image Slot Large",
+   "key": "Image Slot Large#392:12",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Image Slot Medium",
+   "key": "Image Slot Medium#392:37",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Image Slot Small",
+   "key": "Image Slot Small#392:62",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Heading",
+   "key": "Heading#16263:5",
+   "type": "TEXT",
+   "options": null,
+   "default": "Heading"
+  },
+  {
+   "name": "Show Content",
+   "key": "Show Content#16263:52",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#16270:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#16270:1",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Label",
+   "key": "Label#18891:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#18891:7",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#18897:14",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Medium",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:12927": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selector Position",
+   "key": "Selector Position",
+   "type": "VARIANT",
+   "options": [
+    "Left",
+    "Right"
+   ],
+   "default": "Left"
+  },
+  {
+   "name": "Selector Alignment",
+   "key": "Selector Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Top",
+    "Middle"
+   ],
+   "default": "Top"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:17248": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selector Alignment",
+   "key": "Selector Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Top",
+    "Middle"
+   ],
+   "default": "Top"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:18977": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Medium",
+    "Small"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:20562": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:22123": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Medium",
+    "Small"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:23684": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Medium",
+    "Small"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:25245": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selector Position",
+   "key": "Selector Position",
+   "type": "VARIANT",
+   "options": [
+    "Left",
+    "Right"
+   ],
+   "default": "Left"
+  },
+  {
+   "name": "Selector Alignment",
+   "key": "Selector Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Top",
+    "Middle"
+   ],
+   "default": "Top"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74752:29567": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selector Position",
+   "key": "Selector Position",
+   "type": "VARIANT",
+   "options": [
+    "Left",
+    "Right"
+   ],
+   "default": "Left"
+  },
+  {
+   "name": "Selector Alignment",
+   "key": "Selector Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Top",
+    "Middle"
+   ],
+   "default": "Top"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "79769:19187": [
+  {
+   "name": "Content",
+   "key": "Content#8790:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl."
+  },
+  {
+   "name": "Title",
+   "key": "Title#8790:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Heading"
+  }
+ ],
+ "79454:25562": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#9079:3",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  }
+ ],
+ "79454:25558": [
+  {
+   "name": "Product Name",
+   "key": "Product Name#9079:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Product Name"
+  },
+  {
+   "name": "Product Price",
+   "key": "Product Price#9079:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "0,00 €"
+  }
+ ],
+ "83786:17516": [
+  {
+   "name": "Show Colour Swatches",
+   "key": "Show Colour Swatches#2082:5",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Image Slot",
+   "key": "Image Slot#2082:10",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#2109:5",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Price Slot",
+   "key": "Price Slot#2109:10",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Price Slot",
+   "key": "Show Price Slot#2109:15",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Content",
+   "key": "Show Content#2109:20",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Actions Slot",
+   "key": "Show Actions Slot#2109:25",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Actions Slot",
+   "key": "Actions Slot#2109:30",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Features",
+   "key": "Show Features#2109:35",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Features Slot",
+   "key": "Features Slot#2109:40",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Energy Label",
+   "key": "Show Energy Label#2522:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Top Content Slot Small",
+   "key": "Top Content Slot Small#10105:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Top Content",
+   "key": "Show Top Content#10147:17",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Top Content Slot Large",
+   "key": "Top Content Slot Large#10147:34",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Energy Label Slot",
+   "key": "Energy Label Slot#10626:78",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small-H",
+    "Small-V",
+    "Medium",
+    "Large"
+   ],
+   "default": "Small-H"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "83786:17969": [
+  {
+   "name": "Label Text",
+   "key": "Label Text#15116:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Popular"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Default",
+    "Discount",
+    "Pre Order"
+   ],
+   "default": "Default"
+  }
+ ],
+ "83796:2538": [
+  {
+   "name": "Show Overflow Count",
+   "key": "Show Overflow Count#4175:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Additional colors",
+   "key": "Additional colors#4175:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "+3"
+  },
+  {
+   "name": "Number of Colors",
+   "key": "Number of Colors",
+   "type": "VARIANT",
+   "options": [
+    "4",
+    "5+",
+    "3",
+    "1",
+    "2"
+   ],
+   "default": "1"
+  }
+ ],
+ "83786:18009": [
+  {
+   "name": "Show Energy Label",
+   "key": "Show Energy Label#10054:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Product Card Tag",
+   "key": "Show Product Card Tag#10054:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Energy Label Slot",
+   "key": "Energy Label Slot#10484:17",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  }
+ ],
+ "83786:18013": [
+  {
+   "name": "Show Product Card Tag",
+   "key": "Show Product Card Tag#10054:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  }
+ ],
+ "83786:17828": [
+  {
+   "name": "Show Description",
+   "key": "Show Description#355:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Specs",
+   "key": "Show Specs#355:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content",
+   "key": "Content#15759:27",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet consectetur adipiscing"
+  },
+  {
+   "name": "Heading",
+   "key": "Heading#15759:29",
+   "type": "TEXT",
+   "options": null,
+   "default": "Product Name"
+  }
+ ],
+ "83786:17835": [
+  {
+   "name": "Label",
+   "key": "Label#3828:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#3828:3",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  }
+ ],
+ "83786:17839": [],
+ "83786:17847": [
+  {
+   "name": "Show Support Text",
+   "key": "Show Support Text#355:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Price",
+   "key": "Price#8673:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "999,95 €"
+  },
+  {
+   "name": "Support Text",
+   "key": "Support Text#8673:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum price in 30 days before the promotion"
+  },
+  {
+   "name": "Before Price",
+   "key": "Before Price#8727:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "1100 €"
+  },
+  {
+   "name": "Price Text",
+   "key": "Price Text#9250:20",
+   "type": "TEXT",
+   "options": null,
+   "default": "Single payment from"
+  },
+  {
+   "name": "Installment Price",
+   "key": "Installment Price#9250:23",
+   "type": "TEXT",
+   "options": null,
+   "default": "10 €/mo. + 639,95 € upfront"
+  },
+  {
+   "name": "Installment Text",
+   "key": "Installment Text#9250:27",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum in 36 month from*"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Savings"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Financial Options",
+   "key": "Financial Options",
+   "type": "VARIANT",
+   "options": [
+    "Installments Only",
+    "One Time Only",
+    "One Time Or Installments"
+   ],
+   "default": "One Time Only"
+  }
+ ],
+ "70154:2978": [
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "XL Desktop",
+    "S Mobile"
+   ],
+   "default": "XL Desktop"
+  }
+ ],
+ "70154:2923": [
+  {
+   "name": "Show Scrollbar",
+   "key": "Show Scrollbar#5472:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title Slot",
+   "key": "Title Slot#5486:4",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Segments",
+   "key": "Segments",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "default": "1"
+  }
+ ],
+ "70154:2987": [
+  {
+   "name": "Title Slot",
+   "key": "Title Slot#5486:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Segment Text",
+   "key": "Segment Text#6722:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Segment text"
+  },
+  {
+   "name": "Segments",
+   "key": "Segments",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "default": "1"
+  }
+ ],
+ "70154:3027": [
+  {
+   "name": "Text",
+   "key": "Text#2481:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "Segment text"
+  },
+  {
+   "name": "Show Divider",
+   "key": "Show Divider#6488:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  }
+ ],
+ "79550:20055": [
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#7516:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium"
+   ],
+   "default": "Medium"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Height",
+   "key": "Custom Height",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "83793:777": [
+  {
+   "name": "Show Logo",
+   "key": "Show Logo#4349:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#4349:9",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Bottom Image",
+    "Top Image",
+    "No Image"
+   ],
+   "default": "Bottom Image"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "49292:45602": [
+  {
+   "name": "Show Arrows",
+   "key": "Show Arrows#124613:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Dots",
+   "key": "Dots",
+   "type": "VARIANT",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "7"
+  }
+ ],
+ "124613:231": [
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "47894:7560": [
+  {
+   "name": "Segments",
+   "key": "Segments",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "1"
+   ],
+   "default": "1"
+  }
+ ],
+ "108178:8508": [
+  {
+   "name": "Show Avatar",
+   "key": "Show Avatar#13492:26",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#14313:27",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Helper Text",
+   "key": "Show Helper Text#19511:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#19834:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "19:12 pm"
+  },
+  {
+   "name": "Show Actions",
+   "key": "Show Actions#20419:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Footer",
+   "key": "Show Footer#21688:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Incoming",
+    "Outgoing"
+   ],
+   "default": "Incoming"
+  }
+ ],
+ "108178:8491": [
+  {
+   "name": "Position",
+   "key": "Position",
+   "type": "VARIANT",
+   "options": [
+    "One",
+    "Two",
+    "Three"
+   ],
+   "default": "One"
+  }
+ ],
+ "65727:9896": [
+  {
+   "name": "Label",
+   "key": "Label#897:31",
+   "type": "TEXT",
+   "options": null,
+   "default": "Checkbox label"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Informative",
+    "Error"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "Unselected",
+    "Selected",
+    "Indeterminate"
+   ],
+   "default": "Unselected"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "65727:10377": [
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "Unselected",
+    "Selected",
+    "Indeterminate"
+   ],
+   "default": "Unselected"
+  },
+  {
+   "name": "Error",
+   "key": "Error",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Pressed",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "47890:11174": [
+  {
+   "name": "Title",
+   "key": "Title#5657:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title Text",
+   "key": "Title Text#5751:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Title"
+  },
+  {
+   "name": "Support Message",
+   "key": "Support Message#5962:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Nested"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Large"
+   ],
+   "default": "Large"
+  }
+ ],
+ "47890:11234": [
+  {
+   "name": "List items",
+   "key": "List items",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "2"
+  }
+ ],
+ "47890:11205": [
+  {
+   "name": "List Items",
+   "key": "List Items",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "2"
+  }
+ ],
+ "13913:8438": [
+  {
+   "name": "Label",
+   "key": "Label#4984:58",
+   "type": "TEXT",
+   "options": null,
+   "default": "Chip"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#4984:105",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "With Icon",
+    "With Picture"
+   ],
+   "default": "With Icon"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "4726:61846": [
+  {
+   "name": "Label",
+   "key": "Label#4984:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Filter"
+  },
+  {
+   "name": "Expanded",
+   "key": "Expanded",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "92233:17962": [
+  {
+   "name": "Label",
+   "key": "Label#4984:20",
+   "type": "TEXT",
+   "options": null,
+   "default": "Chip"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#4984:86",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#16317:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Show Image",
+   "key": "Show Image",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "18639:41516": [
+  {
+   "name": "Show Left Icon",
+   "key": "Show Left Icon#3449:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon Before",
+   "key": "Icon Before#3449:80",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Label Text",
+   "key": "Label Text#10564:67",
+   "type": "TEXT",
+   "options": null,
+   "default": "Option"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  }
+ ],
+ "47892:1834": [
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Error"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Masked",
+   "key": "Masked",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Number of Inputs",
+   "key": "Number of Inputs",
+   "type": "VARIANT",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "default": "4"
+  }
+ ],
+ "60631:10232": [
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#1111:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#1111:3",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Label",
+   "key": "Label#1111:9",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Selected Value",
+   "key": "Selected Value#1151:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Input value option 2"
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#9344:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Input value"
+  },
+  {
+   "name": "Placeholder Text",
+   "key": "Placeholder Text#9344:39",
+   "type": "TEXT",
+   "options": null,
+   "default": "Placeholder"
+  },
+  {
+   "name": "Show Expand Icon",
+   "key": "Show Expand Icon#17292:306",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Required",
+   "key": "Required#18666:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Cleared",
+    "Typing",
+    "Filled"
+   ],
+   "default": "Unfilled"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Informative",
+    "Error"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "83687:3193": [
+  {
+   "name": "Shape",
+   "key": "Shape",
+   "type": "VARIANT",
+   "options": [
+    "Squared",
+    "Pilled"
+   ],
+   "default": "Squared"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Recessive",
+   "key": "Recessive",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "83687:3042": [
+  {
+   "name": "Shape",
+   "key": "Shape",
+   "type": "VARIANT",
+   "options": [
+    "Squared",
+    "Pilled"
+   ],
+   "default": "Squared"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Recessive",
+   "key": "Recessive",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "96712:2463": [
+  {
+   "name": "Text Slot ",
+   "key": "Text Slot #218:2",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Slices Slots",
+   "key": "Show Slices Slots#327:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Text Slot",
+   "key": "Show Text Slot#12168:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content Slot 1",
+   "key": "Content Slot 1#12251:319",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 2",
+   "key": "Content Slot 2#12251:348",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 3",
+   "key": "Content Slot 3#12251:377",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 4",
+   "key": "Content Slot 4#12251:406",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 5",
+   "key": "Content Slot 5#12251:435",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 6",
+   "key": "Content Slot 6#12251:464",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 7",
+   "key": "Content Slot 7#12251:493",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Thickness",
+   "key": "Thickness",
+   "type": "VARIANT",
+   "options": [
+    "Thick",
+    "Thin"
+   ],
+   "default": "Thick"
+  },
+  {
+   "name": "Sections",
+   "key": "Sections",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "1"
+  }
+ ],
+ "96712:2778": [
+  {
+   "name": "Content Slot 1",
+   "key": "Content Slot 1#12251:522",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 2",
+   "key": "Content Slot 2#12251:535",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 3",
+   "key": "Content Slot 3#12251:548",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Slices Slot",
+   "key": "Show Slices Slot#12253:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Text Slot",
+   "key": "Text Slot#12304:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Text Slot",
+   "key": "Show Text Slot#12723:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Thickness",
+   "key": "Thickness",
+   "type": "VARIANT",
+   "options": [
+    "Thick",
+    "Thin"
+   ],
+   "default": "Thick"
+  },
+  {
+   "name": "Sections",
+   "key": "Sections",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "default": "1"
+  }
+ ],
+ "96712:2855": [
+  {
+   "name": "Content Slot 1",
+   "key": "Content Slot 1#12413:0",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 2",
+   "key": "Content Slot 2#12413:8",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 3",
+   "key": "Content Slot 3#12413:16",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 4",
+   "key": "Content Slot 4#12413:24",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 5",
+   "key": "Content Slot 5#12413:32",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 6",
+   "key": "Content Slot 6#12413:40",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot 7",
+   "key": "Content Slot 7#12413:48",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Slices Slots",
+   "key": "Show Slices Slots#12414:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Sections",
+   "key": "Sections",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "1"
+  }
+ ],
+ "83685:1019": [
+  {
+   "name": "Show Graph 1",
+   "key": "Show Graph 1#7414:51",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Graph 2",
+   "key": "Show Graph 2#7414:54",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Default",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Default"
+  }
+ ],
+ "96963:33950": [
+  {
+   "name": "Show Metrics",
+   "key": "Show Metrics#8523:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Content",
+   "key": "Show Content#8523:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#11297:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Metric Slot",
+   "key": "Metric Slot#11297:1",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  }
+ ],
+ "96963:33811": [
+  {
+   "name": "Percentage",
+   "key": "Percentage",
+   "type": "VARIANT",
+   "options": [
+    "0",
+    "25",
+    "50",
+    "75",
+    "100"
+   ],
+   "default": "0"
+  },
+  {
+   "name": "Colour",
+   "key": "Colour",
+   "type": "VARIANT",
+   "options": [
+    "Neutral",
+    "Secondary"
+   ],
+   "default": "Neutral"
+  }
+ ],
+ "96963:33946": [
+  {
+   "name": "Title",
+   "key": "Title#8651:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "134"
+  },
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#8651:4",
+   "type": "TEXT",
+   "options": null,
+   "default": "mb/s"
+  },
+  {
+   "name": "Show Helper Text",
+   "key": "Show Helper Text#8651:7",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  }
+ ],
+ "52939:13021": [
+  {
+   "name": "Expanded",
+   "key": "Expanded#10901:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Editing",
+    "Filled"
+   ],
+   "default": "Unfilled"
+  }
+ ],
+ "52939:12978": [
+  {
+   "name": "Label",
+   "key": "Label#10564:67",
+   "type": "TEXT",
+   "options": null,
+   "default": "Option"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "52939:13300": [
+  {
+   "name": "Placeholder Text",
+   "key": "Placeholder Text#389:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "dd.mm.yyyy"
+  },
+  {
+   "name": "Label",
+   "key": "Label#556:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Date"
+  },
+  {
+   "name": "Show Cusor",
+   "key": "Show Cusor#1515:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#24917:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "dd.mm.yyyy"
+  },
+  {
+   "name": "Show Asterisk",
+   "key": "Show Asterisk#60482:25",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Editing",
+    "Filled"
+   ],
+   "default": "Unfilled"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Informative",
+    "Error"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "52939:13040": [
+  {
+   "name": "Placeholder Text",
+   "key": "Placeholder Text#389:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "dd.mm.yyyy"
+  },
+  {
+   "name": "Label",
+   "key": "Label#556:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Date"
+  },
+  {
+   "name": "Show Cusor",
+   "key": "Show Cusor#1515:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#24917:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "dd.mm.yyyy"
+  },
+  {
+   "name": "Show Asterisk",
+   "key": "Show Asterisk#60482:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Editing",
+    "Filled"
+   ],
+   "default": "Unfilled"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Informative",
+    "Error"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "70138:5847": [
+  {
+   "name": "Label",
+   "key": "Label#39998:7",
+   "type": "TEXT",
+   "options": null,
+   "default": "25"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "In Active Month",
+   "key": "In Active Month",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Show Today",
+   "key": "Show Today",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "70138:5769": [
+  {
+   "name": "Label",
+   "key": "Label#39998:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "25"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "In Active Month",
+   "key": "In Active Month",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Show Today",
+   "key": "Show Today",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "52939:12739": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Month",
+    "Year",
+    "Date"
+   ],
+   "default": "Date"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  }
+ ],
+ "52939:12616": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Month",
+    "Date",
+    "Year"
+   ],
+   "default": "Date"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  }
+ ],
+ "40702:5331": [
+  {
+   "name": "Show Title",
+   "key": "Show Title#21055:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Scrollbar",
+   "key": "Show Scrollbar#21055:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#21055:2",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Content Slot",
+   "key": "Show Content Slot#21055:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#21055:5",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Text Section",
+   "key": "Show Text Section#21055:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Body Text",
+   "key": "Body Text#21055:7",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea."
+  },
+  {
+   "name": "Header Text",
+   "key": "Header Text#21055:9",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#24792:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#24988:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Sticky Button",
+   "key": "Sticky Button",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "True"
+  }
+ ],
+ "17678:8110": [
+  {
+   "name": "Heading",
+   "key": "Heading#16716:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "Header"
+  },
+  {
+   "name": "Subtitle",
+   "key": "Subtitle#16716:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Subtitle"
+  },
+  {
+   "name": "Show Subtitle",
+   "key": "Show Subtitle#16716:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content",
+   "key": "Content#16716:5",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl."
+  },
+  {
+   "name": "Show Content",
+   "key": "Show Content#16745:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Image",
+   "key": "Show Image#17678:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Header",
+   "key": "Show Header#17678:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "General With Image",
+    "Text Area Input"
+   ],
+   "default": "General With Image"
+  }
+ ],
+ "2834:6585": [],
+ "3513:9081": [
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Horizontal",
+    "Vertical"
+   ],
+   "default": "Horizontal"
+  },
+  {
+   "name": "Inset",
+   "key": "Inset",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Spacing",
+   "key": "Spacing",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "60543:23957": [
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#1111:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#1111:3",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Label",
+   "key": "Label#1111:9",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Selected Value",
+   "key": "Selected Value#1151:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Option 1"
+  },
+  {
+   "name": "Show Asterisk",
+   "key": "Show Asterisk#4988:93",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Informative",
+    "Error"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Expanded",
+   "key": "Expanded",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "74825:10304": [
+  {
+   "name": "Show Thumbnail",
+   "key": "Show Thumbnail#7624:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#7624:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Filename"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading#17916:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Extended",
+    "Simple"
+   ],
+   "default": "Extended"
+  },
+  {
+   "name": "Subtle",
+   "key": "Subtle",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "74825:10254": [
+  {
+   "name": "Icon",
+   "key": "Icon#5790:29",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#5790:34",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title",
+   "key": "Title#5790:39",
+   "type": "TEXT",
+   "options": null,
+   "default": "Choose a file or drag & drop it here"
+  },
+  {
+   "name": "Description",
+   "key": "Description#5790:44",
+   "type": "TEXT",
+   "options": null,
+   "default": "JPEG, PNG, PDF, and MP4 formats, up to 50MB"
+  },
+  {
+   "name": "Info Text",
+   "key": "Info Text#7624:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Opens file browser"
+  },
+  {
+   "name": "Show Info Text",
+   "key": "Show Info Text#7714:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Description",
+   "key": "Show Description#7714:10",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "74825:10296": [
+  {
+   "name": "Icon",
+   "key": "Icon#5805:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Image",
+    "Icon"
+   ],
+   "default": "Image"
+  }
+ ],
+ "18018:69005": [
+  {
+   "name": "Label",
+   "key": "Label#2644:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Button label"
+  },
+  {
+   "name": "Left Icon",
+   "key": "Left Icon#3579:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Right Icon",
+   "key": "Right Icon#3579:81",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Button Icon",
+   "key": "Button Icon#3579:567",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Extended"
+   ],
+   "default": "Extended"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Outline"
+   ],
+   "default": "Primary"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "47943:9966": [
+  {
+   "name": "Menu Size",
+   "key": "Menu Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Expanded",
+   "key": "Expanded",
+   "type": "VARIANT",
+   "options": [
+    "Closed",
+    "1st Level",
+    "2nd Level"
+   ],
+   "default": "Closed"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  }
+ ],
+ "47943:9745": [
+  {
+   "name": "Show Icon Before",
+   "key": "Show Icon Before#3449:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon After",
+   "key": "Icon After#3449:64",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Icon Before",
+   "key": "Icon Before#3449:80",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Icon After",
+   "key": "Show Icon After#3449:96",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Helper Text",
+   "key": "Show Helper Text#3577:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#3577:48",
+   "type": "TEXT",
+   "options": null,
+   "default": "Helper text"
+  },
+  {
+   "name": "Label",
+   "key": "Label#10564:67",
+   "type": "TEXT",
+   "options": null,
+   "default": "Option"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Checked",
+    "Cascade",
+    "Buttons"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "47943:9610": [
+  {
+   "name": "Show Icon Before",
+   "key": "Show Icon Before#3449:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon After",
+   "key": "Icon After#3449:64",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Icon Before",
+   "key": "Icon Before#3449:80",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Icon After",
+   "key": "Show Icon After#3449:96",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Helper Text",
+   "key": "Show Helper Text#3577:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#3577:48",
+   "type": "TEXT",
+   "options": null,
+   "default": "Helper text"
+  },
+  {
+   "name": "Label",
+   "key": "Label#10564:67",
+   "type": "TEXT",
+   "options": null,
+   "default": "Option"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Checked",
+    "Cascade",
+    "Buttons"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "47943:9923": [
+  {
+   "name": "Items",
+   "key": "Items",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "Scroll"
+   ],
+   "default": "2"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "True"
+  }
+ ],
+ "47943:9880": [
+  {
+   "name": "Items",
+   "key": "Items",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "Scroll"
+   ],
+   "default": "2"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "True"
+  }
+ ],
+ "45762:2242": [
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Extended",
+    "Minimal"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "Large - XX Large",
+    "Medium",
+    "Small"
+   ],
+   "default": "Large - XX Large"
+  }
+ ],
+ "45762:2451": [
+  {
+   "name": "Label",
+   "key": "Label#9359:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "Menu Item Label"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "Medium - XX Large",
+    "Small"
+   ],
+   "default": "Medium - XX Large"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Custom Width",
+   "key": "Custom Width",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  }
+ ],
+ "45762:2208": [
+  {
+   "name": "Copyright Text",
+   "key": "Copyright Text#10382:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "© Deutsche Telekom AG"
+  },
+  {
+   "name": "Show Item 6",
+   "key": "Show Item 6#24235:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Item 5",
+   "key": "Show Item 5#24235:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Item 4",
+   "key": "Show Item 4#24235:8",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Item 3",
+   "key": "Show Item 3#24235:12",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Item 2",
+   "key": "Show Item 2#24235:16",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Item 1",
+   "key": "Show Item 1#24235:20",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "Large - XX Large",
+    "Medium",
+    "Small"
+   ],
+   "default": "Large - XX Large"
+  }
+ ],
+ "45762:2478": [
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "Large - XX Large",
+    "Medium",
+    "Small"
+   ],
+   "default": "Large - XX Large"
+  },
+  {
+   "name": "Categories",
+   "key": "Categories",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "default": "4"
+  }
+ ],
+ "68546:13740": [
+  {
+   "name": "Show Main Icon Menu",
+   "key": "Show Main Icon Menu#848:62",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Application Name",
+   "key": "Show Application Name#11516:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Tools",
+   "key": "Show Tools#11790:87",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Application Name",
+   "key": "Application Name#21479:28",
+   "type": "TEXT",
+   "options": null,
+   "default": "Application name"
+  },
+  {
+   "name": "Show Secondary Links",
+   "key": "Show Secondary Links#22116:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Primary Links",
+   "key": "Show Primary Links#22116:33",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Language Selection",
+   "key": "Show Language Selection#22116:99",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "XXL Large Desktop",
+    "XXL Large Desktop Scrolled",
+    "XL Desktop",
+    "XL Desktop Scrolled",
+    "L Laptop",
+    "L Laptop Scrolled",
+    "M Tablet",
+    "S Mobile"
+   ],
+   "default": "XXL Large Desktop"
+  },
+  {
+   "name": "Mega Menu",
+   "key": "Mega Menu",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Flyout Menu",
+   "key": "Flyout Menu",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Profile Menu",
+   "key": "Profile Menu",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "68546:14386": [
+  {
+   "name": "Show Main Icon Menu",
+   "key": "Show Main Icon Menu#848:33",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Application Name",
+   "key": "Show Application Name#11516:33",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Application Name",
+   "key": "Application Name#21479:61",
+   "type": "TEXT",
+   "options": null,
+   "default": "Application name"
+  },
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "XXL Large Desktop",
+    "XXL Large Desktop Scrolled",
+    "XL Desktop",
+    "XL Desktop Scrolled",
+    "L Laptop",
+    "M Tablet",
+    "S Mobile"
+   ],
+   "default": "XXL Large Desktop"
+  },
+  {
+   "name": "Mega Menu",
+   "key": "Mega Menu",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Flyout Menu",
+   "key": "Flyout Menu",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Profile Menu",
+   "key": "Profile Menu",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "68546:14673": [
+  {
+   "name": "Show Main Icon Menu",
+   "key": "Show Main Icon Menu#848:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Tools",
+   "key": "Show Tools#11790:120",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Application Name",
+   "key": "Show Application Name#13058:15",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Application Name",
+   "key": "Application Name#21595:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Application name"
+  },
+  {
+   "name": "Show Primary Links",
+   "key": "Show Primary Links#22116:66",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Secondary Links",
+   "key": "Show Secondary Links#22116:77",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Language Selection",
+   "key": "Show Language Selection#22116:88",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "XXL Large Desktop",
+    "XL Desktop",
+    "L Laptop",
+    "M Tablet",
+    "S Mobile"
+   ],
+   "default": "XXL Large Desktop"
+  },
+  {
+   "name": "Profile Menu",
+   "key": "Profile Menu",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "68546:12933": [
+  {
+   "name": "Columns",
+   "key": "Columns",
+   "type": "VARIANT",
+   "options": [
+    "5",
+    "4",
+    "3"
+   ],
+   "default": "5"
+  }
+ ],
+ "68546:12973": [
+  {
+   "name": "Label",
+   "key": "Label#1690:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Level Subcategory"
+  },
+  {
+   "name": "Show Category Icon",
+   "key": "Show Category Icon#12800:7",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Right Icon",
+   "key": "Show Right Icon#13215:68",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Category Icon",
+   "key": "Category Icon#13215:75",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Right Icon",
+   "key": "Right Icon#13215:82",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Active",
+   "key": "Active",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "68546:13005": [
+  {
+   "name": "Label",
+   "key": "Label#2537:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Tertiary Subcategory"
+  },
+  {
+   "name": "Active",
+   "key": "Active",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "68546:13019": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Header",
+    "Header & 1 Subcategory",
+    "Header & 2 Subcategories",
+    "Header & 3 Subcategories",
+    "Header & 4 Subcategories"
+   ],
+   "default": "Header"
+  }
+ ],
+ "68546:13055": [
+  {
+   "name": "Show Application Name",
+   "key": "Show Application Name#13230:89",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Categories",
+   "key": "Show Categories#21479:24",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Application Name",
+   "key": "Application Name#21492:5",
+   "type": "TEXT",
+   "options": null,
+   "default": "Application name"
+  },
+  {
+   "name": "Level",
+   "key": "Level",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "default": "1"
+  }
+ ],
+ "68546:13235": [
+  {
+   "name": "Level",
+   "key": "Level",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "default": "1"
+  }
+ ],
+ "68546:13349": [
+  {
+   "name": "Show left icon",
+   "key": "Show left icon#9890:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#9988:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Option"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#11720:32",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "68546:13366": [
+  {
+   "name": "Title",
+   "key": "Title#21479:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Title"
+  },
+  {
+   "name": "Subtitle",
+   "key": "Subtitle#21479:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Subtitle"
+  },
+  {
+   "name": "Register Label",
+   "key": "Register Label#21479:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Need an account?"
+  },
+  {
+   "name": "Logged In",
+   "key": "Logged In",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  }
+ ],
+ "68546:13396": [
+  {
+   "name": "Show Application Name",
+   "key": "Show Application Name#21479:12",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Application Name",
+   "key": "Application Name#21479:17",
+   "type": "TEXT",
+   "options": null,
+   "default": "Application name"
+  },
+  {
+   "name": "Viewport",
+   "key": "Viewport",
+   "type": "VARIANT",
+   "options": [
+    "Desktop",
+    "Tablet",
+    "Mobile"
+   ],
+   "default": "Desktop"
+  },
+  {
+   "name": "Logged In",
+   "key": "Logged In",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "True"
+  }
+ ],
+ "68546:13430": [
+  {
+   "name": "Show Badge",
+   "key": "Show Badge#4064:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#4144:33",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#4803:14",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#4803:16",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Badge",
+   "key": "Badge#15039:38",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "68546:13597": [
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Items",
+   "key": "Items",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "default": "4"
+  },
+  {
+   "name": "Logged In",
+   "key": "Logged In",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  }
+ ],
+ "68546:13694": [
+  {
+   "name": "Label",
+   "key": "Label#3569:10",
+   "type": "TEXT",
+   "options": null,
+   "default": "EN"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "68546:13713": [
+  {
+   "name": "Icon",
+   "key": "Icon#4630:33",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#4630:36",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Link Text",
+   "key": "Link Text#4779:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Active",
+   "key": "Active",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "68546:14827": [
+  {
+   "name": "Label",
+   "key": "Label#4875:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Topic"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Standard"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "68546:14896": [
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Standard"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Labels",
+   "key": "Labels",
+   "type": "VARIANT",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "default": "7"
+  }
+ ],
+ "118775:17571": [
+  {
+   "name": "Button Icon",
+   "key": "Button Icon#3579:567",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Outline",
+    "Subtle",
+    "Ghost"
+   ],
+   "default": "Primary"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "48282:8956": [
+  {
+   "name": "Label Text",
+   "key": "Label Text#556:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Search"
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#556:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Input value"
+  },
+  {
+   "name": "Show Suggestion List",
+   "key": "Show Suggestion List#3694:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Result List",
+   "key": "Show Result List#3694:11",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show 2nd Result List",
+   "key": "Show 2nd Result List#3694:22",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Usage State",
+   "key": "Usage State",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Cleared",
+    "Typing",
+    "Submitted"
+   ],
+   "default": "Unfilled"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "118710:31669": [
+  {
+   "name": "Left Icon",
+   "key": "Left Icon#563:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Label",
+   "key": "Label#595:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Left Icon",
+   "key": "Show Left Icon#4260:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Right Icon",
+   "key": "Show Right Icon#4324:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Right Icon",
+   "key": "Right Icon#4324:3",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Basic",
+    "Subtle",
+    "Medium",
+    "Strong",
+    "Promotion",
+    "Savings"
+   ],
+   "default": "Basic"
+  },
+  {
+   "name": "Text Wrap",
+   "key": "Text Wrap",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "65666:2033": [
+  {
+   "name": "Value",
+   "key": "Value#20223:25",
+   "type": "TEXT",
+   "options": null,
+   "default": "1"
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Outline",
+    "Ghost"
+   ],
+   "default": "Outline"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Small"
+  },
+  {
+   "name": "Show Remove Icon",
+   "key": "Show Remove Icon",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "31288:7624": [
+  {
+   "name": "Show Left Icon",
+   "key": "Show Left Icon#2339:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Right Icon",
+   "key": "Show Right Icon#2339:5",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Right Icon",
+   "key": "Right Icon#2339:10",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Left Icon",
+   "key": "Left Icon#2339:47",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Label",
+   "key": "Label#2744:31",
+   "type": "TEXT",
+   "options": null,
+   "default": "Link"
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Primary",
+    "Secondary"
+   ],
+   "default": "Primary"
+  },
+  {
+   "name": "Alignment",
+   "key": "Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Left",
+    "Right",
+    "Centered"
+   ],
+   "default": "Left"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Visited",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "19742:7876": [
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Icon",
+    "Bulleted",
+    "Numbered"
+   ],
+   "default": "Numbered"
+  }
+ ],
+ "18034:64263": [
+  {
+   "name": "Text",
+   "key": "Text#1666:7",
+   "type": "TEXT",
+   "options": null,
+   "default": "List item label"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#6927:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Number",
+   "key": "Number#90074:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "1."
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Bulletpoint",
+    "Outline Bullet",
+    "Number",
+    "Icon"
+   ],
+   "default": "Bulletpoint"
+  },
+  {
+   "name": "Link",
+   "key": "Link",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "26710:5801": [
+  {
+   "name": "Label Title",
+   "key": "Label Title#456:115",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label "
+  },
+  {
+   "name": "List",
+   "key": "List#500:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Description Title",
+   "key": "Show Description Title#524:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label Text",
+   "key": "Label Text#524:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "Body"
+  },
+  {
+   "name": "Description Title",
+   "key": "Description Title#524:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Description"
+  },
+  {
+   "name": "Show Description Text",
+   "key": "Show Description Text#524:5",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Description Text",
+   "key": "Description Text#524:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Body"
+  },
+  {
+   "name": "Show Label Text",
+   "key": "Show Label Text#524:8",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Icon",
+    "Image"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Focused",
+    "Hovered",
+    "Pressed"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "26710:6020": [
+  {
+   "name": "Show Label Text",
+   "key": "Show Label Text#965:24",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label Title",
+   "key": "Label Title#965:28",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Label Text",
+   "key": "Label Text#965:32",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label Body"
+  },
+  {
+   "name": "Show Description Title",
+   "key": "Show Description Title#965:36",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Description Title",
+   "key": "Description Title#965:40",
+   "type": "TEXT",
+   "options": null,
+   "default": "Description"
+  },
+  {
+   "name": "Show Description Text",
+   "key": "Show Description Text#965:44",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Description Text",
+   "key": "Description Text#965:48",
+   "type": "TEXT",
+   "options": null,
+   "default": "Description Body"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#16253:12",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Image",
+    "Icon"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "53416:419": [
+  {
+   "name": "Label Title",
+   "key": "Label Title#965:12",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Label Text",
+   "key": "Show Label Text#965:16",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label Text",
+   "key": "Label Text#965:20",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label Body"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#16253:8",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Image",
+    "Icon"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Default",
+    "Focused",
+    "Hovered",
+    "Pressed"
+   ],
+   "default": "Default"
+  }
+ ],
+ "52958:23217": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Radio Icon",
+    "Checkbox Icon",
+    "Switch Icon"
+   ],
+   "default": "Switch Icon"
+  }
+ ],
+ "65780:10032": [
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Start",
+    "Second",
+    "Third",
+    "End"
+   ],
+   "default": "Start"
+  }
+ ],
+ "79372:134": [
+  {
+   "name": "Label Text",
+   "key": "Label Text#763:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Loading …"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "White",
+    "Black"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small",
+    "X-Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Label Alignment",
+   "key": "Label Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Horizontal",
+    "Vertical",
+    "None"
+   ],
+   "default": "None"
+  }
+ ],
+ "4329:62896": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Primary",
+    "Secondary"
+   ],
+   "default": "Primary"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "60728:15340": [
+  {
+   "name": "Show Title",
+   "key": "Show Title#21055:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Scrollable",
+   "key": "Scrollable#21055:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#21055:2",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Content Slot",
+   "key": "Show Content Slot#21055:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#21055:5",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Text Section",
+   "key": "Show Text Section#21055:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Body Text",
+   "key": "Body Text#21055:7",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea."
+  },
+  {
+   "name": "Header Text",
+   "key": "Header Text#21055:9",
+   "type": "TEXT",
+   "options": null,
+   "default": "Header"
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#24792:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#24988:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Sticky Button",
+   "key": "Sticky Button",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "True"
+  }
+ ],
+ "15761:3754": [
+  {
+   "name": "Total Pages",
+   "key": "Total Pages",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7+"
+   ],
+   "default": "2"
+  }
+ ],
+ "21920:37577": [
+  {
+   "name": "Show Rows per Page",
+   "key": "Show Rows per Page",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  }
+ ],
+ "21920:38818": [
+  {
+   "name": "Show Go to Page",
+   "key": "Show Go to Page",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "15662:6800": [
+  {
+   "name": "Label",
+   "key": "Label#796:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "1"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Dots",
+   "key": "Dots",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "27269:61776": [
+  {
+   "name": "Page Start",
+   "key": "Page Start#27334:77",
+   "type": "TEXT",
+   "options": null,
+   "default": "1"
+  },
+  {
+   "name": "Page End",
+   "key": "Page End#27334:96",
+   "type": "TEXT",
+   "options": null,
+   "default": "10"
+  },
+  {
+   "name": "Page Total",
+   "key": "Page Total#27334:115",
+   "type": "TEXT",
+   "options": null,
+   "default": "100"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Single Page",
+    "Page Range"
+   ],
+   "default": "Single Page"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Expanded",
+   "key": "Expanded",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "21621:12049": [
+  {
+   "name": "Show Scrollbar",
+   "key": "Show Scrollbar#25294:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  }
+ ],
+ "47894:6398": [
+  {
+   "name": "Show Label",
+   "key": "Show Label#517:8",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Text",
+   "key": "Text#517:10",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. "
+  },
+  {
+   "name": "Show Text",
+   "key": "Show Text#517:11",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Content Slot",
+   "key": "Show Content Slot#517:12",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#517:13",
+   "type": "TEXT",
+   "options": null,
+   "default": "Tooltip label"
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#651:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#11090:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#26276:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#37303:48",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Placement",
+   "key": "Placement",
+   "type": "VARIANT",
+   "options": [
+    "Bottom",
+    "Right",
+    "Top",
+    "Left"
+   ],
+   "default": "Bottom"
+  },
+  {
+   "name": "Alignment",
+   "key": "Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Start",
+    "Center",
+    "End"
+   ],
+   "default": "Start"
+  }
+ ],
+ "48002:2617": [
+  {
+   "name": "Show Label",
+   "key": "Show Label#16716:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#16716:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Heading",
+   "key": "Heading#16716:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "Heading"
+  },
+  {
+   "name": "Subtitle",
+   "key": "Subtitle#16716:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Subtitle"
+  },
+  {
+   "name": "Show Subtitle",
+   "key": "Show Subtitle#16716:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content",
+   "key": "Content#16716:5",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl."
+  },
+  {
+   "name": "Show Content",
+   "key": "Show Content#16745:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  }
+ ],
+ "48002:2632": [
+  {
+   "name": "Heading",
+   "key": "Heading#16716:2",
+   "type": "TEXT",
+   "options": null,
+   "default": "Header"
+  },
+  {
+   "name": "Subtitle",
+   "key": "Subtitle#16716:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Subtitle"
+  },
+  {
+   "name": "Show Subtitle",
+   "key": "Show Subtitle#16716:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content",
+   "key": "Content#16716:5",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl."
+  },
+  {
+   "name": "Show Content",
+   "key": "Show Content#16745:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Image",
+   "key": "Show Image#17678:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show header",
+   "key": "Show header#17678:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "General With Image",
+    "Text Area Input"
+   ],
+   "default": "General With Image"
+  }
+ ],
+ "18322:9665": [
+  {
+   "name": "Text",
+   "key": "Text#20439:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur blandit tempus porttitor. Integer posuere erat a ante venenatis dapibus "
+  }
+ ],
+ "19467:11217": [
+  {
+   "name": "Show 3rd Button",
+   "key": "Show 3rd Button#19475:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show 2nd Button",
+   "key": "Show 2nd Button#19475:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Button",
+   "key": "Show Button#19475:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Stacked",
+    "Side by Side",
+    "Side by Side Fill"
+   ],
+   "default": "Side by Side"
+  }
+ ],
+ "48021:2807": [
+  {
+   "name": "Title Label",
+   "key": "Title Label#70224:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Title Label"
+  }
+ ],
+ "37767:8987": [],
+ "20439:1906": [
+  {
+   "name": "Text",
+   "key": "Text#20439:25",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  }
+ ],
+ "52940:6403": [
+  {
+   "name": "Show First Action",
+   "key": "Show First Action#366:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Single Action",
+    "Double Action",
+    "More Actions",
+    "More Actions Expanded"
+   ],
+   "default": "Single Action"
+  }
+ ],
+ "52946:8031": [
+  {
+   "name": "Data Label",
+   "key": "Data Label#17592:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "4 GB left for 5 days"
+  },
+  {
+   "name": "Usage Label",
+   "key": "Usage Label#17592:4",
+   "type": "TEXT",
+   "options": null,
+   "default": "1.2GB/day on average"
+  },
+  {
+   "name": "Content",
+   "key": "Content",
+   "type": "VARIANT",
+   "options": [
+    "Overview",
+    "Progress Bar",
+    "Bars"
+   ],
+   "default": "Progress Bar"
+  }
+ ],
+ "7527:3604": [
+  {
+   "name": "Show Label",
+   "key": "Show Label#1407:151",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label Text",
+   "key": "Label Text#1407:185",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Counter Text",
+   "key": "Show Counter Text#1407:219",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Counter Text",
+   "key": "Counter Text#1407:253",
+   "type": "TEXT",
+   "options": null,
+   "default": "Counter text"
+  },
+  {
+   "name": "Show Helper Text",
+   "key": "Show Helper Text#1407:457",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#1407:491",
+   "type": "TEXT",
+   "options": null,
+   "default": "Helper text"
+  },
+  {
+   "name": "Extra Data Text",
+   "key": "Extra Data Text#1407:559",
+   "type": "TEXT",
+   "options": null,
+   "default": "+Extra data"
+  },
+  {
+   "name": "Show Extra Data Label",
+   "key": "Show Extra Data Label#4661:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Extra Data",
+   "key": "Show Extra Data#7527:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Main Data Icon",
+   "key": "Show Main Data Icon#7527:86",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Extra Data Icon",
+   "key": "Show Extra Data Icon#7527:90",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Medium",
+    "Large"
+   ],
+   "default": "Small"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Highlight",
+    "Error",
+    "Success"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "9493:195079": [
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Medium",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Highlight",
+    "Error",
+    "Success",
+    "Disabled"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Progress*",
+   "key": "Progress*",
+   "type": "VARIANT",
+   "options": [
+    "0 %",
+    "25 %",
+    "50 %",
+    "75 %",
+    "100 %"
+   ],
+   "default": "0 %"
+  }
+ ],
+ "83657:4449": [
+  {
+   "name": "Show Label",
+   "key": "Show Label#1169:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Content",
+   "key": "Show Content#1169:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Divider",
+   "key": "Show Divider#1170:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#6815:9",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Text",
+   "key": "Text#6815:12",
+   "type": "TEXT",
+   "options": null,
+   "default": "Text"
+  },
+  {
+   "name": "Show Text",
+   "key": "Show Text#7875:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Horizontal",
+    "Vertical"
+   ],
+   "default": "Horizontal"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Small"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "83657:4478": [
+  {
+   "name": "Number",
+   "key": "Number#6815:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "1"
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Current",
+    "Next",
+    "Pending",
+    "Success",
+    "Error"
+   ],
+   "default": "Current"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Small"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "65727:6100": [
+  {
+   "name": "Label",
+   "key": "Label#1047:849",
+   "type": "TEXT",
+   "options": null,
+   "default": "Radio label"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Error",
+    "Informative",
+    "Standard"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "65727:6421": [
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Error",
+   "key": "Error",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Pressed",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "47890:9815": [
+  {
+   "name": "Title",
+   "key": "Title#5906:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Support Message",
+   "key": "Support Message#5906:9",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Title Text",
+   "key": "Title Text#6111:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Title"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Large"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "List items",
+   "key": "List items",
+   "type": "VARIANT",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "5"
+  }
+ ],
+ "17568:19467": [
+  {
+   "name": "Rating Label",
+   "key": "Rating Label#17568:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Rating Label"
+  },
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#17568:4",
+   "type": "TEXT",
+   "options": null,
+   "default": "Helper Text"
+  },
+  {
+   "name": "Show Helper Text",
+   "key": "Show Helper Text#17568:8",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Rating Label",
+   "key": "Show Rating Label#17568:12",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "18836:11566": [
+  {
+   "name": "Show Label",
+   "key": "Show Label#18836:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#18836:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Rating Label"
+  },
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#18836:12",
+   "type": "TEXT",
+   "options": null,
+   "default": "Helper Text"
+  },
+  {
+   "name": "Show Helper Text",
+   "key": "Show Helper Text#18836:18",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Stars",
+   "key": "Stars",
+   "type": "VARIANT",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "default": "1"
+  }
+ ],
+ "5650:57129": [
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "60635:6420": [
+  {
+   "name": "Show Result List",
+   "key": "Show Result List#15905:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Result List Slot L-XXL",
+   "key": "Result List Slot L-XXL#16748:13",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Suggestion List",
+   "key": "Show Suggestion List#16748:39",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Suggestion List Slot L-XXL",
+   "key": "Suggestion List Slot L-XXL#19729:39",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Suggestion List Slot S-M",
+   "key": "Suggestion List Slot S-M#19742:50",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Result List Slot S-M",
+   "key": "Result List Slot S-M#19742:61",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Breakpoint",
+   "key": "Breakpoint",
+   "type": "VARIANT",
+   "options": [
+    "L-XXL",
+    "S-M"
+   ],
+   "default": "L-XXL"
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Clear",
+    "Typing",
+    "Submitted"
+   ],
+   "default": "Clear"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "60635:6315": [
+  {
+   "name": "Show Label",
+   "key": "Show Label#17681:7",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Label",
+   "key": "Label#25185:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Results",
+   "key": "Results",
+   "type": "VARIANT",
+   "options": [
+    "5",
+    "4",
+    "3"
+   ],
+   "default": "5"
+  }
+ ],
+ "60635:6340": [
+  {
+   "name": "Show Label",
+   "key": "Show Label#17681:7",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Label",
+   "key": "Label#25185:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Results",
+   "key": "Results",
+   "type": "VARIANT",
+   "options": [
+    "5",
+    "4",
+    "3"
+   ],
+   "default": "5"
+  }
+ ],
+ "60635:6365": [
+  {
+   "name": "Label",
+   "key": "Label#17681:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Result"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#17681:8",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Recessive Text",
+   "key": "Show Recessive Text#18684:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Recessive Label",
+   "key": "Recessive Label#18684:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Result"
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#19668:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "FragMagenta Prompt",
+   "key": "FragMagenta Prompt#20696:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Ask a question about "
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "FragMagenta",
+   "key": "FragMagenta",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  }
+ ],
+ "60635:6460": [
+  {
+   "name": "Label",
+   "key": "Label#17681:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Result"
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#17681:8",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Recessive Text",
+   "key": "Show Recessive Text#18684:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Recessive Label",
+   "key": "Recessive Label#18684:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Result"
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#19668:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "FragMagenta Prompt",
+   "key": "FragMagenta Prompt#20696:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Ask a question about "
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "FragMagenta",
+   "key": "FragMagenta",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  }
+ ],
+ "79543:1114": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Primary",
+    "Secondary"
+   ],
+   "default": "Primary"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Segments",
+   "key": "Segments",
+   "type": "VARIANT",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "2"
+   ],
+   "default": "5"
+  }
+ ],
+ "79543:1307": [
+  {
+   "name": "Label",
+   "key": "Label#10554:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#10554:21",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#10554:42",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#10554:63",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "79543:1392": [
+  {
+   "name": "Label",
+   "key": "Label#10554:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#10554:21",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#10554:42",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#10554:63",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "79543:1477": [
+  {
+   "name": "Label",
+   "key": "Label#10554:84",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#10554:105",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#10554:126",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#10554:147",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "79543:1562": [
+  {
+   "name": "Label",
+   "key": "Label#10554:84",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#10554:105",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#10554:126",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#10554:147",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "108385:2538": [
+  {
+   "name": "Header Slot",
+   "key": "Header Slot#56:1",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#3825:20",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#3825:23",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#3825:25",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Sticky Buttons",
+   "key": "Sticky Buttons",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Scrolled",
+   "key": "Scrolled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "108385:2599": [
+  {
+   "name": "Header Slot",
+   "key": "Header Slot#56:4",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#56:5",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#56:6",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#56:8",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Sticky Buttons",
+   "key": "Sticky Buttons",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Scrolled",
+   "key": "Scrolled",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "False"
+  }
+ ],
+ "108385:2644": [
+  {
+   "name": "Scrolled",
+   "key": "Scrolled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "108163:8403": [
+  {
+   "name": "Show Bottom Bar",
+   "key": "Show Bottom Bar#20911:64",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Scrollable",
+   "key": "Scrollable#20917:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#23869:49",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Left Slot",
+   "key": "Show Left Slot#23869:52",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Header Slot",
+   "key": "Show Header Slot#23869:55",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Header Slot",
+   "key": "Header Slot#24478:0",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Bottom Left Slot",
+   "key": "Bottom Left Slot#24478:3",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Bottom Action Slot",
+   "key": "Bottom Action Slot#24478:6",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Expanded",
+   "key": "Expanded",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  }
+ ],
+ "108163:8529": [
+  {
+   "name": "Icon",
+   "key": "Icon#21981:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Badge",
+   "key": "Show Badge#21981:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Right Icon",
+   "key": "Right Icon#22651:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#23862:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Label",
+   "key": "Label#23866:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "NavExpanded",
+   "key": "NavExpanded",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Parent",
+   "key": "Parent",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Expanded",
+   "key": "Expanded",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Active",
+   "key": "Active",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Locked",
+   "key": "Locked",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "108163:9604": [
+  {
+   "name": "Label",
+   "key": "Label#21981:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Badge",
+   "key": "Show Badge#22479:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Active",
+   "key": "Active",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Locked",
+   "key": "Locked",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "47890:8417": [
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Full",
+    "Small",
+    "Medium",
+    "Large"
+   ],
+   "default": "Full"
+  }
+ ],
+ "47890:8701": [
+  {
+   "name": "Min",
+   "key": "Min#25734:27",
+   "type": "TEXT",
+   "options": null,
+   "default": "0"
+  },
+  {
+   "name": "Max",
+   "key": "Max#25734:30",
+   "type": "TEXT",
+   "options": null,
+   "default": "0"
+  },
+  {
+   "name": "Two Thumbs",
+   "key": "Two Thumbs",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Range",
+   "key": "Range",
+   "type": "VARIANT",
+   "options": [
+    "Max",
+    "Selected"
+   ],
+   "default": "Max"
+  }
+ ],
+ "47890:8694": [
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "47890:8786": [
+  {
+   "name": "Input Value",
+   "key": "Input Value#19941:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "0"
+  },
+  {
+   "name": "Prefix",
+   "key": "Prefix#25734:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "€"
+  },
+  {
+   "name": "Show Prefix",
+   "key": "Show Prefix#25734:12",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "47890:8758": [
+  {
+   "name": "Label Min",
+   "key": "Label Min#1112:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Label Max",
+   "key": "Label Max#1112:3",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Single",
+    "Side by Side",
+    "Stacked"
+   ],
+   "default": "Side by Side"
+  }
+ ],
+ "52946:7568": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Progress bar",
+    "Bars"
+   ],
+   "default": "Bars"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Small",
+    "Large"
+   ],
+   "default": "Small"
+  },
+  {
+   "name": "Percentage",
+   "key": "Percentage",
+   "type": "VARIANT",
+   "options": [
+    "0%",
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "default": "0%"
+  }
+ ],
+ "6220:150582": [
+  {
+   "name": "Helper Text",
+   "key": "Helper Text#35724:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Message"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Informative",
+    "Error",
+    "Success"
+   ],
+   "default": "Informative"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "83682:1905": [
+  {
+   "name": "Label",
+   "key": "Label#7409:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Switch Label"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "83682:2045": [
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Loading",
+   "key": "Loading",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "65727:3411": [
+  {
+   "name": "Checkbox",
+   "key": "Checkbox",
+   "type": "VARIANT",
+   "options": [
+    "True",
+    "False"
+   ],
+   "default": "True"
+  },
+  {
+   "name": "Dropdown",
+   "key": "Dropdown",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "True"
+  }
+ ],
+ "65727:3536": [
+  {
+   "name": "Label",
+   "key": "Label#17568:19",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#17703:9",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Unsorted",
+    "Sorted Down",
+    "Sorted Up"
+   ],
+   "default": "Unsorted"
+  },
+  {
+   "name": "Alignment",
+   "key": "Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Left",
+    "Right"
+   ],
+   "default": "Left"
+  },
+  {
+   "name": "Show Sort Indicator",
+   "key": "Show Sort Indicator",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "65727:3673": [
+  {
+   "name": "Label",
+   "key": "Label#17568:19",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show 2nd Tag",
+   "key": "Show 2nd Tag#17568:30",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show 3rd Tag",
+   "key": "Show 3rd Tag#17568:38",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show 4th Tag",
+   "key": "Show 4th Tag#17679:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Filled Cell",
+   "key": "Filled Cell#32555:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Link",
+    "Label",
+    "Slot",
+    "Tags",
+    "Action",
+    "Menu",
+    "Progress"
+   ],
+   "default": "Label"
+  },
+  {
+   "name": "Alignment",
+   "key": "Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Right",
+    "Left"
+   ],
+   "default": "Left"
+  }
+ ],
+ "65778:11040": [
+  {
+   "name": "Show Dividing Line",
+   "key": "Show Dividing Line#16139:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Left Nav Button Small",
+   "key": "Show Left Nav Button Small#16689:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Right Nav Button Small",
+   "key": "Show Right Nav Button Small#16689:17",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Small"
+  },
+  {
+   "name": "Number Of Tabs",
+   "key": "Number Of Tabs",
+   "type": "VARIANT",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "2"
+   ],
+   "default": "5"
+  }
+ ],
+ "65778:10814": [
+  {
+   "name": "Label",
+   "key": "Label#796:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#6051:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Badge",
+   "key": "Show Badge#6055:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#6368:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#6686:17",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused",
+    "Pressed"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "65778:10927": [
+  {
+   "name": "Label",
+   "key": "Label#796:1",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#6051:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Badge",
+   "key": "Show Badge#6055:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Label",
+   "key": "Show Label#6368:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#6686:17",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused",
+    "Pressed"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Hug",
+    "Fill"
+   ],
+   "default": "Hug"
+  },
+  {
+   "name": "Selected",
+   "key": "Selected",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "65778:11233": [
+  {
+   "name": "Overflow Icon",
+   "key": "Overflow Icon#19713:3",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Overflow Direction",
+   "key": "Overflow Direction",
+   "type": "VARIANT",
+   "options": [
+    "Left",
+    "Right"
+   ],
+   "default": "Left"
+  }
+ ],
+ "65778:11240": [
+  {
+   "name": "Overflow Icon",
+   "key": "Overflow Icon#19713:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Overflow Direction",
+   "key": "Overflow Direction",
+   "type": "VARIANT",
+   "options": [
+    "Left",
+    "Right"
+   ],
+   "default": "Left"
+  }
+ ],
+ "52942:2151": [
+  {
+   "name": "Label",
+   "key": "Label#99:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#10815:70",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#11042:8",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Basic",
+    "Subtle",
+    "Strong"
+   ],
+   "default": "Basic"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Pressed",
+    "Focused"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "60620:11610": [
+  {
+   "name": "Show Icon",
+   "key": "Show Icon#563:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Icon",
+   "key": "Icon#563:6",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Label",
+   "key": "Label#595:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Basic",
+    "Subtle",
+    "Promotion",
+    "Savings",
+    "Strong",
+    "Medium",
+    "Secondary Subtle",
+    "Success",
+    "Warning",
+    "Error"
+   ],
+   "default": "Basic"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Medium",
+    "Small"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  }
+ ],
+ "47892:5553": [
+  {
+   "name": "Show Counter",
+   "key": "Show Counter#556:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Label Text",
+   "key": "Label Text#556:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#556:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Input value\n"
+  },
+  {
+   "name": "Show Asterisk",
+   "key": "Show Asterisk#615:18",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Counter Text",
+   "key": "Counter Text#673:123",
+   "type": "TEXT",
+   "options": null,
+   "default": "0/140"
+  },
+  {
+   "name": "Show Handle",
+   "key": "Show Handle#2450:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Scrollbar",
+   "key": "Show Scrollbar#7527:94",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Error",
+    "Informative"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "83664:4967": [
+  {
+   "name": "Show Right Icon",
+   "key": "Show Right Icon#556:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Left Icon",
+   "key": "Show Left Icon#556:2",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Counter",
+   "key": "Show Counter#556:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Label Text",
+   "key": "Label Text#556:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Label"
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#556:8",
+   "type": "TEXT",
+   "options": null,
+   "default": "Input value"
+  },
+  {
+   "name": "Show Asterisk",
+   "key": "Show Asterisk#615:18",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Suffix Text",
+   "key": "Suffix Text#615:43",
+   "type": "TEXT",
+   "options": null,
+   "default": "Kg"
+  },
+  {
+   "name": "Show Suffix Text",
+   "key": "Show Suffix Text#615:68",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Prefix Text",
+   "key": "Prefix Text#615:93",
+   "type": "TEXT",
+   "options": null,
+   "default": "€"
+  },
+  {
+   "name": "Show Prefix Text",
+   "key": "Show Prefix Text#615:118",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Left Icon Value",
+   "key": "Left Icon Value#615:159",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Counter Text",
+   "key": "Counter Text#673:123",
+   "type": "TEXT",
+   "options": null,
+   "default": "0/140"
+  },
+  {
+   "name": "Placeholder Text",
+   "key": "Placeholder Text#2270:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Mask Placeholder"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Error",
+    "Informative"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Show Placeholder",
+   "key": "Show Placeholder",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Filled",
+   "key": "Filled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "83664:7010": [
+  {
+   "name": "Icon",
+   "key": "Icon#6902:0",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Button Container",
+    "Icon Container"
+   ],
+   "default": "Icon Container"
+  }
+ ],
+ "83664:7015": [
+  {
+   "name": "Icon",
+   "key": "Icon#6902:3",
+   "type": "INSTANCE_SWAP",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Button Container",
+    "Icon Container"
+   ],
+   "default": "Icon Container"
+  }
+ ],
+ "118775:21221": [
+  {
+   "name": "Show Content Slot",
+   "key": "Show Content Slot#1169:6",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Content Slot",
+   "key": "Content Slot#2761:17",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Status",
+   "key": "Status#5052:90",
+   "type": "TEXT",
+   "options": null,
+   "default": "Status"
+  },
+  {
+   "name": "Action Slot",
+   "key": "Action Slot#5063:0",
+   "type": "SLOT",
+   "options": null,
+   "default": null
+  },
+  {
+   "name": "Show Action Slot",
+   "key": "Show Action Slot#5063:118",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Divider",
+   "key": "Show Divider#25601:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Variant",
+   "key": "Variant",
+   "type": "VARIANT",
+   "options": [
+    "Horizontal",
+    "Vertical"
+   ],
+   "default": "Horizontal"
+  }
+ ],
+ "118775:21137": [
+  {
+   "name": "Type",
+   "key": "Type",
+   "type": "VARIANT",
+   "options": [
+    "Current",
+    "Next",
+    "Pending",
+    "Success",
+    "Error"
+   ],
+   "default": "Current"
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Small"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "118775:21176": [
+  {
+   "name": "Show Main Text",
+   "key": "Show Main Text#5052:82",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Main Left Text",
+   "key": "Main Left Text#5052:83",
+   "type": "TEXT",
+   "options": null,
+   "default": "Left Text"
+  },
+  {
+   "name": "Main Right Text",
+   "key": "Main Right Text#5052:84",
+   "type": "TEXT",
+   "options": null,
+   "default": "Right Text"
+  },
+  {
+   "name": "Description",
+   "key": "Description#5052:85",
+   "type": "TEXT",
+   "options": null,
+   "default": "Description"
+  },
+  {
+   "name": "Show Main Right Text",
+   "key": "Show Main Right Text#5052:88",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Description",
+   "key": "Show Description#5052:89",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  }
+ ],
+ "60484:5486": [
+  {
+   "name": "Expanded",
+   "key": "Expanded#16202:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Size",
+   "key": "Size",
+   "type": "VARIANT",
+   "options": [
+    "Large",
+    "Small"
+   ],
+   "default": "Large"
+  },
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Editing",
+    "Filled"
+   ],
+   "default": "Unfilled"
+  }
+ ],
+ "60484:5368": [
+  {
+   "name": "Show Hour Scrollbar",
+   "key": "Show Hour Scrollbar#12910:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Minute Scrollbar",
+   "key": "Show Minute Scrollbar#12910:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  }
+ ],
+ "60484:5389": [
+  {
+   "name": "Show Hour Scrollbar",
+   "key": "Show Hour Scrollbar#12910:1",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Show Minute Scrollbar",
+   "key": "Show Minute Scrollbar#12910:4",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  }
+ ],
+ "60484:5505": [
+  {
+   "name": "Placeholder Text",
+   "key": "Placeholder Text#389:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "00:00"
+  },
+  {
+   "name": "Label",
+   "key": "Label#556:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Time"
+  },
+  {
+   "name": "Show Cusor",
+   "key": "Show Cusor#1515:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#24917:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "00:00"
+  },
+  {
+   "name": "Show Asterisk",
+   "key": "Show Asterisk#60484:48",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Editing",
+    "Filled"
+   ],
+   "default": "Unfilled"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Error",
+    "Informative"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "60484:5765": [
+  {
+   "name": "Placeholder Text",
+   "key": "Placeholder Text#389:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "00:00"
+  },
+  {
+   "name": "Label",
+   "key": "Label#556:6",
+   "type": "TEXT",
+   "options": null,
+   "default": "Time"
+  },
+  {
+   "name": "Show Cusor",
+   "key": "Show Cusor#1515:0",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Input Text",
+   "key": "Input Text#24917:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "00:00"
+  },
+  {
+   "name": "Show Asterisk",
+   "key": "Show Asterisk#60484:73",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": false
+  },
+  {
+   "name": "Status",
+   "key": "Status",
+   "type": "VARIANT",
+   "options": [
+    "Unfilled",
+    "Editing",
+    "Filled"
+   ],
+   "default": "Unfilled"
+  },
+  {
+   "name": "Mode",
+   "key": "Mode",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Error",
+    "Informative"
+   ],
+   "default": "Standard"
+  },
+  {
+   "name": "Disabled",
+   "key": "Disabled",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "Read Only",
+   "key": "Read Only",
+   "type": "VARIANT",
+   "options": [
+    "False",
+    "True"
+   ],
+   "default": "False"
+  },
+  {
+   "name": "State",
+   "key": "State",
+   "type": "VARIANT",
+   "options": [
+    "Standard",
+    "Hovered",
+    "Focused"
+   ],
+   "default": "Standard"
+  }
+ ],
+ "2828:3577": [
+  {
+   "name": "Label",
+   "key": "Label#4467:0",
+   "type": "TEXT",
+   "options": null,
+   "default": "Tooltip label"
+  },
+  {
+   "name": "Placement",
+   "key": "Placement",
+   "type": "VARIANT",
+   "options": [
+    "Top",
+    "Bottom",
+    "Right",
+    "Left"
+   ],
+   "default": "Bottom"
+  },
+  {
+   "name": "Alignment",
+   "key": "Alignment",
+   "type": "VARIANT",
+   "options": [
+    "Start",
+    "Center",
+    "End"
+   ],
+   "default": "Center"
+  }
+ ],
+ "70144:8649": [
+  {
+   "name": "Show Close Button",
+   "key": "Show Close Button#6581:2",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  },
+  {
+   "name": "Show Control Panel",
+   "key": "Show Control Panel#6761:2",
+   "type": "BOOLEAN",
+   "options": null,
+   "default": true
+  }
+ ]
+}

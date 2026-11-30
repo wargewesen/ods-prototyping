@@ -19,18 +19,22 @@
     "typecheck": "tsc --noEmit -p .",
     "audit": "node scripts/audit-components.mjs && node scripts/figma-component-map.mjs",
     "smoke": "node scripts/smoke-gallery.mjs",
-    "check": "npm run lint:tokens && npm run typecheck && npm run audit && npm run build && npm run verify"
+    "check": "npm run lint:tokens && npm run typecheck && npm run audit && npm run build && npm run verify && node scripts/verify-code-connect.mjs",
+    "code-connect": "node scripts/code-props.mjs && node scripts/gen-code-connect.mjs && node scripts/verify-code-connect.mjs && figma connect parse --outFile reports/code-connect-parsed.json",
+    "code-connect:publish": "figma connect publish"
   },
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@figma/code-connect": "^2.1.1",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "lz-string": "^1.5.0",
     "playwright-core": "^1.65.1",
+    "ts5": "npm:typescript@^5.9.3",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
   }

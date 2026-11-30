@@ -1,0 +1,3559 @@
+[
+ {
+  "figma": "ODS Accordion",
+  "nodeId": "47890:13180",
+  "code": "OdsAccordion",
+  "file": "src/components/accordion/OdsAccordion.figma.ts",
+  "id": "ods-accordion",
+  "used": [
+   "Header Text",
+   "Content Slot",
+   "Size",
+   "Expanded",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Toast",
+  "nodeId": "19231:45353",
+  "code": "OdsToast",
+  "file": "src/components/alerts-notifications/OdsToast.figma.ts",
+  "id": "ods-toast",
+  "used": [
+   "Show Title",
+   "Show Text",
+   "Show Links",
+   "Show 2nd Link",
+   "Title",
+   "Text",
+   "Show Close Button",
+   "Mode"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Inline Notification",
+  "nodeId": "19231:45378",
+  "code": "OdsInlineNotification",
+  "file": "src/components/alerts-notifications/OdsInlineNotification.figma.ts",
+  "id": "ods-inline-notification",
+  "used": [
+   "Show Title",
+   "Show Text",
+   "Show Links",
+   "Show 2nd Link",
+   "Show Close Button",
+   "Title",
+   "Text",
+   "Mode"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Banner",
+  "nodeId": "19231:45427",
+  "code": "OdsBanner",
+  "file": "src/components/alerts-notifications/OdsBanner.figma.ts",
+  "id": "ods-banner",
+  "used": [
+   "Show Title",
+   "Show Text",
+   "Show Links",
+   "Show 2nd Link",
+   "Title",
+   "Text",
+   "Show Close Button",
+   "Mode"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS AI Prompt",
+  "nodeId": "70153:119",
+  "code": "OdsAiPrompt",
+  "file": "src/components/ai-prompts/OdsAiPrompt.figma.ts",
+  "id": "ods-ai-prompt",
+  "used": [
+   "Show Right Icon",
+   "Show Description",
+   "Title",
+   "Description",
+   "Icon",
+   "Right Icon",
+   "Type",
+   "Variant",
+   "Custom Width"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Aspect Ratio Keeper",
+  "nodeId": "6271:61164",
+  "code": "OdsAspectRatioKeeper",
+  "file": "src/components/aspect-ratio-keeper/OdsAspectRatioKeeper.figma.ts",
+  "id": "ods-aspect-ratio-keeper",
+  "used": [
+   "Aspect Ratio"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Avatar",
+  "nodeId": "13796:418211",
+  "code": "OdsAvatar",
+  "file": "src/components/avatar/OdsAvatar.figma.ts",
+  "id": "ods-avatar",
+  "used": [
+   "Show Background",
+   "Show Badge",
+   "Icon",
+   "Variant",
+   "Size",
+   "Badge Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Badge Icon",
+  "nodeId": "6927:162432",
+  "code": "OdsBadgeIcon",
+  "file": "src/components/badge/OdsBadgeIcon.figma.ts",
+  "id": "ods-badge-icon",
+  "used": [
+   "Mode",
+   "Size"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Badge Number",
+  "nodeId": "6653:2322",
+  "code": "OdsBadgeNumber",
+  "file": "src/components/badge/OdsBadgeNumber.figma.ts",
+  "id": "ods-badge-number",
+  "used": [
+   "Notification Number",
+   "Variant",
+   "Size"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Breadcrumb",
+  "nodeId": "74807:18896",
+  "code": "OdsBreadcrumb",
+  "file": "src/components/breadcrumb/OdsBreadcrumb.figma.ts",
+  "id": "ods-breadcrumb",
+  "used": [
+   "Show Overflow",
+   "Show Page 2",
+   "Show Page 3",
+   "Items"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Button",
+  "nodeId": "83657:1289",
+  "code": "OdsButton",
+  "file": "src/components/button/OdsButton.figma.ts",
+  "id": "ods-button",
+  "used": [
+   "Label",
+   "Left Icon",
+   "Right Icon",
+   "Button Icon",
+   "Variant",
+   "Size",
+   "Text Wrap",
+   "Button Type",
+   "Loading",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Action Card",
+  "nodeId": "118996:21430",
+  "code": "OdsActionCard",
+  "file": "src/components/cards/card-action/OdsActionCard.figma.ts",
+  "id": "ods-action-card",
+  "used": [
+   "Content Slot",
+   "Image Overlay Slot",
+   "Show Image Overlay Slot",
+   "Indicator Slot",
+   "Anchored Image Slot",
+   "Show Indicator Slot",
+   "Show Anchored Image Slot",
+   "Type",
+   "Image",
+   "Custom Height",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Control Container",
+  "nodeId": "119028:5958",
+  "code": "OdsControlContainer",
+  "file": "src/components/cards/card-choice-new/OdsControlContainer.figma.ts",
+  "id": "ods-control-container",
+  "used": [
+   "Type",
+   "Selected",
+   "Disabled",
+   "Size"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Choice Card",
+  "nodeId": "119028:6199",
+  "code": "OdsChoiceCard",
+  "file": "src/components/cards/card-choice-new/OdsChoiceCard.figma.ts",
+  "id": "ods-choice-card",
+  "used": [
+   "Slot",
+   "Bottom Content Slot",
+   "Show Bottom Content Slot",
+   "Show Anchored Image Slot",
+   "Anchored Image Slot",
+   "Type",
+   "Select Type",
+   "Control Position",
+   "Custom Height",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Container Card",
+  "nodeId": "118996:19021",
+  "code": "OdsContainerCard",
+  "file": "src/components/cards/card-container/OdsContainerCard.figma.ts",
+  "id": "ods-container-card",
+  "used": [
+   "Content Slot",
+   "Image Overlay Slot",
+   "Action Slot",
+   "Show Image Overlay Slot",
+   "Show Action Slot",
+   "Anchored Image Slot",
+   "Show Anchored Image Slot",
+   "Type",
+   "Image",
+   "Custom Height"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Card Carousel",
+  "nodeId": "47894:5904",
+  "code": "OdsCardCarousel",
+  "file": "src/components/cards/card-carousel/OdsCardCarousel.figma.ts",
+  "id": "ods-card-carousel",
+  "used": [
+   "Content Slot"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Card Engagement",
+  "nodeId": "26121:4622",
+  "code": "OdsCardEngagement",
+  "file": "src/components/cards/card-carousel/OdsCardEngagement.figma.ts",
+  "id": "ods-card-engagement",
+  "used": [
+   "Label"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Card Notification Stack",
+  "nodeId": "60728:3704",
+  "code": "OdsCardNotificationStack",
+  "file": "src/components/cards/card-notification/OdsCardNotificationStack.figma.ts",
+  "id": "ods-card-notification-stack",
+  "used": [
+   "Show Second Card",
+   "Show Third Card",
+   "Show Action",
+   "View All"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Card Notification",
+  "nodeId": "60728:3613",
+  "code": "OdsCardNotification",
+  "file": "src/components/cards/card-notification/OdsCardNotification.figma.ts",
+  "id": "ods-card-notification",
+  "used": [
+   "Show Action Slot",
+   "Show Close Button",
+   "Text",
+   "Show Text",
+   "Action Slot",
+   "Image Slot",
+   "Title Label",
+   "Show Image Slot"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Basic",
+  "nodeId": "52940:9078",
+  "code": "OdsCardBasic",
+  "file": "src/components/cards/card-basic-image/OdsCardBasic.figma.ts",
+  "id": "ods-card-basic",
+  "used": [
+   "Show Action Slot",
+   "Action Slot",
+   "Content Slot",
+   "Size",
+   "Custom Height"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Image",
+  "nodeId": "39881:3163",
+  "code": "OdsCardImage",
+  "file": "src/components/cards/card-basic-image/OdsCardImage.figma.ts",
+  "id": "ods-card-image",
+  "used": [
+   "Content Slot",
+   "Show Action Slot",
+   "Action Slot",
+   "Show Logo",
+   "Size",
+   "Image Position",
+   "Custom Height"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Anchored Image",
+  "nodeId": "52946:8287",
+  "code": "OdsCardAnchoredImage",
+  "file": "src/components/cards/card-anchored-image/OdsCardAnchoredImage.figma.ts",
+  "id": "ods-card-anchored-image",
+  "used": [
+   "Show Image Slot",
+   "Image Slot Large",
+   "Image Slot Medium",
+   "Image Slot Small",
+   "Heading",
+   "Show Content",
+   "Show Action Slot",
+   "Action Slot",
+   "Label",
+   "Show Label",
+   "Content Slot",
+   "Size",
+   "Custom Height"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Choice Radio",
+  "nodeId": "74752:12927",
+  "code": "OdsCardChoiceRadio",
+  "file": "src/components/cards/card-choice/OdsCardChoiceRadio.figma.ts",
+  "id": "ods-card-choice-radio",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selector Position",
+   "Selector Alignment",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Checkmark",
+  "nodeId": "74752:17248",
+  "code": "OdsCardCheckmark",
+  "file": "src/components/cards/card-choice/OdsCardCheckmark.figma.ts",
+  "id": "ods-card-checkmark",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selected",
+   "Selector Alignment",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Checkmark Image",
+  "nodeId": "74752:18977",
+  "code": "OdsCardCheckmarkImage",
+  "file": "src/components/cards/card-choice/OdsCardCheckmarkImage.figma.ts",
+  "id": "ods-card-checkmark-image",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Choice Image Radio",
+  "nodeId": "74752:20562",
+  "code": "OdsCardChoiceImageRadio",
+  "file": "src/components/cards/card-choice/OdsCardChoiceImageRadio.figma.ts",
+  "id": "ods-card-choice-image-radio",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Choice Image Checkbox",
+  "nodeId": "74752:22123",
+  "code": "OdsCardChoiceImageCheckbox",
+  "file": "src/components/cards/card-choice/OdsCardChoiceImageCheckbox.figma.ts",
+  "id": "ods-card-choice-image-checkbox",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Choice Image Switch",
+  "nodeId": "74752:23684",
+  "code": "OdsCardChoiceImageSwitch",
+  "file": "src/components/cards/card-choice/OdsCardChoiceImageSwitch.figma.ts",
+  "id": "ods-card-choice-image-switch",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Choice Checkbox",
+  "nodeId": "74752:25245",
+  "code": "OdsCardChoiceCheckbox",
+  "file": "src/components/cards/card-choice/OdsCardChoiceCheckbox.figma.ts",
+  "id": "ods-card-choice-checkbox",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selector Position",
+   "Selector Alignment",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Choice Switch",
+  "nodeId": "74752:29567",
+  "code": "OdsCardChoiceSwitch",
+  "file": "src/components/cards/card-choice/OdsCardChoiceSwitch.figma.ts",
+  "id": "ods-card-choice-switch",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Selector Position",
+   "Selector Alignment",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Pref Cont] ODS Choice Card Content",
+  "nodeId": "79769:19187",
+  "code": "OdsChoiceCardContent",
+  "file": "src/components/cards/card-choice/OdsChoiceCardContent.figma.ts",
+  "id": "ods-choice-card-content",
+  "used": [
+   "Content",
+   "Title"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Legacy] ODS Card Feature",
+  "nodeId": "79454:25562",
+  "code": "OdsCardFeature",
+  "file": "src/components/cards/card-feature/OdsCardFeature.figma.ts",
+  "id": "ods-card-feature",
+  "used": [
+   "Content Slot"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Card Feature Preferred Content",
+  "nodeId": "79454:25558",
+  "code": "OdsCardFeaturePreferredContent",
+  "file": "src/components/cards/card-feature/OdsCardFeaturePreferredContent.figma.ts",
+  "id": "ods-card-feature-preferred-content",
+  "used": [
+   "Product Name",
+   "Product Price"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Legacy] ODS Card Product",
+  "nodeId": "83786:17516",
+  "code": "OdsCardProduct",
+  "file": "src/components/cards/card-product/OdsCardProduct.figma.ts",
+  "id": "ods-card-product",
+  "used": [
+   "Show Colour Swatches",
+   "Image Slot",
+   "Content Slot",
+   "Price Slot",
+   "Show Price Slot",
+   "Show Content",
+   "Show Actions Slot",
+   "Actions Slot",
+   "Show Features",
+   "Features Slot",
+   "Show Energy Label",
+   "Top Content Slot Small",
+   "Show Top Content",
+   "Top Content Slot Large",
+   "Energy Label Slot",
+   "Size"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Product Card Tag",
+  "nodeId": "83786:17969",
+  "code": "OdsProductCardTag",
+  "file": "src/components/cards/card-product/OdsProductCardTag.figma.ts",
+  "id": "ods-product-card-tag",
+  "used": [
+   "Label Text",
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Product Card Colors",
+  "nodeId": "83796:2538",
+  "code": "OdsProductCardColors",
+  "file": "src/components/cards/card-product/OdsProductCardColors.figma.ts",
+  "id": "ods-product-card-colors",
+  "used": [
+   "Show Overflow Count",
+   "Additional colors",
+   "Number of Colors"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Top Content Large",
+  "nodeId": "83786:18009",
+  "code": "OdsTopContentLarge",
+  "file": "src/components/cards/card-product/OdsTopContentLarge.figma.ts",
+  "id": "ods-top-content-large",
+  "used": [
+   "Show Energy Label",
+   "Show Product Card Tag",
+   "Energy Label Slot"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Top Content Small",
+  "nodeId": "83786:18013",
+  "code": "OdsTopContentSmall",
+  "file": "src/components/cards/card-product/OdsTopContentSmall.figma.ts",
+  "id": "ods-top-content-small",
+  "used": [
+   "Show Product Card Tag"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Product Card Descriptive Text",
+  "nodeId": "83786:17828",
+  "code": "OdsProductCardDescriptiveText",
+  "file": "src/components/cards/card-product/OdsProductCardDescriptiveText.figma.ts",
+  "id": "ods-product-card-descriptive-text",
+  "used": [
+   "Show Description",
+   "Show Specs",
+   "Content",
+   "Heading"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Feature List Item",
+  "nodeId": "83786:17835",
+  "code": "OdsFeatureListItem",
+  "file": "src/components/cards/card-product/OdsFeatureListItem.figma.ts",
+  "id": "ods-feature-list-item",
+  "used": [
+   "Label",
+   "Icon"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Product Card Feature",
+  "nodeId": "83786:17839",
+  "code": "OdsProductCardFeature",
+  "file": "src/components/cards/card-product/OdsProductCardFeature.figma.ts",
+  "id": "ods-product-card-feature",
+  "used": [],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Product Card Price",
+  "nodeId": "83786:17847",
+  "code": "OdsProductCardPrice",
+  "file": "src/components/cards/card-product/OdsProductCardPrice.figma.ts",
+  "id": "ods-product-card-price",
+  "used": [
+   "Show Support Text",
+   "Price",
+   "Support Text",
+   "Before Price",
+   "Price Text",
+   "Installment Price",
+   "Installment Text",
+   "Variant",
+   "Financial Options"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Legacy] ODS Card Promo",
+  "nodeId": "70154:2978",
+  "code": "OdsCardPromo",
+  "file": "src/components/cards/card-promo/OdsCardPromo.figma.ts",
+  "id": "ods-card-promo",
+  "used": [
+   "Viewport"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Content Panel - Desktop",
+  "nodeId": "70154:2923",
+  "code": "OdsContentPanelDesktop",
+  "file": "src/components/cards/card-promo/OdsContentPanelDesktop.figma.ts",
+  "id": "ods-content-panel-desktop",
+  "used": [
+   "Show Scrollbar",
+   "Title Slot",
+   "Segments"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Content Panel - Mobile",
+  "nodeId": "70154:2987",
+  "code": "OdsContentPanelMobile",
+  "file": "src/components/cards/card-promo/OdsContentPanelMobile.figma.ts",
+  "id": "ods-content-panel-mobile",
+  "used": [
+   "Title Slot",
+   "Segment Text",
+   "Segments"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Content Panel Segment",
+  "nodeId": "70154:3027",
+  "code": "OdsContentPanelSegment",
+  "file": "src/components/cards/card-promo/OdsContentPanelSegment.figma.ts",
+  "id": "ods-content-panel-segment",
+  "used": [
+   "Text",
+   "Show Divider"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Legacy] ODS Card Quick Action",
+  "nodeId": "79550:20055",
+  "code": "OdsCardQuickAction",
+  "file": "src/components/cards/card-quick-action/OdsCardQuickAction.figma.ts",
+  "id": "ods-card-quick-action",
+  "used": [
+   "Content Slot",
+   "Size",
+   "Filled",
+   "Subtle",
+   "Custom Height",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Legacy] ODS Card Widget",
+  "nodeId": "83793:777",
+  "code": "OdsCardWidget",
+  "file": "src/components/cards/card-widget/OdsCardWidget.figma.ts",
+  "id": "ods-card-widget",
+  "used": [
+   "Show Logo",
+   "Content Slot",
+   "Type",
+   "Subtle"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Carousel Navigation",
+  "nodeId": "49292:45602",
+  "code": "OdsCarouselNavigation",
+  "file": "src/components/carousel-navigation/OdsCarouselNavigation.figma.ts",
+  "id": "ods-carousel-navigation",
+  "used": [
+   "Show Arrows",
+   "Dots"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Carousel Dot",
+  "nodeId": "124613:231",
+  "code": "OdsCarouselDot",
+  "file": "src/components/carousel-navigation/OdsCarouselDot.figma.ts",
+  "id": "ods-carousel-dot",
+  "used": [],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Carousel Timer",
+  "nodeId": "47894:7560",
+  "code": "OdsCarouselTimer",
+  "file": "src/components/carousel-timer/OdsCarouselTimer.figma.ts",
+  "id": "ods-carousel-timer",
+  "used": [
+   "Segments"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Chat Bubble",
+  "nodeId": "108178:8508",
+  "code": "OdsChatBubble",
+  "file": "src/components/chat-bubble/OdsChatBubble.figma.ts",
+  "id": "ods-chat-bubble",
+  "used": [
+   "Show Avatar",
+   "Action Slot",
+   "Show Helper Text",
+   "Helper Text",
+   "Show Actions",
+   "Show Footer",
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Typing Animation",
+  "nodeId": "108178:8491",
+  "code": "OdsTypingAnimation",
+  "file": "src/components/chat-bubble/OdsTypingAnimation.figma.ts",
+  "id": "ods-typing-animation",
+  "used": [
+   "Position"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Checkbox",
+  "nodeId": "65727:9896",
+  "code": "OdsCheckbox",
+  "file": "src/components/checkbox/OdsCheckbox.figma.ts",
+  "id": "ods-checkbox",
+  "used": [
+   "Label",
+   "Size",
+   "Mode",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Checkbox Icon",
+  "nodeId": "65727:10377",
+  "code": "OdsCheckboxIcon",
+  "file": "src/components/checkbox/OdsCheckboxIcon.figma.ts",
+  "id": "ods-checkbox-icon",
+  "used": [
+   "Size",
+   "Selected",
+   "Error",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Checkbox Group",
+  "nodeId": "47890:11174",
+  "code": "OdsCheckboxGroup",
+  "file": "src/components/checkbox-group/OdsCheckboxGroup.figma.ts",
+  "id": "ods-checkbox-group",
+  "used": [
+   "Title",
+   "Title Text",
+   "Support Message",
+   "Type",
+   "Size"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Checkbox List Small",
+  "nodeId": "47890:11234",
+  "code": "OdsCheckboxListSmall",
+  "file": "src/components/checkbox-group/OdsCheckboxListSmall.figma.ts",
+  "id": "ods-checkbox-list-small",
+  "used": [
+   "List items"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Checkbox List Large",
+  "nodeId": "47890:11205",
+  "code": "OdsCheckboxListLarge",
+  "file": "src/components/checkbox-group/OdsCheckboxListLarge.figma.ts",
+  "id": "ods-checkbox-list-large",
+  "used": [
+   "List Items"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Dismissible Chip",
+  "nodeId": "13913:8438",
+  "code": "OdsDismissibleChip",
+  "file": "src/components/chips/OdsDismissibleChip.figma.ts",
+  "id": "ods-dismissible-chip",
+  "used": [
+   "Label",
+   "Icon",
+   "Variant",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Filter Chip",
+  "nodeId": "4726:61846",
+  "code": "OdsFilterChip",
+  "file": "src/components/chips/OdsFilterChip.figma.ts",
+  "id": "ods-filter-chip",
+  "used": [
+   "Label",
+   "Expanded",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Toggle Chip",
+  "nodeId": "92233:17962",
+  "code": "OdsToggleChip",
+  "file": "src/components/chips/OdsToggleChip.figma.ts",
+  "id": "ods-toggle-chip",
+  "used": [
+   "Label",
+   "Icon",
+   "Show Icon",
+   "Selected",
+   "Loading",
+   "Show Image",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Filter Chip Dropdown Item",
+  "nodeId": "18639:41516",
+  "code": "OdsFilterChipDropdownItem",
+  "file": "src/components/chips/OdsFilterChipDropdownItem.figma.ts",
+  "id": "ods-filter-chip-dropdown-item",
+  "used": [
+   "Show Left Icon",
+   "Icon Before",
+   "Label Text",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Code Input",
+  "nodeId": "47892:1834",
+  "code": "OdsCodeInput",
+  "file": "src/components/code-input/OdsCodeInput.figma.ts",
+  "id": "ods-code-input",
+  "used": [
+   "Mode",
+   "Disabled",
+   "Read Only",
+   "Filled",
+   "Masked",
+   "Number of Inputs"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Combobox",
+  "nodeId": "60631:10232",
+  "code": "OdsCombobox",
+  "file": "src/components/combobox/OdsCombobox.figma.ts",
+  "id": "ods-combobox",
+  "used": [
+   "Show Icon",
+   "Icon",
+   "Label",
+   "Selected Value",
+   "Input Text",
+   "Placeholder Text",
+   "Show Expand Icon",
+   "Required",
+   "Size",
+   "Status",
+   "Mode",
+   "Disabled",
+   "Read Only",
+   "Loading"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Bar Item Horizontal",
+  "nodeId": "83687:3193",
+  "code": "OdsBarItemHorizontal",
+  "file": "src/components/data-viz/bar-chart/OdsBarItemHorizontal.figma.ts",
+  "id": "ods-bar-item-horizontal",
+  "used": [
+   "Shape",
+   "Selected",
+   "Recessive"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Bar Item Vertical",
+  "nodeId": "83687:3042",
+  "code": "OdsBarItemVertical",
+  "file": "src/components/data-viz/bar-chart/OdsBarItemVertical.figma.ts",
+  "id": "ods-bar-item-vertical",
+  "used": [
+   "Shape",
+   "Selected",
+   "Recessive"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Donut Chart",
+  "nodeId": "96712:2463",
+  "code": "OdsDonutChart",
+  "file": "src/components/data-viz/donut-chart/OdsDonutChart.figma.ts",
+  "id": "ods-donut-chart",
+  "override": true,
+  "used": [
+   "Show Slices Slots",
+   "Show Text Slot",
+   "Content Slot 1",
+   "Content Slot 2",
+   "Content Slot 3",
+   "Content Slot 4",
+   "Content Slot 5",
+   "Content Slot 6",
+   "Content Slot 7",
+   "Thickness",
+   "Sections"
+  ],
+  "omitted": [
+   {
+    "prop": "Text Slot ",
+    "reason": "documented in override"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Half Donut Chart",
+  "nodeId": "96712:2778",
+  "code": "OdsHalfDonutChart",
+  "file": "src/components/data-viz/donut-chart/OdsHalfDonutChart.figma.ts",
+  "id": "ods-half-donut-chart",
+  "override": true,
+  "used": [
+   "Content Slot 1",
+   "Content Slot 2",
+   "Content Slot 3",
+   "Show Slices Slot",
+   "Show Text Slot",
+   "Thickness",
+   "Sections"
+  ],
+  "omitted": [
+   {
+    "prop": "Text Slot",
+    "reason": "documented in override"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Pie Chart",
+  "nodeId": "96712:2855",
+  "code": "OdsPieChart",
+  "file": "src/components/data-viz/donut-chart/OdsPieChart.figma.ts",
+  "id": "ods-pie-chart",
+  "override": true,
+  "used": [
+   "Content Slot 1",
+   "Content Slot 2",
+   "Content Slot 3",
+   "Content Slot 4",
+   "Content Slot 5",
+   "Content Slot 6",
+   "Content Slot 7",
+   "Show Slices Slots",
+   "Sections"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Line Chart",
+  "nodeId": "83685:1019",
+  "code": "OdsLineChart",
+  "file": "src/components/data-viz/line-chart/OdsLineChart.figma.ts",
+  "id": "ods-line-chart",
+  "override": true,
+  "used": [
+   "Show Graph 1",
+   "Show Graph 2",
+   "Selected"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Speedometer",
+  "nodeId": "96963:33950",
+  "code": "OdsSpeedometer",
+  "file": "src/components/data-viz/speedometer/OdsSpeedometer.figma.ts",
+  "id": "ods-speedometer",
+  "used": [
+   "Show Metrics",
+   "Show Content",
+   "Content Slot"
+  ],
+  "omitted": [
+   {
+    "prop": "Metric Slot",
+    "reason": "no corresponding prop on the code component"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Speedometer Cycle Line Indicator",
+  "nodeId": "96963:33811",
+  "code": "OdsSpeedometerCycleLineIndicator",
+  "file": "src/components/data-viz/speedometer/OdsSpeedometerCycleLineIndicator.figma.ts",
+  "id": "ods-speedometer-cycle-line-indicator",
+  "used": [
+   "Percentage",
+   "Colour"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Speedometer Content Slot",
+  "nodeId": "96963:33946",
+  "code": "OdsSpeedometerContentSlot",
+  "file": "src/components/data-viz/speedometer/OdsSpeedometerContentSlot.figma.ts",
+  "id": "ods-speedometer-content-slot",
+  "used": [
+   "Title",
+   "Helper Text",
+   "Show Helper Text"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Date Picker",
+  "nodeId": "52939:13021",
+  "code": "OdsDatePicker",
+  "file": "src/components/date-picker/OdsDatePicker.figma.ts",
+  "id": "ods-date-picker",
+  "used": [
+   "Expanded",
+   "Size",
+   "Status"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Picker Dropdown Item",
+  "nodeId": "52939:12978",
+  "code": "OdsPickerDropdownItem",
+  "file": "src/components/date-picker/OdsPickerDropdownItem.figma.ts",
+  "id": "ods-picker-dropdown-item",
+  "used": [
+   "Label",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Date Picker Input Field Small",
+  "nodeId": "52939:13300",
+  "code": "OdsDatePickerInputFieldSmall",
+  "file": "src/components/date-picker/OdsDatePickerInputFieldSmall.figma.ts",
+  "id": "ods-date-picker-input-field-small",
+  "used": [
+   "Placeholder Text",
+   "Label",
+   "Show Cusor",
+   "Input Text",
+   "Show Asterisk",
+   "Status",
+   "Mode",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Date Picker Input Field Large",
+  "nodeId": "52939:13040",
+  "code": "OdsDatePickerInputFieldLarge",
+  "file": "src/components/date-picker/OdsDatePickerInputFieldLarge.figma.ts",
+  "id": "ods-date-picker-input-field-large",
+  "used": [
+   "Placeholder Text",
+   "Label",
+   "Show Cusor",
+   "Input Text",
+   "Show Asterisk",
+   "Status",
+   "Mode",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Date Picker Day Small",
+  "nodeId": "70138:5847",
+  "code": "OdsDatePickerDaySmall",
+  "file": "src/components/date-picker/OdsDatePickerDaySmall.figma.ts",
+  "id": "ods-date-picker-day-small",
+  "used": [
+   "Label",
+   "Selected",
+   "In Active Month",
+   "Show Today",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Date Picker Day Large",
+  "nodeId": "70138:5769",
+  "code": "OdsDatePickerDayLarge",
+  "file": "src/components/date-picker/OdsDatePickerDayLarge.figma.ts",
+  "id": "ods-date-picker-day-large",
+  "used": [
+   "Label",
+   "Selected",
+   "In Active Month",
+   "Show Today",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Date Picker Flyout Small",
+  "nodeId": "52939:12739",
+  "code": "OdsDatePickerFlyoutSmall",
+  "file": "src/components/date-picker/OdsDatePickerFlyoutSmall.figma.ts",
+  "id": "ods-date-picker-flyout-small",
+  "used": [
+   "Type",
+   "Loading"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Date Picker Flyout Large",
+  "nodeId": "52939:12616",
+  "code": "OdsDatePickerFlyoutLarge",
+  "file": "src/components/date-picker/OdsDatePickerFlyoutLarge.figma.ts",
+  "id": "ods-date-picker-flyout-large",
+  "used": [
+   "Type",
+   "Loading"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Dialog",
+  "nodeId": "40702:5331",
+  "code": "OdsDialog",
+  "file": "src/components/dialog/OdsDialog.figma.ts",
+  "id": "ods-dialog",
+  "used": [
+   "Show Title",
+   "Show Scrollbar",
+   "Content Slot",
+   "Show Content Slot",
+   "Show Action Slot",
+   "Show Text Section",
+   "Body Text",
+   "Header Text",
+   "Action Slot",
+   "Show Close Button",
+   "Sticky Button"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Dialog Preferred Content",
+  "nodeId": "17678:8110",
+  "code": "OdsDialogPreferredContent",
+  "file": "src/components/preferred-content/OdsDialogPreferredContent.17678-8110.figma.ts",
+  "id": "ods-dialog-preferred-content-17678-8110",
+  "used": [
+   "Heading",
+   "Subtitle",
+   "Show Subtitle",
+   "Content",
+   "Show Content",
+   "Show Image",
+   "Show Header",
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Dim",
+  "nodeId": "2834:6585",
+  "code": "OdsDim",
+  "file": "src/components/dim/OdsDim.figma.ts",
+  "id": "ods-dim",
+  "used": [],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Divider",
+  "nodeId": "3513:9081",
+  "code": "OdsDivider",
+  "file": "src/components/divider/OdsDivider.figma.ts",
+  "id": "ods-divider",
+  "used": [
+   "Variant",
+   "Inset",
+   "Spacing"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Dropdown Select",
+  "nodeId": "60543:23957",
+  "code": "OdsDropdownSelect",
+  "file": "src/components/dropdown-select/OdsDropdownSelect.figma.ts",
+  "id": "ods-dropdown-select",
+  "used": [
+   "Show Icon",
+   "Icon",
+   "Label",
+   "Selected Value",
+   "Show Asterisk",
+   "Size",
+   "Mode",
+   "Disabled",
+   "Read Only",
+   "Expanded",
+   "Selected"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS File Upload",
+  "nodeId": "74825:10304",
+  "code": "OdsFileUpload",
+  "file": "src/components/file-upload/OdsFileUpload.figma.ts",
+  "id": "ods-file-upload",
+  "used": [
+   "Show Thumbnail",
+   "Label",
+   "Loading",
+   "Type",
+   "Subtle"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Upload Box",
+  "nodeId": "74825:10254",
+  "code": "OdsUploadBox",
+  "file": "src/components/file-upload/OdsUploadBox.figma.ts",
+  "id": "ods-upload-box",
+  "used": [
+   "Icon",
+   "Show Icon",
+   "Title",
+   "Description",
+   "Info Text",
+   "Show Info Text",
+   "Show Description"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Thumbnail",
+  "nodeId": "74825:10296",
+  "code": "OdsThumbnail",
+  "file": "src/components/file-upload/OdsThumbnail.figma.ts",
+  "id": "ods-thumbnail",
+  "used": [
+   "Icon",
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Floating Action Button",
+  "nodeId": "18018:69005",
+  "code": "OdsFloatingActionButton",
+  "file": "src/components/floating-action-button/OdsFloatingActionButton.figma.ts",
+  "id": "ods-floating-action-button",
+  "used": [
+   "Label",
+   "Left Icon",
+   "Right Icon",
+   "Button Icon",
+   "Type",
+   "Variant",
+   "Size",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Flyout Menu",
+  "nodeId": "47943:9966",
+  "code": "OdsFlyoutMenu",
+  "file": "src/components/flyout-menu/OdsFlyoutMenu.figma.ts",
+  "id": "ods-flyout-menu",
+  "used": [
+   "Menu Size",
+   "Expanded",
+   "Disabled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Flyout List Item Small",
+  "nodeId": "47943:9745",
+  "code": "OdsFlyoutListItemSmall",
+  "file": "src/components/flyout-menu/OdsFlyoutListItemSmall.figma.ts",
+  "id": "ods-flyout-list-item-small",
+  "used": [
+   "Show Icon Before",
+   "Icon After",
+   "Icon Before",
+   "Show Icon After",
+   "Show Helper Text",
+   "Helper Text",
+   "Label",
+   "Variant",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Flyout List Item Large",
+  "nodeId": "47943:9610",
+  "code": "OdsFlyoutListItemLarge",
+  "file": "src/components/flyout-menu/OdsFlyoutListItemLarge.figma.ts",
+  "id": "ods-flyout-list-item-large",
+  "used": [
+   "Show Icon Before",
+   "Icon After",
+   "Icon Before",
+   "Show Icon After",
+   "Show Helper Text",
+   "Helper Text",
+   "Label",
+   "Variant",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Flyout List Container Small",
+  "nodeId": "47943:9923",
+  "code": "OdsFlyoutListContainerSmall",
+  "file": "src/components/flyout-menu/OdsFlyoutListContainerSmall.figma.ts",
+  "id": "ods-flyout-list-container-small",
+  "used": [
+   "Items",
+   "Loading"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Flyout List Container Large",
+  "nodeId": "47943:9880",
+  "code": "OdsFlyoutListContainerLarge",
+  "file": "src/components/flyout-menu/OdsFlyoutListContainerLarge.figma.ts",
+  "id": "ods-flyout-list-container-large",
+  "used": [
+   "Items",
+   "Loading"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Footer",
+  "nodeId": "45762:2242",
+  "code": "OdsFooter",
+  "file": "src/components/footer/OdsFooter.figma.ts",
+  "id": "ods-footer",
+  "used": [
+   "Variant",
+   "Viewport"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Footer Menu Item",
+  "nodeId": "45762:2451",
+  "code": "OdsFooterMenuItem",
+  "file": "src/components/footer/OdsFooterMenuItem.figma.ts",
+  "id": "ods-footer-menu-item",
+  "used": [
+   "Label",
+   "Viewport",
+   "Disabled",
+   "Custom Width"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Footer Minimal",
+  "nodeId": "45762:2208",
+  "code": "OdsFooterMinimal",
+  "file": "src/components/footer/OdsFooterMinimal.figma.ts",
+  "id": "ods-footer-minimal",
+  "used": [
+   "Copyright Text",
+   "Show Item 6",
+   "Show Item 5",
+   "Show Item 4",
+   "Show Item 3",
+   "Show Item 2",
+   "Show Item 1",
+   "Viewport"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Extended Nav",
+  "nodeId": "45762:2478",
+  "code": "OdsExtendedNav",
+  "file": "src/components/footer/OdsExtendedNav.figma.ts",
+  "id": "ods-extended-nav",
+  "used": [
+   "Viewport",
+   "Categories"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Standard Global Header",
+  "nodeId": "68546:13740",
+  "code": "OdsStandardGlobalHeader",
+  "file": "src/components/global-header/OdsStandardGlobalHeader.figma.ts",
+  "id": "ods-standard-global-header",
+  "used": [
+   "Show Main Icon Menu",
+   "Show Application Name",
+   "Show Tools",
+   "Application Name",
+   "Show Secondary Links",
+   "Show Primary Links",
+   "Show Language Selection",
+   "Viewport",
+   "Mega Menu",
+   "Flyout Menu",
+   "Profile Menu"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Slim Global Header",
+  "nodeId": "68546:14386",
+  "code": "OdsSlimGlobalHeader",
+  "file": "src/components/global-header/OdsSlimGlobalHeader.figma.ts",
+  "id": "ods-slim-global-header",
+  "used": [
+   "Show Main Icon Menu",
+   "Show Application Name",
+   "Application Name",
+   "Viewport",
+   "Mega Menu",
+   "Flyout Menu",
+   "Profile Menu"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Subtle Global Header",
+  "nodeId": "68546:14673",
+  "code": "OdsSubtleGlobalHeader",
+  "file": "src/components/global-header/OdsSubtleGlobalHeader.figma.ts",
+  "id": "ods-subtle-global-header",
+  "used": [
+   "Show Main Icon Menu",
+   "Show Tools",
+   "Show Application Name",
+   "Application Name",
+   "Show Primary Links",
+   "Show Secondary Links",
+   "Show Language Selection",
+   "Viewport",
+   "Profile Menu"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Mega Menu",
+  "nodeId": "68546:12933",
+  "code": "OdsMegaMenu",
+  "file": "src/components/global-header/OdsMegaMenu.figma.ts",
+  "id": "ods-mega-menu",
+  "used": [
+   "Columns"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Mega Menu Header Label",
+  "nodeId": "68546:12973",
+  "code": "OdsMegaMenuHeaderLabel",
+  "file": "src/components/global-header/OdsMegaMenuHeaderLabel.figma.ts",
+  "id": "ods-mega-menu-header-label",
+  "used": [
+   "Label",
+   "Show Category Icon",
+   "Show Right Icon",
+   "Category Icon",
+   "Right Icon",
+   "Active",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Mega Menu Subcategory Label",
+  "nodeId": "68546:13005",
+  "code": "OdsMegaMenuSubcategoryLabel",
+  "file": "src/components/global-header/OdsMegaMenuSubcategoryLabel.figma.ts",
+  "id": "ods-mega-menu-subcategory-label",
+  "used": [
+   "Label",
+   "Active",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Mega Menu Expanded List",
+  "nodeId": "68546:13019",
+  "code": "OdsMegaMenuExpandedList",
+  "file": "src/components/global-header/OdsMegaMenuExpandedList.figma.ts",
+  "id": "ods-mega-menu-expanded-list",
+  "used": [
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Global Header Tablet + Mobile Menu",
+  "nodeId": "68546:13055",
+  "code": "OdsGlobalHeaderTabletMobileMenu",
+  "file": "src/components/global-header/OdsGlobalHeaderTabletMobileMenu.figma.ts",
+  "id": "ods-global-header-tablet-mobile-menu",
+  "used": [
+   "Show Application Name",
+   "Show Categories",
+   "Application Name",
+   "Level"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Global Header Flyout Menu",
+  "nodeId": "68546:13235",
+  "code": "OdsGlobalHeaderFlyoutMenu",
+  "file": "src/components/global-header/OdsGlobalHeaderFlyoutMenu.figma.ts",
+  "id": "ods-global-header-flyout-menu",
+  "used": [
+   "Level"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Profile Menu List Item",
+  "nodeId": "68546:13349",
+  "code": "OdsProfileMenuListItem",
+  "file": "src/components/global-header/OdsProfileMenuListItem.figma.ts",
+  "id": "ods-profile-menu-list-item",
+  "used": [
+   "Show left icon",
+   "Label",
+   "Icon",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Profile Menu Sub Component",
+  "nodeId": "68546:13366",
+  "code": "OdsProfileMenuSubComponent",
+  "file": "src/components/global-header/OdsProfileMenuSubComponent.figma.ts",
+  "id": "ods-profile-menu-sub-component",
+  "used": [
+   "Title",
+   "Subtitle",
+   "Register Label",
+   "Logged In"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Profile Menu",
+  "nodeId": "68546:13396",
+  "code": "OdsProfileMenu",
+  "file": "src/components/global-header/OdsProfileMenu.figma.ts",
+  "id": "ods-profile-menu",
+  "used": [
+   "Show Application Name",
+   "Application Name",
+   "Viewport",
+   "Logged In"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Global Header Menu Button",
+  "nodeId": "68546:13430",
+  "code": "OdsGlobalHeaderMenuButton",
+  "file": "src/components/global-header/OdsGlobalHeaderMenuButton.figma.ts",
+  "id": "ods-global-header-menu-button",
+  "used": [
+   "Show Badge",
+   "Icon",
+   "Show Label",
+   "Label",
+   "Badge",
+   "Size",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Global Header Secondary Menu",
+  "nodeId": "68546:13597",
+  "code": "OdsGlobalHeaderSecondaryMenu",
+  "file": "src/components/global-header/OdsGlobalHeaderSecondaryMenu.figma.ts",
+  "id": "ods-global-header-secondary-menu",
+  "used": [
+   "Size",
+   "Items",
+   "Logged In"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Global Header Language Select",
+  "nodeId": "68546:13694",
+  "code": "OdsGlobalHeaderLanguageSelect",
+  "file": "src/components/global-header/OdsGlobalHeaderLanguageSelect.figma.ts",
+  "id": "ods-global-header-language-select",
+  "used": [
+   "Label",
+   "Selected"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Global Header Navigation Link",
+  "nodeId": "68546:13713",
+  "code": "OdsGlobalHeaderNavigationLink",
+  "file": "src/components/global-header/OdsGlobalHeaderNavigationLink.figma.ts",
+  "id": "ods-global-header-navigation-link",
+  "used": [
+   "Icon",
+   "Show Icon",
+   "Link Text",
+   "Active"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Global Header Menu Label",
+  "nodeId": "68546:14827",
+  "code": "OdsGlobalHeaderMenuLabel",
+  "file": "src/components/global-header/OdsGlobalHeaderMenuLabel.figma.ts",
+  "id": "ods-global-header-menu-label",
+  "used": [
+   "Label",
+   "Size",
+   "Selected"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Global Header Menu",
+  "nodeId": "68546:14896",
+  "code": "OdsGlobalHeaderMenu",
+  "file": "src/components/global-header/OdsGlobalHeaderMenu.figma.ts",
+  "id": "ods-global-header-menu",
+  "used": [
+   "Size",
+   "Labels"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Icon Button XSmall",
+  "nodeId": "118775:17571",
+  "code": "OdsIconButtonXSmall",
+  "file": "src/components/icon-button-xsmall/OdsIconButtonXSmall.figma.ts",
+  "id": "ods-icon-button-xsmall",
+  "used": [
+   "Button Icon",
+   "Variant",
+   "Loading",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Inline Search",
+  "nodeId": "48282:8956",
+  "code": "OdsInlineSearch",
+  "file": "src/components/inline-search/OdsInlineSearch.figma.ts",
+  "id": "ods-inline-search",
+  "used": [
+   "Label Text",
+   "Input Text",
+   "Show Suggestion List",
+   "Show Result List",
+   "Show 2nd Result List",
+   "Usage State",
+   "Size",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Inline Trigger",
+  "nodeId": "118710:31669",
+  "code": "OdsInlineTrigger",
+  "file": "src/components/inline-trigger/OdsInlineTrigger.figma.ts",
+  "id": "ods-inline-trigger",
+  "used": [
+   "Left Icon",
+   "Label",
+   "Show Left Icon",
+   "Show Right Icon",
+   "Right Icon",
+   "Type",
+   "Text Wrap",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Input Stepper",
+  "nodeId": "65666:2033",
+  "code": "OdsInputStepper",
+  "file": "src/components/input-stepper/OdsInputStepper.figma.ts",
+  "id": "ods-input-stepper",
+  "used": [
+   "Value",
+   "Type",
+   "Size",
+   "Show Remove Icon",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Link",
+  "nodeId": "31288:7624",
+  "code": "OdsLink",
+  "file": "src/components/link/OdsLink.figma.ts",
+  "id": "ods-link",
+  "used": [
+   "Show Left Icon",
+   "Show Right Icon",
+   "Right Icon",
+   "Left Icon",
+   "Label",
+   "Type",
+   "Alignment",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS List",
+  "nodeId": "19742:7876",
+  "code": "OdsList",
+  "file": "src/components/list/OdsList.figma.ts",
+  "id": "ods-list",
+  "used": [
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS List Item",
+  "nodeId": "18034:64263",
+  "code": "OdsListItem",
+  "file": "src/components/list/OdsListItem.figma.ts",
+  "id": "ods-list-item",
+  "used": [
+   "Text",
+   "Icon",
+   "Number",
+   "Variant",
+   "Link"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS List Row Navigation",
+  "nodeId": "26710:5801",
+  "code": "OdsListRowNavigation",
+  "file": "src/components/list-row/OdsListRowNavigation.figma.ts",
+  "id": "ods-list-row-navigation",
+  "used": [
+   "Label Title",
+   "List",
+   "Show Description Title",
+   "Label Text",
+   "Description Title",
+   "Show Description Text",
+   "Description Text",
+   "Show Label Text",
+   "Variant"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS List Row Standard",
+  "nodeId": "26710:6020",
+  "code": "OdsListRowStandard",
+  "file": "src/components/list-row/OdsListRowStandard.figma.ts",
+  "id": "ods-list-row-standard",
+  "used": [
+   "Show Label Text",
+   "Label Title",
+   "Label Text",
+   "Show Description Title",
+   "Description Title",
+   "Show Description Text",
+   "Description Text",
+   "Icon",
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS List Row Controls",
+  "nodeId": "53416:419",
+  "code": "OdsListRowControls",
+  "file": "src/components/list-row/OdsListRowControls.figma.ts",
+  "id": "ods-list-row-controls",
+  "used": [
+   "Label Title",
+   "Show Label Text",
+   "Label Text",
+   "Icon",
+   "Variant",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Controls",
+  "nodeId": "52958:23217",
+  "code": "OdsControls",
+  "file": "src/components/list-row/OdsControls.figma.ts",
+  "id": "ods-controls",
+  "used": [
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Loading Bar",
+  "nodeId": "65780:10032",
+  "code": "OdsLoadingBar",
+  "file": "src/components/loading-bar/OdsLoadingBar.figma.ts",
+  "id": "ods-loading-bar",
+  "used": [
+   "Status"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Loading Spinner",
+  "nodeId": "79372:134",
+  "code": "OdsLoadingSpinner",
+  "file": "src/components/loading-spinner/OdsLoadingSpinner.figma.ts",
+  "id": "ods-loading-spinner",
+  "used": [
+   "Label Text",
+   "Variant",
+   "Size",
+   "Label Alignment"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Logo",
+  "nodeId": "4329:62896",
+  "code": "OdsLogo",
+  "file": "src/components/logo/OdsLogo.figma.ts",
+  "id": "ods-logo",
+  "used": [
+   "Type"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Non-modal Dialog",
+  "nodeId": "60728:15340",
+  "code": "OdsNonModalDialog",
+  "file": "src/components/non-modal-dialog/OdsNonModalDialog.figma.ts",
+  "id": "ods-non-modal-dialog",
+  "used": [
+   "Show Title",
+   "Scrollable",
+   "Content Slot",
+   "Show Content Slot",
+   "Show Action Slot",
+   "Show Text Section",
+   "Body Text",
+   "Header Text",
+   "Action Slot",
+   "Show Close Button",
+   "Sticky Button"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Pagination",
+  "nodeId": "15761:3754",
+  "code": "OdsPagination",
+  "file": "src/components/pagination/OdsPagination.figma.ts",
+  "id": "ods-pagination",
+  "used": [
+   "Total Pages"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Pagination Table",
+  "nodeId": "21920:37577",
+  "code": "OdsPaginationTable",
+  "file": "src/components/pagination/OdsPaginationTable.figma.ts",
+  "id": "ods-pagination-table",
+  "used": [
+   "Show Rows per Page"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Pagination Compressed",
+  "nodeId": "21920:38818",
+  "code": "OdsPaginationCompressed",
+  "file": "src/components/pagination/OdsPaginationCompressed.figma.ts",
+  "id": "ods-pagination-compressed",
+  "used": [
+   "Show Go to Page"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Page Number",
+  "nodeId": "15662:6800",
+  "code": "OdsPageNumber",
+  "file": "src/components/pagination/OdsPageNumber.figma.ts",
+  "id": "ods-page-number",
+  "used": [
+   "Label",
+   "Selected",
+   "Dots"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Pagination Item Dropdown",
+  "nodeId": "27269:61776",
+  "code": "OdsPaginationItemDropdown",
+  "file": "src/components/pagination/OdsPaginationItemDropdown.figma.ts",
+  "id": "ods-pagination-item-dropdown",
+  "used": [
+   "Page Start",
+   "Page End",
+   "Page Total",
+   "Variant",
+   "Expanded",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Pagination Item Flyout",
+  "nodeId": "21621:12049",
+  "code": "OdsPaginationItemFlyout",
+  "file": "src/components/pagination/OdsPaginationItemFlyout.figma.ts",
+  "id": "ods-pagination-item-flyout",
+  "used": [
+   "Show Scrollbar"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Popover",
+  "nodeId": "47894:6398",
+  "code": "OdsPopover",
+  "file": "src/components/popover/OdsPopover.figma.ts",
+  "id": "ods-popover",
+  "used": [
+   "Show Label",
+   "Text",
+   "Show Text",
+   "Show Content Slot",
+   "Label",
+   "Show Action Slot",
+   "Show Close Button",
+   "Content Slot",
+   "Action Slot",
+   "Placement",
+   "Alignment"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Card Content Basic",
+  "nodeId": "48002:2617",
+  "code": "OdsCardContentBasic",
+  "file": "src/components/preferred-content/OdsCardContentBasic.figma.ts",
+  "id": "ods-card-content-basic",
+  "used": [
+   "Show Label",
+   "Label",
+   "Heading",
+   "Subtitle",
+   "Show Subtitle",
+   "Content",
+   "Show Content",
+   "Size"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Dialog Preferred Content",
+  "nodeId": "48002:2632",
+  "code": "OdsDialogPreferredContent",
+  "file": "src/components/preferred-content/OdsDialogPreferredContent.48002-2632.figma.ts",
+  "id": "ods-dialog-preferred-content-48002-2632",
+  "used": [
+   "Heading",
+   "Subtitle",
+   "Show Subtitle",
+   "Content",
+   "Show Content",
+   "Show Image",
+   "Show header",
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Text Body",
+  "nodeId": "18322:9665",
+  "code": "OdsTextBody",
+  "file": "src/components/preferred-content/OdsTextBody.figma.ts",
+  "id": "ods-text-body",
+  "used": [
+   "Text"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Dialog & Sheet Preferred Actions",
+  "nodeId": "19467:11217",
+  "code": "OdsDialogSheetPreferredActions",
+  "file": "src/components/preferred-content/OdsDialogSheetPreferredActions.figma.ts",
+  "id": "ods-dialog-sheet-preferred-actions",
+  "used": [
+   "Show 3rd Button",
+   "Show 2nd Button",
+   "Show Button",
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Sheet Title Label",
+  "nodeId": "48021:2807",
+  "code": "OdsSheetTitleLabel",
+  "file": "src/components/preferred-content/OdsSheetTitleLabel.figma.ts",
+  "id": "ods-sheet-title-label",
+  "used": [
+   "Title Label"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Group Of Tags",
+  "nodeId": "37767:8987",
+  "code": "OdsGroupOfTags",
+  "file": "src/components/preferred-content/OdsGroupOfTags.figma.ts",
+  "id": "ods-group-of-tags",
+  "used": [],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Content Label",
+  "nodeId": "20439:1906",
+  "code": "OdsContentLabel",
+  "file": "src/components/preferred-content/OdsContentLabel.figma.ts",
+  "id": "ods-content-label",
+  "used": [
+   "Text"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Cards Preferred Actions",
+  "nodeId": "52940:6403",
+  "code": "OdsCardsPreferredActions",
+  "file": "src/components/preferred-content/OdsCardsPreferredActions.figma.ts",
+  "id": "ods-cards-preferred-actions",
+  "used": [
+   "Show First Action",
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Pref Cont] ODS Card Anchored Image Preferred Content",
+  "nodeId": "52946:8031",
+  "code": "OdsCardAnchoredImagePreferredContent",
+  "file": "src/components/preferred-content/OdsCardAnchoredImagePreferredContent.figma.ts",
+  "id": "ods-card-anchored-image-preferred-content",
+  "used": [
+   "Data Label",
+   "Usage Label",
+   "Content"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Progress Bar",
+  "nodeId": "7527:3604",
+  "code": "OdsProgressBar",
+  "file": "src/components/progress-bar/OdsProgressBar.figma.ts",
+  "id": "ods-progress-bar",
+  "used": [
+   "Show Label",
+   "Label Text",
+   "Show Counter Text",
+   "Counter Text",
+   "Show Helper Text",
+   "Helper Text",
+   "Extra Data Text",
+   "Show Extra Data Label",
+   "Show Extra Data",
+   "Show Main Data Icon",
+   "Show Extra Data Icon",
+   "Size",
+   "Mode",
+   "Disabled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Data Progress Track",
+  "nodeId": "9493:195079",
+  "code": "OdsDataProgressTrack",
+  "file": "src/components/progress-bar/OdsDataProgressTrack.figma.ts",
+  "id": "ods-data-progress-track",
+  "used": [
+   "Size",
+   "Mode",
+   "Progress*"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Progress Stepper",
+  "nodeId": "83657:4449",
+  "code": "OdsProgressStepper",
+  "file": "src/components/progress-stepper/OdsProgressStepper.figma.ts",
+  "id": "ods-progress-stepper",
+  "used": [
+   "Show Label",
+   "Show Content",
+   "Show Divider",
+   "Label",
+   "Text",
+   "Show Text",
+   "Variant",
+   "Size"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Progress Stepper Item",
+  "nodeId": "83657:4478",
+  "code": "OdsProgressStepperItem",
+  "file": "src/components/progress-stepper/OdsProgressStepperItem.figma.ts",
+  "id": "ods-progress-stepper-item",
+  "used": [
+   "Number",
+   "Type",
+   "Size"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Radio Button",
+  "nodeId": "65727:6100",
+  "code": "OdsRadioButton",
+  "file": "src/components/radio-button/OdsRadioButton.figma.ts",
+  "id": "ods-radio-button",
+  "used": [
+   "Label",
+   "Size",
+   "Mode",
+   "Selected",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Radio Icon",
+  "nodeId": "65727:6421",
+  "code": "OdsRadioIcon",
+  "file": "src/components/radio-button/OdsRadioIcon.figma.ts",
+  "id": "ods-radio-icon",
+  "used": [
+   "Size",
+   "Selected",
+   "Error",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Radio Group",
+  "nodeId": "47890:9815",
+  "code": "OdsRadioGroup",
+  "file": "src/components/radio-group/OdsRadioGroup.figma.ts",
+  "id": "ods-radio-group",
+  "used": [
+   "Title",
+   "Support Message",
+   "Title Text",
+   "Size",
+   "List items"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Rating Stars Interactive",
+  "nodeId": "17568:19467",
+  "code": "OdsRatingStarsInteractive",
+  "file": "src/components/rating-stars/OdsRatingStarsInteractive.figma.ts",
+  "id": "ods-rating-stars-interactive",
+  "used": [
+   "Rating Label",
+   "Helper Text",
+   "Show Helper Text",
+   "Show Rating Label",
+   "Read Only",
+   "Disabled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Rating Stars Static",
+  "nodeId": "18836:11566",
+  "code": "OdsRatingStarsStatic",
+  "file": "src/components/rating-stars/OdsRatingStarsStatic.figma.ts",
+  "id": "ods-rating-stars-static",
+  "used": [
+   "Show Label",
+   "Label",
+   "Helper Text",
+   "Show Helper Text",
+   "Stars"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Star List Item",
+  "nodeId": "5650:57129",
+  "code": "OdsStarListItem",
+  "file": "src/components/rating-stars/OdsStarListItem.figma.ts",
+  "id": "ods-star-list-item",
+  "used": [
+   "Selected",
+   "Read Only",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Search",
+  "nodeId": "60635:6420",
+  "code": "OdsSearch",
+  "file": "src/components/search/OdsSearch.figma.ts",
+  "id": "ods-search",
+  "used": [
+   "Show Result List",
+   "Result List Slot L-XXL",
+   "Show Suggestion List",
+   "Suggestion List Slot L-XXL",
+   "Suggestion List Slot S-M",
+   "Result List Slot S-M",
+   "Breakpoint",
+   "Type",
+   "Disabled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Search Result List L-XXL",
+  "nodeId": "60635:6315",
+  "code": "OdsSearchResultListLXxl",
+  "file": "src/components/search/OdsSearchResultListLXxl.figma.ts",
+  "id": "ods-search-result-list-lxxl",
+  "used": [
+   "Show Label",
+   "Label",
+   "Results"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Search Result List S-M",
+  "nodeId": "60635:6340",
+  "code": "OdsSearchResultListSM",
+  "file": "src/components/search/OdsSearchResultListSM.figma.ts",
+  "id": "ods-search-result-list-sm",
+  "used": [
+   "Show Label",
+   "Label",
+   "Results"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Result Item Large",
+  "nodeId": "60635:6365",
+  "code": "OdsResultItemLarge",
+  "file": "src/components/search/OdsResultItemLarge.figma.ts",
+  "id": "ods-result-item-large",
+  "used": [
+   "Label",
+   "Icon",
+   "Show Recessive Text",
+   "Recessive Label",
+   "Show Icon",
+   "FragMagenta Prompt",
+   "FragMagenta"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Result Item Small",
+  "nodeId": "60635:6460",
+  "code": "OdsResultItemSmall",
+  "file": "src/components/search/OdsResultItemSmall.figma.ts",
+  "id": "ods-result-item-small",
+  "used": [
+   "Label",
+   "Icon",
+   "Show Recessive Text",
+   "Recessive Label",
+   "Show Icon",
+   "FragMagenta Prompt",
+   "FragMagenta"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Segmented Button",
+  "nodeId": "79543:1114",
+  "code": "OdsSegmentedButton",
+  "file": "src/components/segmented-button/OdsSegmentedButton.figma.ts",
+  "id": "ods-segmented-button",
+  "used": [
+   "Type",
+   "Variant",
+   "Size",
+   "Segments"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Segments Large",
+  "nodeId": "79543:1307",
+  "code": "OdsSegmentsLarge",
+  "file": "src/components/segmented-button/OdsSegmentsLarge.figma.ts",
+  "id": "ods-segments-large",
+  "used": [
+   "Label",
+   "Show Label",
+   "Show Icon",
+   "Icon",
+   "Variant",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Segments Large Secondary",
+  "nodeId": "79543:1392",
+  "code": "OdsSegmentsLargeSecondary",
+  "file": "src/components/segmented-button/OdsSegmentsLargeSecondary.figma.ts",
+  "id": "ods-segments-large-secondary",
+  "used": [
+   "Label",
+   "Show Label",
+   "Show Icon",
+   "Icon",
+   "Variant",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Segments Small",
+  "nodeId": "79543:1477",
+  "code": "OdsSegmentsSmall",
+  "file": "src/components/segmented-button/OdsSegmentsSmall.figma.ts",
+  "id": "ods-segments-small",
+  "used": [
+   "Label",
+   "Show Label",
+   "Show Icon",
+   "Icon",
+   "Variant",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Segments Small Secondary",
+  "nodeId": "79543:1562",
+  "code": "OdsSegmentsSmallSecondary",
+  "file": "src/components/segmented-button/OdsSegmentsSmallSecondary.figma.ts",
+  "id": "ods-segments-small-secondary",
+  "used": [
+   "Label",
+   "Show Label",
+   "Show Icon",
+   "Icon",
+   "Variant",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Sheet Image",
+  "nodeId": "108385:2538",
+  "code": "OdsSheetImage",
+  "file": "src/components/sheet/OdsSheetImage.figma.ts",
+  "id": "ods-sheet-image",
+  "used": [
+   "Header Slot",
+   "Content Slot",
+   "Show Action Slot",
+   "Action Slot",
+   "Sticky Buttons",
+   "Scrolled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Sheet",
+  "nodeId": "108385:2599",
+  "code": "OdsSheet",
+  "file": "src/components/sheet/OdsSheet.figma.ts",
+  "id": "ods-sheet",
+  "used": [
+   "Header Slot",
+   "Content Slot",
+   "Action Slot",
+   "Show Action Slot",
+   "Sticky Buttons",
+   "Scrolled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Sheet Header Image",
+  "nodeId": "108385:2644",
+  "code": "OdsSheetHeaderImage",
+  "file": "src/components/sheet/OdsSheetHeaderImage.figma.ts",
+  "id": "ods-sheet-header-image",
+  "used": [
+   "Scrolled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Side Navigation",
+  "nodeId": "108163:8403",
+  "code": "OdsSideNavigation",
+  "file": "src/components/side-navigation/OdsSideNavigation.figma.ts",
+  "id": "ods-side-navigation",
+  "used": [
+   "Show Bottom Bar",
+   "Scrollable",
+   "Show Action Slot",
+   "Show Left Slot",
+   "Show Header Slot",
+   "Header Slot",
+   "Bottom Left Slot",
+   "Bottom Action Slot",
+   "Expanded"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Side Navigation Item",
+  "nodeId": "108163:8529",
+  "code": "OdsSideNavigationItem",
+  "file": "src/components/side-navigation/OdsSideNavigationItem.figma.ts",
+  "id": "ods-side-navigation-item",
+  "used": [
+   "Icon",
+   "Show Badge",
+   "Right Icon",
+   "Show Icon",
+   "Label",
+   "NavExpanded",
+   "Parent",
+   "Expanded",
+   "Active",
+   "Locked"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Side Navigation Subitem",
+  "nodeId": "108163:9604",
+  "code": "OdsSideNavigationSubitem",
+  "file": "src/components/side-navigation/OdsSideNavigationSubitem.figma.ts",
+  "id": "ods-side-navigation-subitem",
+  "used": [
+   "Label",
+   "Show Badge",
+   "Active",
+   "Locked"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Skeleton",
+  "nodeId": "47890:8417",
+  "code": "OdsSkeleton",
+  "file": "src/components/skeleton-loading/OdsSkeleton.figma.ts",
+  "id": "ods-skeleton",
+  "used": [
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Slider",
+  "nodeId": "47890:8701",
+  "code": "OdsSlider",
+  "file": "src/components/slider/OdsSlider.figma.ts",
+  "id": "ods-slider",
+  "used": [
+   "Min",
+   "Max",
+   "Two Thumbs",
+   "Range"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Slider Thumb",
+  "nodeId": "47890:8694",
+  "code": "OdsSliderThumb",
+  "file": "src/components/slider/OdsSliderThumb.figma.ts",
+  "id": "ods-slider-thumb",
+  "used": [],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Slider Input Field",
+  "nodeId": "47890:8786",
+  "code": "OdsSliderInputField",
+  "file": "src/components/slider/OdsSliderInputField.figma.ts",
+  "id": "ods-slider-input-field",
+  "used": [
+   "Input Value",
+   "Prefix",
+   "Show Prefix"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Slider Input Field Group",
+  "nodeId": "47890:8758",
+  "code": "OdsSliderInputFieldGroup",
+  "file": "src/components/slider/OdsSliderInputFieldGroup.figma.ts",
+  "id": "ods-slider-input-field-group",
+  "used": [
+   "Label Min",
+   "Label Max",
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Sparkline",
+  "nodeId": "52946:7568",
+  "code": "OdsSparkline",
+  "file": "src/components/sparkline/OdsSparkline.figma.ts",
+  "id": "ods-sparkline",
+  "used": [
+   "Type",
+   "Size",
+   "Percentage"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Support Message",
+  "nodeId": "6220:150582",
+  "code": "OdsSupportMessage",
+  "file": "src/components/support-message/OdsSupportMessage.figma.ts",
+  "id": "ods-support-message",
+  "used": [
+   "Helper Text",
+   "Mode",
+   "Disabled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Switch",
+  "nodeId": "83682:1905",
+  "code": "OdsSwitch",
+  "file": "src/components/switch/OdsSwitch.figma.ts",
+  "id": "ods-switch",
+  "used": [
+   "Label",
+   "Size",
+   "Selected",
+   "Loading",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Switch Icon",
+  "nodeId": "83682:2045",
+  "code": "OdsSwitchIcon",
+  "file": "src/components/switch/OdsSwitchIcon.figma.ts",
+  "id": "ods-switch-icon",
+  "used": [
+   "Size",
+   "Selected",
+   "Loading",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Table - Detach Template",
+  "nodeId": "65727:3411",
+  "code": "OdsTableDetachTemplate",
+  "file": "src/components/table/OdsTableDetachTemplate.figma.ts",
+  "id": "ods-table-detach-template",
+  "used": [
+   "Checkbox",
+   "Dropdown"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Table Head Cell",
+  "nodeId": "65727:3536",
+  "code": "OdsTableHeadCell",
+  "file": "src/components/table/OdsTableHeadCell.figma.ts",
+  "id": "ods-table-head-cell",
+  "used": [
+   "Label",
+   "Show Label",
+   "Type",
+   "Alignment",
+   "Show Sort Indicator"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Table Row Cell",
+  "nodeId": "65727:3673",
+  "code": "OdsTableRowCell",
+  "file": "src/components/table/OdsTableRowCell.figma.ts",
+  "id": "ods-table-row-cell",
+  "used": [
+   "Label",
+   "Show 2nd Tag",
+   "Show 3rd Tag",
+   "Show 4th Tag",
+   "Filled Cell",
+   "Type",
+   "Alignment"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Tabs",
+  "nodeId": "65778:11040",
+  "code": "OdsTabs",
+  "file": "src/components/tabs/OdsTabs.figma.ts",
+  "id": "ods-tabs",
+  "used": [
+   "Show Dividing Line",
+   "Show Left Nav Button Small",
+   "Show Right Nav Button Small",
+   "Variant",
+   "Size",
+   "Number Of Tabs"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Tab Element Large",
+  "nodeId": "65778:10814",
+  "code": "OdsTabElementLarge",
+  "file": "src/components/tabs/OdsTabElementLarge.figma.ts",
+  "id": "ods-tab-element-large",
+  "used": [
+   "Label",
+   "Show Icon",
+   "Show Badge",
+   "Show Label",
+   "Icon",
+   "Variant",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Tab Element Small",
+  "nodeId": "65778:10927",
+  "code": "OdsTabElementSmall",
+  "file": "src/components/tabs/OdsTabElementSmall.figma.ts",
+  "id": "ods-tab-element-small",
+  "used": [
+   "Label",
+   "Show Icon",
+   "Show Badge",
+   "Show Label",
+   "Icon",
+   "Variant",
+   "Selected",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Navigation Button Large",
+  "nodeId": "65778:11233",
+  "code": "OdsNavigationButtonLarge",
+  "file": "src/components/tabs/OdsNavigationButtonLarge.figma.ts",
+  "id": "ods-navigation-button-large",
+  "used": [
+   "Overflow Icon",
+   "Overflow Direction"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Navigation Button Small",
+  "nodeId": "65778:11240",
+  "code": "OdsNavigationButtonSmall",
+  "file": "src/components/tabs/OdsNavigationButtonSmall.figma.ts",
+  "id": "ods-navigation-button-small",
+  "used": [
+   "Overflow Icon",
+   "Overflow Direction"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Tag Dismissible",
+  "nodeId": "52942:2151",
+  "code": "OdsTagDismissible",
+  "file": "src/components/tags/OdsTagDismissible.figma.ts",
+  "id": "ods-tag-dismissible",
+  "used": [
+   "Label",
+   "Show Icon",
+   "Icon",
+   "Type",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Tag Static",
+  "nodeId": "60620:11610",
+  "code": "OdsTagStatic",
+  "file": "src/components/tags/OdsTagStatic.figma.ts",
+  "id": "ods-tag-static",
+  "used": [
+   "Show Icon",
+   "Icon",
+   "Label",
+   "Type",
+   "Size",
+   "Disabled"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Text Area",
+  "nodeId": "47892:5553",
+  "code": "OdsTextArea",
+  "file": "src/components/text-area/OdsTextArea.figma.ts",
+  "id": "ods-text-area",
+  "used": [
+   "Show Counter",
+   "Label Text",
+   "Input Text",
+   "Show Asterisk",
+   "Counter Text",
+   "Show Handle",
+   "Show Scrollbar",
+   "Size",
+   "Filled",
+   "Mode",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Text Field",
+  "nodeId": "83664:4967",
+  "code": "OdsTextField",
+  "file": "src/components/text-field/OdsTextField.figma.ts",
+  "id": "ods-text-field",
+  "used": [
+   "Show Right Icon",
+   "Show Left Icon",
+   "Show Counter",
+   "Label Text",
+   "Input Text",
+   "Show Asterisk",
+   "Suffix Text",
+   "Show Suffix Text",
+   "Prefix Text",
+   "Show Prefix Text",
+   "Left Icon Value",
+   "Counter Text",
+   "Placeholder Text",
+   "Size",
+   "Mode",
+   "Show Placeholder",
+   "Filled",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Text Field Icon Large",
+  "nodeId": "83664:7010",
+  "code": "OdsTextFieldIconLarge",
+  "file": "src/components/text-field/OdsTextFieldIconLarge.figma.ts",
+  "id": "ods-text-field-icon-large",
+  "used": [
+   "Icon",
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Text Field Icon Small",
+  "nodeId": "83664:7015",
+  "code": "OdsTextFieldIconSmall",
+  "file": "src/components/text-field/OdsTextFieldIconSmall.figma.ts",
+  "id": "ods-text-field-icon-small",
+  "used": [
+   "Icon",
+   "Type"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Timeline",
+  "nodeId": "118775:21221",
+  "code": "OdsTimeline",
+  "file": "src/components/timeline/OdsTimeline.figma.ts",
+  "id": "ods-timeline",
+  "used": [
+   "Show Content Slot",
+   "Content Slot",
+   "Status",
+   "Action Slot",
+   "Show Action Slot",
+   "Show Divider",
+   "Variant"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Timeline Indicator",
+  "nodeId": "118775:21137",
+  "code": "OdsTimelineIndicator",
+  "file": "src/components/timeline/OdsTimelineIndicator.figma.ts",
+  "id": "ods-timeline-indicator",
+  "used": [
+   "Type",
+   "Size"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Timeline Content",
+  "nodeId": "118775:21176",
+  "code": "OdsTimelineContent",
+  "file": "src/components/timeline/OdsTimelineContent.figma.ts",
+  "id": "ods-timeline-content",
+  "used": [
+   "Show Main Text",
+   "Main Left Text",
+   "Main Right Text",
+   "Description",
+   "Show Main Right Text",
+   "Show Description"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Time Picker",
+  "nodeId": "60484:5486",
+  "code": "OdsTimePicker",
+  "file": "src/components/time-picker/OdsTimePicker.figma.ts",
+  "id": "ods-time-picker",
+  "used": [
+   "Expanded",
+   "Size",
+   "Status"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Time Picker Flyout Large",
+  "nodeId": "60484:5368",
+  "code": "OdsTimePickerFlyoutLarge",
+  "file": "src/components/time-picker/OdsTimePickerFlyoutLarge.figma.ts",
+  "id": "ods-time-picker-flyout-large",
+  "used": [
+   "Show Hour Scrollbar",
+   "Show Minute Scrollbar"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Time Picker Flyout Small",
+  "nodeId": "60484:5389",
+  "code": "OdsTimePickerFlyoutSmall",
+  "file": "src/components/time-picker/OdsTimePickerFlyoutSmall.figma.ts",
+  "id": "ods-time-picker-flyout-small",
+  "used": [
+   "Show Hour Scrollbar",
+   "Show Minute Scrollbar"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "[Sub] ODS Time Picker Input Field Large",
+  "nodeId": "60484:5505",
+  "code": "OdsTimePickerInputFieldLarge",
+  "file": "src/components/time-picker/OdsTimePickerInputFieldLarge.figma.ts",
+  "id": "ods-time-picker-input-field-large",
+  "used": [
+   "Placeholder Text",
+   "Label",
+   "Show Cusor",
+   "Input Text",
+   "Show Asterisk",
+   "Status",
+   "Mode",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "[Sub] ODS Time Picker Input Field Small",
+  "nodeId": "60484:5765",
+  "code": "OdsTimePickerInputFieldSmall",
+  "file": "src/components/time-picker/OdsTimePickerInputFieldSmall.figma.ts",
+  "id": "ods-time-picker-input-field-small",
+  "used": [
+   "Placeholder Text",
+   "Label",
+   "Show Cusor",
+   "Input Text",
+   "Show Asterisk",
+   "Status",
+   "Mode",
+   "Disabled",
+   "Read Only"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ]
+ },
+ {
+  "figma": "ODS Tooltip",
+  "nodeId": "2828:3577",
+  "code": "OdsTooltip",
+  "file": "src/components/tooltip/OdsTooltip.figma.ts",
+  "id": "ods-tooltip",
+  "used": [
+   "Label",
+   "Placement",
+   "Alignment"
+  ],
+  "omitted": []
+ },
+ {
+  "figma": "ODS Video Player",
+  "nodeId": "70144:8649",
+  "code": "OdsVideoPlayer",
+  "file": "src/components/video-player/OdsVideoPlayer.figma.ts",
+  "id": "ods-video-player",
+  "used": [
+   "Show Close Button",
+   "Show Control Panel"
+  ],
+  "omitted": []
+ }
+]

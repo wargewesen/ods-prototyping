@@ -49,7 +49,7 @@ export function OdsFooter({
   const vp = viewport ?? viewportOf(bp);
   return (
     <footer ref={ref} data-ods-breakpoint={bp} className={['ods-footer', `ods-footer--${variant}`, `ods-footer--${vp}`, className].filter(Boolean).join(' ')} {...rest}>
-      {variant === 'extended' && <OdsExtendedNav viewport={vp} categories={categories} />}
+      {variant === 'extended' && <OdsExtendedNav viewport={vp} categoryItems={categories} />}
       {variant !== 'minimal' && (
         <div data-ods-scheme="black" className={['ods-footer-logo', `ods-footer-logo--${logoVariant}`].join(' ')}>
           <div className="ods-footer-logo__container">

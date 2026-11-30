@@ -1,0 +1,11 @@
+{
+  "codeConnect": {
+    "parser": "react",
+    "include": [
+      "src/components/**/*.figma.ts"
+    ],
+    "label": "React",
+    "language": "tsx",
+    "documentUrlSubstitutions": {}
+  }
+}

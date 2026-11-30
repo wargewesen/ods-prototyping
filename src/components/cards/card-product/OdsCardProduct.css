@@ -88,3 +88,9 @@
 .ods-top-content--large { height: var(--ods-sizing-component-14); }
 .ods-top-content__tag { display: flex; flex-direction: column; align-items: flex-start; }
 .ods-top-content__energy { display: flex; flex: none; }
+.ods-card-product__price-savings { display: flex; flex-direction: row; align-items: center; gap: var(--ods-spacing-component-3); }
+.ods-card-product__price-before {
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-s-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-s-regular-size);
+  font-weight: var(--ods-typography-body-s-regular-weight); line-height: var(--ods-typography-body-s-regular-line-height);
+}

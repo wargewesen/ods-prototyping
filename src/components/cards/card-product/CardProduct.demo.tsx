@@ -1,5 +1,5 @@
 import type { OdsDemoPage } from '../../demo';
-import { OdsCardProduct } from './OdsCardProduct';
+import { OdsCardProduct, OdsProductCardPrice, OdsFeatureListItem } from './OdsCardProduct';
 import { OdsProductCardTag } from './OdsProductCardTag';
 import { OdsProductCardColors } from './OdsProductCardColors';
 import { OdsTopContentLarge } from './OdsTopContentLarge';
@@ -14,6 +14,16 @@ export default {
   status: 'in-progress',
   figmaPageId: '65778:7269',
   demos: [
+    {
+      title: '[Pref Cont] ODS Product Card Price – Variant × Financial Options',
+      render: () => (['standard', 'savings'] as const).flatMap((variant) => (['one-time-only', 'one-time-or-installments', 'installments-only'] as const).map((financialOptions) => (
+        <div key={variant + financialOptions} style={{ width: 300 }} data-variant={`Variant=${variant}, Financial Options=${financialOptions}`}><OdsProductCardPrice variant={variant} financialOptions={financialOptions} /></div>
+      ))),
+    },
+    {
+      title: '[Pref Cont] ODS Feature List Item',
+      render: () => <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}><OdsFeatureListItem label="5G ready" /><OdsFeatureListItem label="Dual SIM" icon="happy-person" /></ul>,
+    },
     {
       title: 'ODS Card Product – Size (State via :hover / :focus-visible)',
       render: () => (

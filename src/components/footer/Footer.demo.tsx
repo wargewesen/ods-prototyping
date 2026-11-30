@@ -30,8 +30,8 @@ export default {
       title: '[Sub] ODS Extended Nav – Categories=2|3 / [Sub] ODS Footer Menu Item',
       render: () => (
         <>
-          <div style={{ width: '100%' }}><OdsExtendedNav viewport="large-xx-large" categoriesCount="3" /></div>
-          <div style={{ width: 768 }}><OdsExtendedNav viewport="medium" categoriesCount="2" /></div>
+          <div style={{ width: '100%' }}><OdsExtendedNav viewport="large-xx-large" categories="3" /></div>
+          <div style={{ width: 768 }}><OdsExtendedNav viewport="medium" categories="2" /></div>
           <div style={{ display: 'flex', gap: 24 }}>
             <OdsFooterMenuItem /><OdsFooterMenuItem viewport="small" /><OdsFooterMenuItem disabled />
           </div>

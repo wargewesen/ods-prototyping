@@ -6,3 +6,5 @@ dist
 .figma-snapshot/chunks/
 .figma-snapshot/alias-flags.json
 *.tsbuildinfo
+reports/.code-connect-snippets/
+reports/.cc-batch-*.json

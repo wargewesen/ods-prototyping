@@ -13,9 +13,10 @@ import './OdsFooter.css';
 export interface OdsExtendedNavProps extends HTMLAttributes<HTMLElement> {
   /** Figma "Viewport" – omit to follow the element's width */
   viewport?: FooterViewport;
-  /** Figma "Categories" – number of placeholder categories when `categories` is not given */
-  categoriesCount?: '2' | '3' | '4';
-  categories?: OdsFooterCategory[];
+  /** Figma "Categories" – number of placeholder categories when `categoryItems` is not given */
+  categories?: '2' | '3' | '4';
+  /** The real category columns (overrides the Figma placeholder count) */
+  categoryItems?: OdsFooterCategory[];
   label?: string;
 }
 
@@ -39,12 +40,12 @@ function SmallCategory({ category }: { category: OdsFooterCategory }) {
   );
 }
 
-export function OdsExtendedNav({ viewport, categoriesCount = '4', categories, label = 'Footer', className, ...rest }: OdsExtendedNavProps) {
+export function OdsExtendedNav({ viewport, categories = '4', categoryItems, label = 'Footer', className, ...rest }: OdsExtendedNavProps) {
   const ref = useRef<HTMLElement>(null);
   const auto = useBreakpoint(ref, !viewport);
   const bp = viewport ? bpOfViewport(viewport) : auto;
   const vp = viewport ?? viewportOf(bp);
-  const cats = categories ?? placeholder(Number(categoriesCount));
+  const cats = categoryItems ?? placeholder(Number(categories));
   return (
     <nav ref={ref} aria-label={label} data-ods-scheme="white" data-ods-breakpoint={bp} className={['ods-extended-nav', `ods-extended-nav--${vp}`, className].filter(Boolean).join(' ')} {...rest}>
       <div className="ods-extended-nav__container">

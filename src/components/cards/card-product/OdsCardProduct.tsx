@@ -1,6 +1,6 @@
 import type { HTMLAttributes, LiHTMLAttributes, ReactNode } from 'react';
 import { OdsButton } from '../../button';
-import { OdsIcon } from '../../../icons';
+import { OdsIcon, type OdsIconName } from '../../../icons';
 import { OdsProductCardColors } from './OdsProductCardColors';
 import { OdsTopContentLarge } from './OdsTopContentLarge';
 import { OdsTopContentSmall } from './OdsTopContentSmall';
@@ -52,8 +52,15 @@ export interface OdsCardProductProps extends HTMLAttributes<HTMLDivElement> {
 const text = 'Lorem ipsum dolor sit amet consectetur adipiscing';
 
 /** [Pref Cont] ODS Feature List Item – Figma: "Card - Product" (83786:17835) */
-export function OdsFeatureListItem({ className, children, ...rest }: LiHTMLAttributes<HTMLLIElement>) {
-  return <li className={['ods-card-product__spec', className].filter(Boolean).join(' ')} {...rest}><OdsIcon name="checkmark" type="bold" size="small" />{children}</li>;
+export interface OdsFeatureListItemProps extends Omit<LiHTMLAttributes<HTMLLIElement>, 'children'> {
+  /** Figma "Label" (also accepts children) */
+  label?: ReactNode;
+  /** Figma "Icon" */
+  icon?: OdsIconName;
+  children?: ReactNode;
+}
+export function OdsFeatureListItem({ label = 'Label', icon = 'checkmark', className, children, ...rest }: OdsFeatureListItemProps) {
+  return <li className={['ods-card-product__spec', className].filter(Boolean).join(' ')} {...rest}><OdsIcon name={icon} type="bold" size="small" />{children ?? label}</li>;
 }
 
 /** [Pref Cont] ODS Product Card Descriptive Text – Figma: "Card - Product" (83786:17828) */
@@ -82,16 +89,58 @@ export function OdsProductCardFeature({ labels = ['Label', 'Label', 'Label', 'La
   );
 }
 
-/** [Pref Cont] ODS Product Card Price – Figma: "Card - Product" (83786:17847) (Variant=Standard, Financial Options=One Time Only) */
-export function OdsProductCardPrice({ priceText = 'Single payment from', price = '999,95 €', showSupportText = true, supportText = 'Lorem ipsum price in 30 days before the promotion' }: {
-  priceText?: ReactNode; price?: ReactNode; showSupportText?: boolean; supportText?: ReactNode;
-}) {
+/** [Pref Cont] ODS Product Card Price – Figma: "Card - Product" (83786:17847) */
+export interface OdsProductCardPriceProps {
+  /** Figma "Variant" – Savings adds the crossed-out before price + promotion tag */
+  variant?: 'standard' | 'savings';
+  /** Figma "Financial Options" */
+  financialOptions?: 'installments-only' | 'one-time-only' | 'one-time-or-installments';
+  /** Figma "Price Text" */
+  priceText?: ReactNode;
+  /** Figma "Price" */
+  price?: ReactNode;
+  /** Figma "Before Price" (Variant=Savings) */
+  beforePrice?: ReactNode;
+  /** Label of the promotion tag next to the before price (Variant=Savings) */
+  savingsLabel?: ReactNode;
+  /** Figma "Installment Text" */
+  installmentText?: ReactNode;
+  /** Figma "Installment Price" */
+  installmentPrice?: ReactNode;
+  /** Figma "Show Support Text" */
+  showSupportText?: boolean;
+  /** Figma "Support Text" */
+  supportText?: ReactNode;
+}
+export function OdsProductCardPrice({
+  variant = 'standard', financialOptions = 'one-time-only', priceText = 'Single payment from', price = '999,95 €',
+  beforePrice = '1100 €', savingsLabel = 'Label', installmentText = 'Lorem ipsum in 36 month from*', installmentPrice = '10 €/mo. + 639,95 € upfront',
+  showSupportText = true, supportText = 'Lorem ipsum price in 30 days before the promotion',
+}: OdsProductCardPriceProps) {
+  const oneTime = financialOptions !== 'installments-only';
+  const installments = financialOptions !== 'one-time-only';
+  const savings = variant === 'savings' && (
+    <div className="ods-card-product__price-savings">
+      <del className="ods-card-product__price-before">{beforePrice}</del>
+      <OdsTagStatic type="promotion" size="small" label={savingsLabel} />
+    </div>
+  );
   return (
     <div className="ods-card-product__price">
-      <div className="ods-card-product__price-main">
-        <span className="ods-card-product__price-label">{priceText}</span>
-        <span className="ods-card-product__price-value">{price}</span>
-      </div>
+      {oneTime && (
+        <div className="ods-card-product__price-main">
+          <span className="ods-card-product__price-label">{priceText}</span>
+          <span className="ods-card-product__price-value">{price}</span>
+          {savings}
+        </div>
+      )}
+      {!oneTime && savings}
+      {installments && (
+        <div className="ods-card-product__price-main">
+          <span className="ods-card-product__price-label">{installmentText}</span>
+          <span className="ods-card-product__price-value">{installmentPrice}</span>
+        </div>
+      )}
       {showSupportText && <span className="ods-card-product__support">{supportText}</span>}
     </div>
   );
