@@ -1,0 +1,56 @@
+/* Shared anatomy of ODS Toast / Inline Notification / Banner – values taken 1:1 from the Figma bindings
+   (root gap 8px is unbound in Figma → --ods-spacing-component-3; banner gap 24px → --ods-spacing-component-7) */
+.ods-notification {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: var(--ods-spacing-component-3);
+  box-sizing: border-box; width: 100%; padding-left: var(--ods-spacing-component-7);
+  background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-regular-font-family), sans-serif;
+}
+.ods-notification__main {
+  display: flex; align-items: flex-start; gap: var(--ods-spacing-component-6); flex: 1 1 auto; min-width: 0;
+  padding: var(--ods-spacing-component-6) var(--ods-spacing-component-7) var(--ods-spacing-component-6) 0;
+}
+.ods-notification__icon { width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); color: var(--ods-colours-basic-text-recessive); }
+.ods-notification--success .ods-notification__icon { color: var(--ods-colours-functional-success-standard); }
+.ods-notification--warning .ods-notification__icon { color: var(--ods-colours-functional-warning-standard); }
+.ods-notification--error .ods-notification__icon { color: var(--ods-colours-functional-destructive-standard); }
+.ods-notification__content { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+.ods-notification__texts { display: flex; flex-direction: column; gap: var(--ods-spacing-component-2); padding-top: var(--ods-spacing-component-1); }
+.ods-notification__title, .ods-notification__text { margin: 0; }
+.ods-notification__title {
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-notification__text {
+  font-size: var(--ods-typography-body-m-regular-size); font-weight: var(--ods-typography-body-m-regular-weight);
+  line-height: var(--ods-typography-body-m-regular-line-height); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing);
+}
+.ods-notification__links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--ods-spacing-component-7); min-height: var(--ods-sizing-minimum-tappable-area); }
+.ods-notification__close { display: flex; flex: none; padding: var(--ods-spacing-component-3); }
+
+/* ODS Toast */
+.ods-toast {
+  min-width: 248px; max-width: 544px; /* Figma min/max width – no token */
+  border-radius: var(--ods-radius-medium);
+  box-shadow: var(--ods-elevation-level-0-x) var(--ods-elevation-level-0-y) var(--ods-elevation-level-0-blur) var(--ods-elevation-level-0-spread) var(--ods-elevation-level-0-colour);
+}
+/* ODS Inline Notification */
+.ods-inline-notification { min-width: 248px; /* Figma min width – no token */ border-radius: var(--ods-radius-medium); }
+.ods-inline-notification--success { background: var(--ods-colours-functional-success-subtle); }
+.ods-inline-notification--informative { background: var(--ods-colours-functional-informational-subtle); }
+.ods-inline-notification--warning { background: var(--ods-colours-functional-warning-subtle); }
+.ods-inline-notification--error { background: var(--ods-colours-functional-destructive-subtle); }
+.ods-inline-notification--informative .ods-notification__icon { color: var(--ods-colours-functional-informational-standard); }
+/* ODS Banner – full width, content capped by a max-width wrapper */
+.ods-banner {
+  display: flex; justify-content: center; padding-left: 0; min-width: 320px; /* Figma min width – no token */
+  border-radius: var(--ods-radius-zero);
+  box-shadow: var(--ods-elevation-level-0-x) var(--ods-elevation-level-0-y) var(--ods-elevation-level-0-blur) var(--ods-elevation-level-0-spread) var(--ods-elevation-level-0-colour);
+}
+.ods-banner__wrapper {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: var(--ods-spacing-component-7);
+  flex: 1 1 auto; max-width: 1576px; /* Figma max-width wrapper – no token */ padding-left: var(--ods-spacing-component-7);
+}
+.ods-banner .ods-notification__content { padding-top: var(--ods-spacing-component-1); }
+.ods-banner .ods-notification__texts { padding-top: 0; }
