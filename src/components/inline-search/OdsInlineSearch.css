@@ -1,0 +1,74 @@
+/* ODS Inline Search – values taken from the Figma bindings (48282:8956) */
+.ods-inline-search {
+  display: flex; flex-direction: column; justify-content: center; gap: var(--ods-spacing-component-4); box-sizing: border-box; width: 100%;
+  padding: var(--ods-spacing-component-4) 0;
+  background: var(--ods-colours-basic-background);
+  border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke);
+  border-radius: 36px; /* Figma raw radius 36 – no token */
+  cursor: text;
+}
+.ods-inline-search--small { gap: 0; padding: 0; border-radius: 28px; /* Figma raw radius 28 – no token */ }
+.ods-inline-search:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-inline-search:focus-within { background: var(--ods-colours-basic-background); }
+.ods-inline-search:has(.ods-inline-search__input:focus-visible) { outline: var(--ods-sizing-component-2) solid var(--ods-colours-basic-stroke); outline-offset: var(--ods-spacing-component-2); }
+.ods-inline-search--disabled,
+.ods-inline-search--disabled:hover { cursor: default; background: var(--ods-colours-interaction-states-disabled-background-disabled); border-color: var(--ods-colours-interaction-states-disabled-stroke-disabled); }
+
+.ods-inline-search__field { display: flex; align-items: center; gap: var(--ods-spacing-component-4); min-height: var(--ods-sizing-component-14); padding: 0 var(--ods-spacing-component-3) 0 var(--ods-spacing-component-7); }
+.ods-inline-search__content { display: flex; flex: 1 1 auto; align-items: center; min-width: 0; }
+.ods-inline-search__input {
+  flex: 1 1 auto; min-width: 0; margin: 0; padding: 0; border: 0; outline: none; background: none; appearance: none;
+  color: var(--ods-colours-basic-text); caret-color: var(--ods-colours-basic-accent);
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+}
+.ods-inline-search--small .ods-inline-search__input {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-inline-search__input::-webkit-search-cancel-button { appearance: none; }
+.ods-inline-search__input::placeholder { color: var(--ods-colours-basic-text-recessive); opacity: 1; }
+.ods-inline-search__input:focus::placeholder { color: transparent; }
+.ods-inline-search--submitted:hover .ods-inline-search__input { color: var(--ods-colours-interaction-states-hover-text-hover); }
+.ods-inline-search--disabled .ods-inline-search__input::placeholder { color: var(--ods-colours-interaction-states-disabled-text-recessive-disabled); }
+
+.ods-inline-search__actions { display: flex; flex: none; align-items: center; }
+.ods-inline-search__icon,
+.ods-inline-search__icon-button {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14); color: var(--ods-colours-basic-text);
+}
+.ods-inline-search--disabled .ods-inline-search__icon { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-inline-search__icon-button { padding: 0; border: 0; border-radius: var(--ods-radius-full); background: none; cursor: pointer; }
+.ods-inline-search__icon-button:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-inline-search__icon-button:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-inline-search__icon-button:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); }
+
+.ods-inline-search__results { display: flex; flex-direction: column; gap: var(--ods-spacing-component-5); padding: 0 var(--ods-spacing-component-4) var(--ods-spacing-component-4); cursor: default; }
+.ods-inline-search__results[hidden] { display: none; }
+.ods-inline-search--small .ods-inline-search__results { gap: var(--ods-spacing-component-3); padding-bottom: var(--ods-spacing-component-5); }
+.ods-inline-search__divider { padding: 0 var(--ods-spacing-component-4); }
+.ods-inline-search__group { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-inline-search__group-label {
+  padding: var(--ods-spacing-component-2) var(--ods-spacing-component-4) 0; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+}
+.ods-inline-search__items { display: flex; flex-direction: column; gap: var(--ods-spacing-component-1); }
+.ods-inline-search__item {
+  display: flex; align-items: center; gap: var(--ods-spacing-component-3); box-sizing: border-box;
+  min-height: var(--ods-sizing-minimum-tappable-area); padding: var(--ods-spacing-component-4);
+  border-radius: var(--ods-radius-small); color: var(--ods-colours-basic-text); cursor: pointer;
+}
+.ods-inline-search__item:hover,
+.ods-inline-search__item--active { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-inline-search__item:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-inline-search__item--active { outline: var(--ods-sizing-component-2) solid var(--ods-colours-basic-stroke); outline-offset: var(--ods-spacing-component-2); }
+.ods-inline-search__item-icon { display: inline-flex; flex: none; align-items: center; justify-content: center; width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); border-radius: var(--ods-radius-full); }
+.ods-inline-search__item-icon .ods-icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
+.ods-inline-search__item-label {
+  min-width: 0; overflow: hidden; text-overflow: ellipsis; text-wrap: nowrap;
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-inline-search__item-recessive { color: var(--ods-colours-basic-text-recessive); }
