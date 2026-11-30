@@ -1,0 +1,938 @@
+{
+  "ok": true,
+  "scenarios": 70,
+  "variables": 8764,
+  "compared": 613480,
+  "mismatches": 0,
+  "ms": 8090,
+  "samples": [],
+  "results": [
+    {
+      "scenario": "default",
+      "chain": [
+        {}
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=aperitif",
+      "chain": [
+        {
+          ".secondary": "aperitif"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=basketball",
+      "chain": [
+        {
+          ".secondary": "basketball"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=cheddar",
+      "chain": [
+        {
+          ".secondary": "cheddar"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=dandelion",
+      "chain": [
+        {
+          ".secondary": "dandelion"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=egg",
+      "chain": [
+        {
+          ".secondary": "egg"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=frog",
+      "chain": [
+        {
+          ".secondary": "frog"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=guacamole",
+      "chain": [
+        {
+          ".secondary": "guacamole"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=hummingbird",
+      "chain": [
+        {
+          ".secondary": "hummingbird"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=iguana",
+      "chain": [
+        {
+          ".secondary": "iguana"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=jacuzzi",
+      "chain": [
+        {
+          ".secondary": "jacuzzi"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=kingfisher",
+      "chain": [
+        {
+          ".secondary": "kingfisher"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=lagoon",
+      "chain": [
+        {
+          ".secondary": "lagoon"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=macaw",
+      "chain": [
+        {
+          ".secondary": "macaw"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=nebula",
+      "chain": [
+        {
+          ".secondary": "nebula"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".secondary=orchid",
+      "chain": [
+        {
+          ".secondary": "orchid"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".breakpoint=S Mobile",
+      "chain": [
+        {
+          ".breakpoint": "S Mobile"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".breakpoint=M Tablet",
+      "chain": [
+        {
+          ".breakpoint": "M Tablet"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".breakpoint=L Laptop",
+      "chain": [
+        {
+          ".breakpoint": "L Laptop"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".breakpoint=XL Desktop",
+      "chain": [
+        {
+          ".breakpoint": "XL Desktop"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".breakpoint=XXL Large Desktop",
+      "chain": [
+        {
+          ".breakpoint": "XXL Large Desktop"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".mode=light",
+      "chain": [
+        {
+          ".mode": "light"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".mode=dark",
+      "chain": [
+        {
+          ".mode": "dark"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "_restricted=unrestricted",
+      "chain": [
+        {
+          "_restricted": "unrestricted"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "_restricted=to-neutral",
+      "chain": [
+        {
+          "_restricted": "to-neutral"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "_restricted=to-neutral-and-magenta",
+      "chain": [
+        {
+          "_restricted": "to-neutral-and-magenta"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "_restricted=to-neutral-and-secondary",
+      "chain": [
+        {
+          "_restricted": "to-neutral-and-secondary"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".scheme=neutral",
+      "chain": [
+        {
+          ".scheme": "neutral"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".scheme=inverted",
+      "chain": [
+        {
+          ".scheme": "inverted"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".scheme=white",
+      "chain": [
+        {
+          ".scheme": "white"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".scheme=black",
+      "chain": [
+        {
+          ".scheme": "black"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".scheme=magenta",
+      "chain": [
+        {
+          ".scheme": "magenta"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".scheme=secondary",
+      "chain": [
+        {
+          ".scheme": "secondary"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".section=normal",
+      "chain": [
+        {
+          ".section": "normal"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".section=subtle",
+      "chain": [
+        {
+          ".section": "subtle"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".card=not-a-card",
+      "chain": [
+        {
+          ".card": "not-a-card"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".card=neutral-card",
+      "chain": [
+        {
+          ".card": "neutral-card"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".card=magenta-card",
+      "chain": [
+        {
+          ".card": "magenta-card"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".card=secondary-card",
+      "chain": [
+        {
+          ".card": "secondary-card"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": ".card=secondary-card-subtle",
+      "chain": [
+        {
+          ".card": "secondary-card-subtle"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#1",
+      "chain": [
+        {
+          ".secondary": "basketball"
+        },
+        {
+          ".scheme": "magenta",
+          ".card": "not-a-card"
+        },
+        {
+          ".breakpoint": "L Laptop"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#2",
+      "chain": [
+        {
+          ".secondary": "macaw",
+          ".card": "neutral-card"
+        },
+        {
+          ".section": "normal",
+          ".secondary": "cheddar"
+        },
+        {
+          ".secondary": "macaw",
+          ".scheme": "inverted"
+        },
+        {
+          ".scheme": "secondary",
+          ".secondary": "iguana"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#3",
+      "chain": [
+        {
+          ".card": "neutral-card"
+        },
+        {
+          ".card": "neutral-card",
+          "_restricted": "to-neutral-and-magenta"
+        },
+        {
+          ".scheme": "secondary"
+        },
+        {
+          ".breakpoint": "XXL Large Desktop",
+          ".mode": "dark"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#4",
+      "chain": [
+        {
+          ".mode": "dark"
+        },
+        {
+          ".mode": "dark"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#5",
+      "chain": [
+        {
+          ".breakpoint": "S Mobile",
+          ".mode": "light"
+        },
+        {
+          ".mode": "dark",
+          ".breakpoint": "L Laptop"
+        },
+        {
+          "_restricted": "unrestricted",
+          ".secondary": "macaw",
+          ".section": "normal"
+        },
+        {
+          ".breakpoint": "XL Desktop",
+          ".section": "subtle"
+        },
+        {
+          ".scheme": "secondary",
+          ".section": "subtle",
+          ".secondary": "aperitif"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#6",
+      "chain": [
+        {
+          ".card": "magenta-card",
+          ".secondary": "basketball"
+        },
+        {
+          ".card": "secondary-card-subtle"
+        },
+        {
+          ".card": "neutral-card"
+        },
+        {
+          ".card": "secondary-card",
+          ".section": "normal"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#7",
+      "chain": [
+        {
+          "_restricted": "to-neutral-and-secondary"
+        },
+        {
+          ".scheme": "neutral"
+        },
+        {
+          ".mode": "dark",
+          ".section": "normal"
+        },
+        {
+          ".scheme": "black",
+          ".breakpoint": "M Tablet",
+          ".card": "secondary-card-subtle"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#8",
+      "chain": [
+        {
+          ".scheme": "secondary"
+        },
+        {
+          ".secondary": "guacamole",
+          ".scheme": "white"
+        },
+        {
+          ".section": "normal",
+          ".mode": "dark",
+          ".scheme": "magenta"
+        },
+        {
+          ".scheme": "inverted",
+          "_restricted": "to-neutral",
+          ".secondary": "nebula"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#9",
+      "chain": [
+        {
+          ".scheme": "magenta",
+          ".mode": "dark"
+        },
+        {
+          ".breakpoint": "XL Desktop"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#10",
+      "chain": [
+        {
+          ".secondary": "macaw",
+          ".mode": "dark"
+        },
+        {
+          ".section": "normal",
+          ".scheme": "inverted"
+        },
+        {
+          ".section": "normal"
+        },
+        {
+          "_restricted": "to-neutral-and-secondary"
+        },
+        {
+          ".secondary": "cheddar"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#11",
+      "chain": [
+        {
+          ".scheme": "black",
+          "_restricted": "to-neutral",
+          ".breakpoint": "XXL Large Desktop"
+        },
+        {
+          ".scheme": "magenta"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#12",
+      "chain": [
+        {
+          ".breakpoint": "S Mobile",
+          ".secondary": "frog"
+        },
+        {
+          ".card": "secondary-card"
+        },
+        {
+          ".section": "subtle"
+        },
+        {
+          ".scheme": "inverted"
+        },
+        {
+          ".secondary": "guacamole"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#13",
+      "chain": [
+        {
+          ".mode": "light"
+        },
+        {
+          ".scheme": "neutral"
+        },
+        {
+          ".section": "normal"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#14",
+      "chain": [
+        {
+          ".card": "secondary-card-subtle",
+          "_restricted": "to-neutral-and-secondary"
+        },
+        {
+          ".section": "normal",
+          ".card": "not-a-card"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#15",
+      "chain": [
+        {
+          ".breakpoint": "S Mobile",
+          "_restricted": "unrestricted"
+        },
+        {
+          ".secondary": "basketball"
+        },
+        {
+          ".secondary": "aperitif",
+          ".scheme": "magenta"
+        },
+        {
+          ".card": "magenta-card",
+          ".section": "subtle"
+        },
+        {
+          ".section": "subtle",
+          "_restricted": "to-neutral-and-magenta"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#16",
+      "chain": [
+        {
+          ".scheme": "white",
+          ".section": "subtle"
+        },
+        {
+          ".section": "subtle",
+          ".mode": "dark"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#17",
+      "chain": [
+        {
+          ".card": "secondary-card-subtle"
+        },
+        {
+          ".section": "normal",
+          "_restricted": "to-neutral-and-secondary"
+        },
+        {
+          ".scheme": "magenta",
+          ".card": "secondary-card-subtle"
+        },
+        {
+          "_restricted": "unrestricted"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#18",
+      "chain": [
+        {
+          "_restricted": "to-neutral"
+        },
+        {
+          ".card": "secondary-card",
+          "_restricted": "to-neutral"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#19",
+      "chain": [
+        {
+          "_restricted": "unrestricted"
+        },
+        {
+          ".mode": "light",
+          ".card": "secondary-card",
+          ".breakpoint": "M Tablet"
+        },
+        {
+          "_restricted": "unrestricted",
+          ".mode": "dark"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#20",
+      "chain": [
+        {
+          ".secondary": "guacamole",
+          ".mode": "dark"
+        },
+        {
+          ".scheme": "magenta",
+          ".breakpoint": "M Tablet"
+        },
+        {
+          ".secondary": "iguana",
+          ".scheme": "neutral",
+          ".card": "secondary-card"
+        },
+        {
+          ".breakpoint": "XXL Large Desktop",
+          ".secondary": "guacamole"
+        },
+        {
+          ".breakpoint": "L Laptop"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#21",
+      "chain": [
+        {
+          ".secondary": "frog",
+          ".breakpoint": "L Laptop"
+        },
+        {
+          ".scheme": "black"
+        },
+        {
+          ".secondary": "jacuzzi"
+        },
+        {
+          ".scheme": "magenta"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#22",
+      "chain": [
+        {
+          ".breakpoint": "S Mobile"
+        },
+        {
+          ".breakpoint": "L Laptop",
+          ".section": "subtle",
+          ".card": "neutral-card"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#23",
+      "chain": [
+        {
+          ".breakpoint": "XXL Large Desktop"
+        },
+        {
+          ".mode": "dark"
+        },
+        {
+          ".mode": "light",
+          ".secondary": "kingfisher",
+          "_restricted": "to-neutral-and-secondary"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#24",
+      "chain": [
+        {
+          ".breakpoint": "L Laptop",
+          ".secondary": "aperitif"
+        },
+        {
+          "_restricted": "to-neutral-and-magenta",
+          ".card": "not-a-card"
+        },
+        {
+          ".secondary": "guacamole",
+          ".section": "normal"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#25",
+      "chain": [
+        {
+          ".breakpoint": "XL Desktop"
+        },
+        {
+          ".mode": "dark",
+          ".scheme": "inverted"
+        },
+        {
+          "_restricted": "to-neutral",
+          ".section": "subtle"
+        },
+        {
+          ".section": "normal"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#26",
+      "chain": [
+        {
+          "_restricted": "unrestricted"
+        },
+        {
+          ".card": "not-a-card",
+          ".mode": "dark"
+        },
+        {
+          "_restricted": "unrestricted"
+        },
+        {
+          ".mode": "light",
+          "_restricted": "to-neutral-and-secondary"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#27",
+      "chain": [
+        {
+          "_restricted": "unrestricted",
+          ".secondary": "jacuzzi",
+          ".card": "neutral-card"
+        },
+        {
+          ".section": "normal",
+          ".scheme": "black"
+        },
+        {
+          ".secondary": "lagoon"
+        },
+        {
+          ".scheme": "neutral"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#28",
+      "chain": [
+        {
+          ".section": "normal"
+        },
+        {
+          ".secondary": "nebula",
+          "_restricted": "to-neutral"
+        },
+        {
+          "_restricted": "to-neutral-and-magenta"
+        },
+        {
+          ".section": "subtle",
+          ".mode": "dark"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#29",
+      "chain": [
+        {
+          ".scheme": "magenta",
+          "_restricted": "to-neutral-and-magenta"
+        },
+        {
+          ".mode": "light",
+          ".scheme": "neutral"
+        }
+      ],
+      "mismatches": 0
+    },
+    {
+      "scenario": "nested#30",
+      "chain": [
+        {
+          ".section": "normal",
+          ".card": "secondary-card",
+          "_restricted": "to-neutral"
+        },
+        {
+          ".section": "normal",
+          ".mode": "light",
+          ".breakpoint": "XXL Large Desktop"
+        },
+        {
+          "_restricted": "to-neutral-and-magenta"
+        },
+        {
+          ".secondary": "egg"
+        },
+        {
+          ".card": "magenta-card",
+          ".section": "normal",
+          "_restricted": "to-neutral-and-magenta"
+        }
+      ],
+      "mismatches": 0
+    }
+  ]
+}

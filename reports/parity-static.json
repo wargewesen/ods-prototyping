@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "stats": {
+    "A": {
+      "collections": 14,
+      "variables": 8764
+    },
+    "B": {
+      "cssVariables": 8764,
+      "valuesChecked": 35067
+    },
+    "C": {
+      "publicTokens": 396,
+      "keyMap": 8764
+    }
+  },
+  "problems": {
+    "A": [],
+    "B": [],
+    "C": []
+  }
+}
