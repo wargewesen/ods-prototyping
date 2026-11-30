@@ -1,0 +1,28 @@
+/* ODS Avatar – values taken 1:1 from the Figma bindings */
+.ods-avatar {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; flex: none; vertical-align: middle;
+  border-radius: var(--ods-radius-full); color: var(--ods-colours-basic-text);
+}
+.ods-avatar--large { width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14); }
+.ods-avatar--medium { width: var(--ods-sizing-component-13); height: var(--ods-sizing-component-13); }
+.ods-avatar--small { width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); }
+.ods-avatar__image { display: block; width: 100%; height: 100%; border-radius: var(--ods-radius-full); object-fit: cover; }
+.ods-avatar__background { position: absolute; inset: 0; border-radius: var(--ods-radius-full); background: var(--ods-colours-shades-accents-accent-secondary-subtle); }
+.ods-avatar__icon, .ods-avatar__initials { position: relative; }
+.ods-avatar--large .ods-avatar__icon { width: var(--ods-sizing-component-12); height: var(--ods-sizing-component-12); }
+.ods-avatar__initials { white-space: nowrap; text-align: center; }
+.ods-avatar--large .ods-avatar__initials {
+  font-family: var(--ods-typography-body-l-font-family), sans-serif;
+  font-size: var(--ods-typography-body-l-size); font-weight: var(--ods-typography-body-l-weight);
+  line-height: var(--ods-typography-body-l-line-height); letter-spacing: var(--ods-typography-body-l-letter-spacing);
+}
+.ods-avatar--medium .ods-avatar__initials, .ods-avatar--small .ods-avatar__initials {
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+/* Badge position (top-right, overlapping) */
+.ods-avatar__badge { position: absolute; }
+.ods-avatar--large .ods-avatar__badge { top: calc(var(--ods-sizing-component-2) * -1); left: calc(100% - var(--ods-sizing-component-6)); }
+.ods-avatar--medium .ods-avatar__badge { top: calc(var(--ods-sizing-component-2) * -1); left: calc(100% - var(--ods-sizing-component-6)); }
+.ods-avatar--small .ods-avatar__badge { top: 0; left: calc(100% - var(--ods-sizing-component-4) + var(--ods-sizing-component-2)); }
