@@ -1,0 +1,15 @@
+/* ODS Tabs – values from Figma bindings (65778:11040). Outer padding-block is raw 6px in Figma. */
+.ods-tabs { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); box-sizing: border-box; max-width: 100%; }
+.ods-tabs--fill { width: 100%; }
+.ods-tabs__bar { position: relative; display: flex; align-items: center; padding-block: calc(var(--ods-spacing-component-2) + var(--ods-spacing-component-1)); }
+.ods-tabs__scroll { flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.ods-tabs__scroll::-webkit-scrollbar { display: none; }
+.ods-tabs__tab-bar { position: relative; display: inline-flex; flex-direction: column; min-width: 100%; }
+.ods-tabs--hug .ods-tabs__tab-bar { min-width: 0; }
+.ods-tabs__divider {
+  position: absolute; left: 0; right: 0; bottom: 0; height: var(--ods-sizing-component-3);
+  background: var(--ods-colours-interaction-states-disabled-background-disabled); border-radius: var(--ods-radius-extra-small);
+}
+.ods-tabs__list { position: relative; display: flex; align-items: flex-end; gap: var(--ods-spacing-component-6); }
+.ods-tabs__nav { flex: none; z-index: 1; }
+.ods-tabs__panel:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); }

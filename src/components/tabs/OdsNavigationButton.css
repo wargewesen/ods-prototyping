@@ -1,0 +1,8 @@
+/* [Sub] ODS Navigation Button Large / Small */
+.ods-navigation-button { position: relative; display: inline-flex; align-items: center; justify-content: center; background: var(--ods-colours-basic-background); }
+.ods-navigation-button__indicator {
+  position: absolute; left: 50%; transform: translateX(-50%); pointer-events: none;
+  width: var(--ods-sizing-component-3); height: var(--ods-sizing-component-3); border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-accent);
+}
+.ods-navigation-button--large .ods-navigation-button__indicator { bottom: var(--ods-spacing-component-4); }
+.ods-navigation-button--small .ods-navigation-button__indicator { bottom: var(--ods-spacing-component-2); }

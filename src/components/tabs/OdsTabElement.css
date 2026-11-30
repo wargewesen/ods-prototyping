@@ -1,0 +1,36 @@
+/* [Sub] ODS Tab Element Large / Small – values from Figma bindings */
+.ods-tab-element {
+  all: unset; box-sizing: border-box; cursor: pointer; position: relative; flex: none;
+  display: inline-flex; flex-direction: column; justify-content: flex-end; align-items: center;
+  min-width: var(--ods-sizing-minimum-tappable-area); color: var(--ods-colours-basic-text);
+}
+.ods-tab-element--large { min-height: var(--ods-sizing-component-15); gap: var(--ods-spacing-component-3); }
+.ods-tab-element--small { min-height: var(--ods-sizing-minimum-tappable-area); gap: var(--ods-spacing-component-2); }
+.ods-tab-element--fill { flex: 1 1 0; }
+
+.ods-tab-element__content { display: inline-flex; align-items: center; justify-content: center; gap: var(--ods-spacing-component-3); padding: var(--ods-spacing-component-3) 0; }
+.ods-tab-element__label { text-align: center; }
+.ods-tab-element--large .ods-tab-element__label {
+  font-family: var(--ods-typography-subtitle-font-family), system-ui, sans-serif; font-size: var(--ods-typography-subtitle-size);
+  line-height: var(--ods-typography-subtitle-line-height); font-weight: var(--ods-typography-subtitle-weight); letter-spacing: var(--ods-typography-subtitle-letter-spacing);
+}
+.ods-tab-element--small .ods-tab-element__label {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-tab-element--large .ods-tab-element__icon { width: var(--ods-sizing-component-9); height: var(--ods-sizing-component-9); }
+.ods-tab-element--small .ods-tab-element__icon { width: var(--ods-sizing-component-7); height: var(--ods-sizing-component-7); }
+.ods-tab-element__badge { flex: none; }
+.ods-tab-element__line { display: block; align-self: stretch; height: var(--ods-sizing-component-3); border-radius: var(--ods-radius-extra-small); }
+
+/* Selected */
+.ods-tab-element--selected { color: var(--ods-colours-basic-text-dominant); }
+.ods-tab-element--selected .ods-tab-element__line { background: var(--ods-colours-basic-accent); }
+/* States */
+.ods-tab-element:hover { color: var(--ods-colours-interaction-states-hover-text-dominant-hover); }
+.ods-tab-element--selected:hover .ods-tab-element__line { background: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-tab-element:active { color: var(--ods-colours-interaction-states-pressed-text-dominant-pressed); }
+.ods-tab-element--selected:active .ods-tab-element__line { background: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-tab-element:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: 0; border-radius: var(--ods-sizing-component-2); }
+.ods-tab-element:disabled { cursor: not-allowed; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-tab-element:disabled .ods-tab-element__line { background: none; }
