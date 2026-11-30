@@ -1,0 +1,14 @@
+/* ODS List Row Controls – values taken 1:1 from the Figma bindings */
+.ods-list-row-controls { gap: var(--ods-spacing-component-3); padding-inline: var(--ods-spacing-component-7) var(--ods-spacing-component-6); border-radius: var(--ods-radius-medium); }
+.ods-list-row-controls__content { display: flex; align-items: center; gap: var(--ods-spacing-component-3); flex: 1 1 0; min-width: 0; }
+.ods-list-row-controls .ods-list-row__col { padding-block: var(--ods-spacing-component-4); }
+.ods-list-row-controls__input { position: absolute; width: var(--ods-sizing-component-1); height: var(--ods-sizing-component-1); margin: 0; opacity: 0; pointer-events: none; }
+.ods-list-row-controls--disabled { cursor: default; }
+.ods-list-row-controls--disabled .ods-list-row__title { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-list-row-controls--disabled .ods-list-row__body { color: var(--ods-colours-interaction-states-disabled-text-recessive-disabled); }
+.ods-list-row-controls--disabled .ods-list-row__lead--icon { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-list-row-controls--disabled .ods-list-row__lead--image { opacity: 0.5; }
+.ods-list-row-controls--read-only:has(input:focus-visible) {
+  outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+  outline-offset: calc(var(--ods-spacing-component-3) - var(--ods-strokes-2));
+}
