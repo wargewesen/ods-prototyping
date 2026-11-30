@@ -6,12 +6,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const inputValue = instance.getString("Input Value#19941:0")
-const prefix2 = instance.getString("Prefix#25734:0")
-const showPrefix3 = instance.getBoolean("Show Prefix#25734:12")
+const inputValue = instance.getString("Input Value")
+const prefix2 = instance.getString("Prefix")
+const showPrefix3 = instance.getBoolean("Show Prefix")
 
 export default {
-  example: figma.code`<OdsSliderInputField${inputValue !== undefined && inputValue !== "\u0000" ? (/["{}<>\n]/.test(inputValue) ? ` inputValue={${JSON.stringify(inputValue)}}` : ` inputValue="${inputValue}"`) : ''}${prefix2 !== undefined && prefix2 !== "€" ? (/["{}<>\n]/.test(prefix2) ? ` prefix={${JSON.stringify(prefix2)}}` : ` prefix="${prefix2}"`) : ''}${showPrefix3 ? '' : ' showPrefix={false}'} />`,
+  example: figma.code`<OdsSliderInputField${inputValue !== undefined && String(inputValue) !== "\u0000" ? figma.code` inputValue="${inputValue}"` : ''}${prefix2 !== undefined && String(prefix2) !== "€" ? figma.code` prefix="${prefix2}"` : ''}${showPrefix3 ? '' : ' showPrefix={false}'} />`,
   imports: ['import { OdsSliderInputField } from "@ods/components"'],
   id: 'ods-slider-input-field',
   metadata: { nestable: true },

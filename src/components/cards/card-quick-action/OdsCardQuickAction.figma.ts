@@ -6,7 +6,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const contentSlotSwap = true ? instance.getInstanceSwap("Content Slot#7516:6") : null
+const contentSlotSwap = true ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot = contentSlotSwap && contentSlotSwap.type === 'INSTANCE' ? contentSlotSwap.executeTemplate().example : undefined
 const size2 = instance.getEnum("Size", { "Small": "small", "Medium": "medium" })
 const filled3 = instance.getEnum("Filled", { "True": true, "False": false })

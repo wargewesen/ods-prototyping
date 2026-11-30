@@ -6,8 +6,8 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showLogo = instance.getBoolean("Show Logo#4349:0")
-const contentSlot2Swap = true ? instance.getInstanceSwap("Content Slot#4349:9") : null
+const showLogo = instance.getBoolean("Show Logo")
+const contentSlot2Swap = true ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot2 = contentSlot2Swap && contentSlot2Swap.type === 'INSTANCE' ? contentSlot2Swap.executeTemplate().example : undefined
 const type3 = instance.getEnum("Type", { "Bottom Image": "bottom-image", "Top Image": "top-image", "No Image": "no-image" })
 const subtle4 = instance.getEnum("Subtle", { "True": true, "False": false })

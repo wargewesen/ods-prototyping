@@ -6,7 +6,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#7409:0")
+const label = instance.getString("Label")
 const size2 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const selected3 = instance.getEnum("Selected", { "True": true, "False": false })
 const loading4 = instance.getEnum("Loading", { "True": true, "False": false })
@@ -14,7 +14,7 @@ const disabled5 = instance.getEnum("Disabled", { "True": true, "False": false })
 const readOnly6 = instance.getEnum("Read Only", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsSwitch${label !== undefined && label !== "Switch Label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${size2 !== undefined && String(size2) !== "large" ? ` size="${size2}"` : ''}${selected3 ? ' selected' : ''}${loading4 ? ' loading' : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
+  example: figma.code`<OdsSwitch${label !== undefined && String(label) !== "Switch Label" ? figma.code` label="${label}"` : ''}${size2 !== undefined && String(size2) !== "large" ? ` size="${size2}"` : ''}${selected3 ? ' selected' : ''}${loading4 ? ' loading' : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
   imports: ['import { OdsSwitch } from "@ods/components"'],
   id: 'ods-switch',
   metadata: { nestable: true },

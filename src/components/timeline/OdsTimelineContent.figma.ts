@@ -5,15 +5,15 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showMainText = instance.getBoolean("Show Main Text#5052:82")
-const mainLeftText2 = instance.getString("Main Left Text#5052:83")
-const mainRightText3 = instance.getString("Main Right Text#5052:84")
-const description4 = instance.getString("Description#5052:85")
-const showMainRightText5 = instance.getBoolean("Show Main Right Text#5052:88")
-const showDescription6 = instance.getBoolean("Show Description#5052:89")
+const showMainText = instance.getBoolean("Show Main Text")
+const mainLeftText2 = instance.getString("Main Left Text")
+const mainRightText3 = instance.getString("Main Right Text")
+const description4 = instance.getString("Description")
+const showMainRightText5 = instance.getBoolean("Show Main Right Text")
+const showDescription6 = instance.getBoolean("Show Description")
 
 export default {
-  example: figma.code`<OdsTimelineContent${showMainText ? '' : ' showMainText={false}'}${mainLeftText2 !== undefined && mainLeftText2 !== "Left Text" ? (/["{}<>\n]/.test(mainLeftText2) ? ` mainLeftText={${JSON.stringify(mainLeftText2)}}` : ` mainLeftText="${mainLeftText2}"`) : ''}${mainRightText3 !== undefined && mainRightText3 !== "Right Text" ? (/["{}<>\n]/.test(mainRightText3) ? ` mainRightText={${JSON.stringify(mainRightText3)}}` : ` mainRightText="${mainRightText3}"`) : ''}${description4 !== undefined && description4 !== "Description" ? (/["{}<>\n]/.test(description4) ? ` description={${JSON.stringify(description4)}}` : ` description="${description4}"`) : ''}${showMainRightText5 ? '' : ' showMainRightText={false}'}${showDescription6 ? '' : ' showDescription={false}'} />`,
+  example: figma.code`<OdsTimelineContent${showMainText ? '' : ' showMainText={false}'}${mainLeftText2 !== undefined && String(mainLeftText2) !== "Left Text" ? figma.code` mainLeftText="${mainLeftText2}"` : ''}${mainRightText3 !== undefined && String(mainRightText3) !== "Right Text" ? figma.code` mainRightText="${mainRightText3}"` : ''}${description4 !== undefined && String(description4) !== "Description" ? figma.code` description="${description4}"` : ''}${showMainRightText5 ? '' : ' showMainRightText={false}'}${showDescription6 ? '' : ' showDescription={false}'} />`,
   imports: ['import { OdsTimelineContent } from "@ods/components"'],
   id: 'ods-timeline-content',
   metadata: { nestable: true },

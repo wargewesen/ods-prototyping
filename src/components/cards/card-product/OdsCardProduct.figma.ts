@@ -6,28 +6,28 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showColourSwatches = instance.getBoolean("Show Colour Swatches#2082:5")
-const imageSlot2Swap = true ? instance.getInstanceSwap("Image Slot#2082:10") : null
+const showColourSwatches = instance.getBoolean("Show Colour Swatches")
+const imageSlot2Swap = true ? instance.getInstanceSwap("Image Slot") : null
 const imageSlot2 = imageSlot2Swap && imageSlot2Swap.type === 'INSTANCE' ? imageSlot2Swap.executeTemplate().example : undefined
-const contentSlot3Swap = true ? instance.getInstanceSwap("Content Slot#2109:5") : null
+const contentSlot3Swap = true ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot3 = contentSlot3Swap && contentSlot3Swap.type === 'INSTANCE' ? contentSlot3Swap.executeTemplate().example : undefined
-const priceSlot4Swap = instance.getBoolean("Show Price Slot#2109:15") ? instance.getInstanceSwap("Price Slot#2109:10") : null
+const priceSlot4Swap = instance.getBoolean("Show Price Slot") ? instance.getInstanceSwap("Price Slot") : null
 const priceSlot4 = priceSlot4Swap && priceSlot4Swap.type === 'INSTANCE' ? priceSlot4Swap.executeTemplate().example : undefined
-const showPriceSlot5 = instance.getBoolean("Show Price Slot#2109:15")
-const showContent6 = instance.getBoolean("Show Content#2109:20")
-const showActionsSlot7 = instance.getBoolean("Show Actions Slot#2109:25")
-const actionsSlot8Swap = instance.getBoolean("Show Actions Slot#2109:25") ? instance.getInstanceSwap("Actions Slot#2109:30") : null
+const showPriceSlot5 = instance.getBoolean("Show Price Slot")
+const showContent6 = instance.getBoolean("Show Content")
+const showActionsSlot7 = instance.getBoolean("Show Actions Slot")
+const actionsSlot8Swap = instance.getBoolean("Show Actions Slot") ? instance.getInstanceSwap("Actions Slot") : null
 const actionsSlot8 = actionsSlot8Swap && actionsSlot8Swap.type === 'INSTANCE' ? actionsSlot8Swap.executeTemplate().example : undefined
-const showFeatures9 = instance.getBoolean("Show Features#2109:35")
-const featuresSlot10Swap = true ? instance.getInstanceSwap("Features Slot#2109:40") : null
+const showFeatures9 = instance.getBoolean("Show Features")
+const featuresSlot10Swap = true ? instance.getInstanceSwap("Features Slot") : null
 const featuresSlot10 = featuresSlot10Swap && featuresSlot10Swap.type === 'INSTANCE' ? featuresSlot10Swap.executeTemplate().example : undefined
-const showEnergyLabel11 = instance.getBoolean("Show Energy Label#2522:0")
-const topContentSlotSmall12Swap = true ? instance.getInstanceSwap("Top Content Slot Small#10105:0") : null
+const showEnergyLabel11 = instance.getBoolean("Show Energy Label")
+const topContentSlotSmall12Swap = true ? instance.getInstanceSwap("Top Content Slot Small") : null
 const topContentSlotSmall12 = topContentSlotSmall12Swap && topContentSlotSmall12Swap.type === 'INSTANCE' ? topContentSlotSmall12Swap.executeTemplate().example : undefined
-const showTopContent13 = instance.getBoolean("Show Top Content#10147:17")
-const topContentSlotLarge14Swap = true ? instance.getInstanceSwap("Top Content Slot Large#10147:34") : null
+const showTopContent13 = instance.getBoolean("Show Top Content")
+const topContentSlotLarge14Swap = true ? instance.getInstanceSwap("Top Content Slot Large") : null
 const topContentSlotLarge14 = topContentSlotLarge14Swap && topContentSlotLarge14Swap.type === 'INSTANCE' ? topContentSlotLarge14Swap.executeTemplate().example : undefined
-const energyLabelSlot15Swap = true ? instance.getInstanceSwap("Energy Label Slot#10626:78") : null
+const energyLabelSlot15Swap = true ? instance.getInstanceSwap("Energy Label Slot") : null
 const energyLabelSlot15 = energyLabelSlot15Swap && energyLabelSlot15Swap.type === 'INSTANCE' ? energyLabelSlot15Swap.executeTemplate().example : undefined
 const size16 = instance.getEnum("Size", { "Small-H": "small-h", "Small-V": "small-v", "Medium": "medium", "Large": "large" })
 

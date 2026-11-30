@@ -5,14 +5,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showThumbnail = instance.getBoolean("Show Thumbnail#7624:0")
-const label2 = instance.getString("Label#7624:3")
-const loading3 = instance.getBoolean("Loading#17916:0")
+const showThumbnail = instance.getBoolean("Show Thumbnail")
+const label2 = instance.getString("Label")
+const loading3 = instance.getBoolean("Loading")
 const type4 = instance.getEnum("Type", { "Extended": "extended", "Simple": "simple" })
 const subtle5 = instance.getEnum("Subtle", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsFileUpload${showThumbnail ? '' : ' showThumbnail={false}'}${label2 !== undefined && label2 !== "Filename" ? (/["{}<>\n]/.test(label2) ? ` label={${JSON.stringify(label2)}}` : ` label="${label2}"`) : ''}${loading3 ? '' : ' loading={false}'}${type4 !== undefined && String(type4) !== "extended" ? ` type="${type4}"` : ''}${subtle5 ? ' subtle' : ''} />`,
+  example: figma.code`<OdsFileUpload${showThumbnail ? '' : ' showThumbnail={false}'}${label2 !== undefined && String(label2) !== "Filename" ? figma.code` label="${label2}"` : ''}${loading3 ? '' : ' loading={false}'}${type4 !== undefined && String(type4) !== "extended" ? ` type="${type4}"` : ''}${subtle5 ? ' subtle' : ''} />`,
   imports: ['import { OdsFileUpload } from "@ods/components"'],
   id: 'ods-file-upload',
   metadata: { nestable: true },

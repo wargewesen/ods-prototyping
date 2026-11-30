@@ -6,7 +6,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#897:31")
+const label = instance.getString("Label")
 const size2 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const mode3 = instance.getEnum("Mode", { "Standard": "standard", "Informative": "informative", "Error": "error" })
 const selected4 = instance.getEnum("Selected", { "Unselected": "unselected", "Selected": "selected", "Indeterminate": "indeterminate" })
@@ -14,7 +14,7 @@ const disabled5 = instance.getEnum("Disabled", { "True": true, "False": false })
 const readOnly6 = instance.getEnum("Read Only", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsCheckbox${label !== undefined && label !== "Checkbox label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${size2 !== undefined && String(size2) !== "large" ? ` size="${size2}"` : ''}${mode3 !== undefined && String(mode3) !== "standard" ? ` mode="${mode3}"` : ''}${selected4 !== undefined && String(selected4) !== "\u0000" ? ` selected="${selected4}"` : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
+  example: figma.code`<OdsCheckbox${label !== undefined && String(label) !== "Checkbox label" ? figma.code` label="${label}"` : ''}${size2 !== undefined && String(size2) !== "large" ? ` size="${size2}"` : ''}${mode3 !== undefined && String(mode3) !== "standard" ? ` mode="${mode3}"` : ''}${selected4 !== undefined && String(selected4) !== "\u0000" ? ` selected="${selected4}"` : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
   imports: ['import { OdsCheckbox } from "@ods/components"'],
   id: 'ods-checkbox',
   metadata: { nestable: true },

@@ -6,11 +6,11 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const slot = true ? instance.getSlot("Slot#15:3") : undefined
-const bottomContentSlot2 = instance.getBoolean("Show Bottom Content Slot#220:130327") ? instance.getSlot("Bottom Content Slot#220:367") : undefined
-const showBottomContentSlot3 = instance.getBoolean("Show Bottom Content Slot#220:130327")
-const showAnchoredImageSlot4 = instance.getBoolean("Show Anchored Image Slot#405:0")
-const anchoredImageSlot5 = instance.getBoolean("Show Anchored Image Slot#405:0") ? instance.getSlot("Anchored Image Slot#908:31") : undefined
+const slot = true ? instance.getSlot("Slot") : undefined
+const bottomContentSlot2 = instance.getBoolean("Show Bottom Content Slot") ? instance.getSlot("Bottom Content Slot") : undefined
+const showBottomContentSlot3 = instance.getBoolean("Show Bottom Content Slot")
+const showAnchoredImageSlot4 = instance.getBoolean("Show Anchored Image Slot")
+const anchoredImageSlot5 = instance.getBoolean("Show Anchored Image Slot") ? instance.getSlot("Anchored Image Slot") : undefined
 const type6 = instance.getEnum("Type", { "Filled": "filled", "Outline": "outline" })
 const selectType7 = instance.getEnum("Select Type", { "Control": "control", "Checkmark": "checkmark" })
 const controlPosition8 = instance.getEnum("Control Position", { "Right": "right", "Left": "left" })

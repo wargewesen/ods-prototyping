@@ -5,11 +5,11 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const productName = instance.getString("Product Name#9079:0")
-const productPrice2 = instance.getString("Product Price#9079:1")
+const productName = instance.getString("Product Name")
+const productPrice2 = instance.getString("Product Price")
 
 export default {
-  example: figma.code`<OdsCardFeaturePreferredContent${productName !== undefined && productName !== "Product Name" ? (/["{}<>\n]/.test(productName) ? ` productName={${JSON.stringify(productName)}}` : ` productName="${productName}"`) : ''}${productPrice2 !== undefined && productPrice2 !== "0,00 €" ? (/["{}<>\n]/.test(productPrice2) ? ` productPrice={${JSON.stringify(productPrice2)}}` : ` productPrice="${productPrice2}"`) : ''} />`,
+  example: figma.code`<OdsCardFeaturePreferredContent${productName !== undefined && String(productName) !== "Product Name" ? figma.code` productName="${productName}"` : ''}${productPrice2 !== undefined && String(productPrice2) !== "0,00 €" ? figma.code` productPrice="${productPrice2}"` : ''} />`,
   imports: ['import { OdsCardFeaturePreferredContent } from "@ods/components"'],
   id: 'ods-card-feature-preferred-content',
   metadata: { nestable: true },

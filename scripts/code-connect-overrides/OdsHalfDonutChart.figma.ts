@@ -8,12 +8,12 @@ import figma from 'figma'
 const instance = figma.selectedInstance
 
 const sections = instance.getEnum('Sections', { '1': 1, '2': 2, '3': 3 })
-const showSlots = instance.getBoolean('Show Slices Slot#12253:0')
-const showTextSlot = instance.getBoolean('Show Text Slot#12723:0')
+const showSlots = instance.getBoolean('Show Slices Slot')
+const showTextSlot = instance.getBoolean('Show Text Slot')
 const thickness = instance.getEnum('Thickness', { 'Thick': 'thick', 'Thin': 'thin' })
-const slot1 = showSlots ? instance.getSlot('Content Slot 1#12251:522') : undefined
-const slot2 = showSlots ? instance.getSlot('Content Slot 2#12251:535') : undefined
-const slot3 = showSlots ? instance.getSlot('Content Slot 3#12251:548') : undefined
+const slot1 = showSlots ? instance.getSlot('Content Slot 1') : undefined
+const slot2 = showSlots ? instance.getSlot('Content Slot 2') : undefined
+const slot3 = showSlots ? instance.getSlot('Content Slot 3') : undefined
 const item = (n: number, slot: ReturnType<typeof instance.getSlot>) => n <= (sections ?? 0) ? figma.code`{ label: "Section ${n}", value: 1${slot ? figma.code`, content: <>${slot}</>` : ''} }, ` : ''
 
 export default {

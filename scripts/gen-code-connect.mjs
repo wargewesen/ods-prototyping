@@ -8,6 +8,7 @@
 //
 // Mapping follows docs/COMPONENTS.md: Figma "Show Left Icon" -> showLeftIcon, Variant options -> kebab-case,
 // True/False variants -> booleans, State -> CSS (omitted), icon swaps -> OdsIconName, slots -> ReactNode.
+// Figma's template runtime looks properties up by NAME ("Label"), not by key ("Label#2644:0").
 // Only props that exist on the component are emitted; everything else is reported (reports/code-connect.json).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,6 +17,10 @@ const IMPORT_FROM = '@ods/components';
 const map = JSON.parse(fs.readFileSync('figma/component-map.json', 'utf8'));
 const figmaProps = JSON.parse(fs.readFileSync('figma/properties.json', 'utf8'));
 const codeProps = JSON.parse(fs.readFileSync('reports/code-props.json', 'utf8'));
+// Swapped icons: the runtime handle's .name is the ORIGINAL layer name ("Happy Person"), so the icon is
+// resolved from handle.symbolId via figma/icon-symbols.json (local ids of the ODS icon library components).
+const ICONS = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('figma/icon-symbols.json', 'utf8'))).map(([id, v]) => [id, v.icon]));
+const ICON_TABLE = `const ICONS: Record<string, string> = ${JSON.stringify(ICONS)}`;
 
 const camel = (s) => s.replace(/\*/g, '').trim().split(/[^A-Za-z0-9]+/).filter(Boolean).map((w, i) => (i === 0 ? w[0].toLowerCase() + w.slice(1) : w[0].toUpperCase() + w.slice(1))).join('');
 const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9+]/g, '');
@@ -50,6 +55,7 @@ for (const m of map.components) {
   const fp = figmaProps[m.figma.nodeId] || [];
   const cp = codeProps[m.code.name] || {};
   const lines = []; // template body statements
+  let usesIcons = false;
   const attrs = []; // figma.code fragments for attributes
   const used = []; const omitted = [];
   const showFor = new Map(); // swap/slot name -> boolean figma prop gating it
@@ -66,7 +72,7 @@ for (const m of map.components) {
 
     if (p.type === 'VARIANT' && isBoolVariant(p.options) && c.kind === 'boolean') {
       const t = p.options.find((o) => /^true$/i.test(o)); const f = p.options.find((o) => /^false$/i.test(o));
-      lines.push(`const ${id} = instance.getEnum(${jsStr(p.key)}, { ${jsStr(t)}: true, ${jsStr(f)}: false })`);
+      lines.push(`const ${id} = instance.getEnum(${jsStr(p.name)}, { ${jsStr(t)}: true, ${jsStr(f)}: false })`);
       const def = codeDefault === 'true';
       attrs.push(def ? `\${${id} ? '' : ' ${prop}={false}'}` : `\${${id} ? ' ${prop}' : ''}`);
       used.push(p.name); continue;
@@ -87,7 +93,7 @@ for (const m of map.components) {
       }
       if (bad.length) omitted.push({ prop: p.name, reason: `options without a code value: ${bad.join(', ')}` });
       if (!pairs.length) continue;
-      lines.push(`const ${id} = instance.getEnum(${jsStr(p.key)}, { ${pairs.map(([o, val]) => `${jsStr(o)}: ${val.n !== undefined ? val.n : jsStr(val.s)}`).join(', ')} })`);
+      lines.push(`const ${id} = instance.getEnum(${jsStr(p.name)}, { ${pairs.map(([o, val]) => `${jsStr(o)}: ${val.n !== undefined ? val.n : jsStr(val.s)}`).join(', ')} })`);
       const defVal = codeDefault;
       const isNum = pairs.some(([, val]) => val.n !== undefined);
       const emit = isNum ? `\` ${prop}={\${${id}}}\`` : `\` ${prop}="\${${id}}"\``;
@@ -96,29 +102,31 @@ for (const m of map.components) {
     }
     if (p.type === 'BOOLEAN') {
       if (c.kind !== 'boolean') { omitted.push({ prop: p.name, reason: `code prop ${prop} is ${c.kind}, not boolean` }); continue; }
-      lines.push(`const ${id} = instance.getBoolean(${jsStr(p.key)})`);
+      lines.push(`const ${id} = instance.getBoolean(${jsStr(p.name)})`);
       const def = codeDefault === undefined ? !!p.default : codeDefault === 'true';
       attrs.push(def ? `\${${id} ? '' : ' ${prop}={false}'}` : `\${${id} ? ' ${prop}' : ''}`);
       used.push(p.name); continue;
     }
     if (p.type === 'TEXT') {
       if (!['node', 'string', 'number', 'enum'].includes(c.kind)) { omitted.push({ prop: p.name, reason: `code prop ${prop} is ${c.kind}` }); continue; }
-      lines.push(`const ${id} = instance.getString(${jsStr(p.key)})`);
-      if (c.kind === 'number') attrs.push(`\${${id} !== '' && !isNaN(Number(${id})) ? \` ${prop}={\${Number(${id})}}\` : ''}`);
-      else attrs.push(`\${${id} !== undefined && ${id} !== ${jsStr(codeDefault ?? '\u0000')} ? (/["{}<>\\n]/.test(${id}) ? \` ${prop}={\${JSON.stringify(${id})}}\` : \` ${prop}="\${${id}}"\`) : ''}`);
+      lines.push(`const ${id} = instance.getString(${jsStr(p.name)})`);
+      // getString() returns a text *section* in Figma's runtime – always interpolate it inside figma.code
+      if (c.kind === 'number') attrs.push(`\${${id} !== undefined ? figma.code\` ${prop}={Number("\${${id}}")}\` : ''}`);
+      else attrs.push(`\${${id} !== undefined && String(${id}) !== ${jsStr(codeDefault ?? '\u0000')} ? figma.code\` ${prop}="\${${id}}"\` : ''}`);
       used.push(p.name); continue;
     }
     const gate = showFor.get(norm(p.name)) || (/icon/i.test(p.name) ? fp.find((b) => b.type === 'BOOLEAN' && /icon/i.test(b.name) && !/^show /i.test(b.name)) : null);
-    const gateExpr = gate ? `instance.getBoolean(${jsStr(gate.key)})` : 'true';
+    const gateExpr = gate ? `instance.getBoolean(${jsStr(gate.name)})` : 'true';
     if (p.type === 'INSTANCE_SWAP') {
       if (c.kind === 'string' || c.kind === 'enum') { // icon name (OdsIconName)
-        lines.push(`const ${id}Swap = instance.getInstanceSwap(${jsStr(p.key)})`); // icon name: no show-gate (Left/Right/Icon Only all use it); default is filtered below
-        lines.push(`const ${id} = ${id}Swap && ${id}Swap.type === 'INSTANCE' ? ${id}Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined`);
+        lines.push(`const ${id}Swap = instance.getInstanceSwap(${jsStr(p.name)})`); // icon name: no show-gate (Left/Right/Icon Only all use it); default is filtered below
+        usesIcons = true;
+        lines.push(`const ${id} = ${id}Swap && ${id}Swap.type === 'INSTANCE' ? (ICONS[${id}Swap.symbolId] || ${id}Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined`);
         attrs.push(`\${${id} && ${id} !== ${jsStr(codeDefault ?? '\u0000')} ? \` ${prop}="\${${id}}"\` : ''}`);
         used.push(p.name); continue;
       }
       if (c.kind === 'node') {
-        lines.push(`const ${id}Swap = ${gateExpr} ? instance.getInstanceSwap(${jsStr(p.key)}) : null`);
+        lines.push(`const ${id}Swap = ${gateExpr} ? instance.getInstanceSwap(${jsStr(p.name)}) : null`);
         lines.push(`const ${id} = ${id}Swap && ${id}Swap.type === 'INSTANCE' ? ${id}Swap.executeTemplate().example : undefined`);
         attrs.push(`\${${id} ? figma.code\` ${prop}={\${${id}}}\` : ''}`);
         used.push(p.name); continue;
@@ -127,7 +135,7 @@ for (const m of map.components) {
     }
     if (p.type === 'SLOT') {
       if (c.kind !== 'node') { omitted.push({ prop: p.name, reason: `code prop ${prop} is ${c.kind}` }); continue; }
-      lines.push(`const ${id} = ${gateExpr} ? instance.getSlot(${jsStr(p.key)}) : undefined`);
+      lines.push(`const ${id} = ${gateExpr} ? instance.getSlot(${jsStr(p.name)}) : undefined`);
       attrs.push(`\${${id} ? figma.code\` ${prop}={<>\${${id}}</>}\` : ''}`);
       used.push(p.name); continue;
     }
@@ -150,7 +158,7 @@ for (const m of map.components) {
 // GENERATED by scripts/gen-code-connect.mjs – Figma "${m.figma.name}" (${m.figma.page}) → ${name}
 ${omitted.length ? omitted.map((o) => `// not mapped: "${o.prop}" – ${o.reason}`).join('\n') + '\n' : ''}import figma from 'figma'
 const instance = figma.selectedInstance
-
+${usesIcons ? ICON_TABLE + '\n' : ''}
 ${lines.join('\n')}
 
 export default {

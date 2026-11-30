@@ -5,14 +5,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const title = instance.getBoolean("Title#5906:0")
-const supportMessage2 = instance.getBoolean("Support Message#5906:9")
-const titleText3 = instance.getString("Title Text#6111:0")
+const title = instance.getBoolean("Title")
+const supportMessage2 = instance.getBoolean("Support Message")
+const titleText3 = instance.getString("Title Text")
 const size4 = instance.getEnum("Size", { "Small": "small", "Large": "large" })
 const listItems5 = instance.getEnum("List items", { "2": "2", "3": "3", "4": "4", "5": "5" })
 
 export default {
-  example: figma.code`<OdsRadioGroup${title ? '' : ' title={false}'}${supportMessage2 ? '' : ' supportMessage={false}'}${titleText3 !== undefined && titleText3 !== "Title" ? (/["{}<>\n]/.test(titleText3) ? ` titleText={${JSON.stringify(titleText3)}}` : ` titleText="${titleText3}"`) : ''}${size4 !== undefined && String(size4) !== "large" ? ` size="${size4}"` : ''}${listItems5 !== undefined && String(listItems5) !== "5" ? ` listItems="${listItems5}"` : ''} />`,
+  example: figma.code`<OdsRadioGroup${title ? '' : ' title={false}'}${supportMessage2 ? '' : ' supportMessage={false}'}${titleText3 !== undefined && String(titleText3) !== "Title" ? figma.code` titleText="${titleText3}"` : ''}${size4 !== undefined && String(size4) !== "large" ? ` size="${size4}"` : ''}${listItems5 !== undefined && String(listItems5) !== "5" ? ` listItems="${listItems5}"` : ''} />`,
   imports: ['import { OdsRadioGroup } from "@ods/components"'],
   id: 'ods-radio-group',
   metadata: { nestable: true },

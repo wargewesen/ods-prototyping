@@ -5,10 +5,10 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const headerSlot = true ? instance.getSlot("Header Slot#56:1") : undefined
-const contentSlot2 = true ? instance.getSlot("Content Slot#3825:20") : undefined
-const showActionSlot3 = instance.getBoolean("Show Action Slot#3825:23")
-const actionSlot4 = instance.getBoolean("Show Action Slot#3825:23") ? instance.getSlot("Action Slot#3825:25") : undefined
+const headerSlot = true ? instance.getSlot("Header Slot") : undefined
+const contentSlot2 = true ? instance.getSlot("Content Slot") : undefined
+const showActionSlot3 = instance.getBoolean("Show Action Slot")
+const actionSlot4 = instance.getBoolean("Show Action Slot") ? instance.getSlot("Action Slot") : undefined
 const stickyButtons5 = instance.getEnum("Sticky Buttons", { "True": true, "False": false })
 const scrolled6 = instance.getEnum("Scrolled", { "True": true, "False": false })
 

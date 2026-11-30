@@ -1,0 +1,218 @@
+{
+ "108365:4": {
+  "icon": "collapse-down",
+  "variant": "Standard/Standard"
+ },
+ "65780:32368": {
+  "icon": "collapse-up",
+  "variant": "Standard/Standard"
+ },
+ "64511:22498": {
+  "icon": "success",
+  "variant": "Bold/Standard"
+ },
+ "64511:22987": {
+  "icon": "information",
+  "variant": "Bold/Standard"
+ },
+ "64511:22791": {
+  "icon": "warning",
+  "variant": "Bold/Standard"
+ },
+ "73836:22820": {
+  "icon": "error",
+  "variant": "Bold/Standard"
+ },
+ "64511:22506": {
+  "icon": "happy-person",
+  "variant": "Standard/Small"
+ },
+ "64511:23078": {
+  "icon": "right-condensed",
+  "variant": "Standard/Small"
+ },
+ "64511:22798": {
+  "icon": "user",
+  "variant": "Standard/Standard"
+ },
+ "64511:22688": {
+  "icon": "checkmark",
+  "variant": "Bold/Standard"
+ },
+ "73836:22818": {
+  "icon": "error",
+  "variant": "Standard/Standard"
+ },
+ "62304:22710": {
+  "icon": "arrow-right",
+  "variant": "Bold/Standard"
+ },
+ "64511:22686": {
+  "icon": "checkmark",
+  "variant": "Standard/Standard"
+ },
+ "64511:22689": {
+  "icon": "checkmark",
+  "variant": "Bold/Small"
+ },
+ "83786:1752": {
+  "icon": "image-file",
+  "variant": "Standard/Standard"
+ },
+ "64511:23013": {
+  "icon": "navigation-left",
+  "variant": "Standard/Small"
+ },
+ "64511:22488": {
+  "icon": "navigation-right",
+  "variant": "Standard/Small"
+ },
+ "64511:22876": {
+  "icon": "minus",
+  "variant": "Bold/Standard"
+ },
+ "64511:22583": {
+  "icon": "close",
+  "variant": "Bold/Small"
+ },
+ "73836:22809": {
+  "icon": "add",
+  "variant": "Standard/Standard"
+ },
+ "64511:22677": {
+  "icon": "history",
+  "variant": "Standard/Standard"
+ },
+ "64511:22571": {
+  "icon": "credit-card",
+  "variant": "Standard/Standard"
+ },
+ "74825:9785": {
+  "icon": "upload",
+  "variant": "Standard/Standard"
+ },
+ "74825:9794": {
+  "icon": "draft-file",
+  "variant": "Standard/Standard"
+ },
+ "64511:22505": {
+  "icon": "happy-person",
+  "variant": "Standard/Standard"
+ },
+ "64511:22489": {
+  "icon": "navigation-right",
+  "variant": "Bold/Standard"
+ },
+ "62304:22928": {
+  "icon": "home",
+  "variant": "Standard/Standard"
+ },
+ "64511:22487": {
+  "icon": "navigation-right",
+  "variant": "Standard/Standard"
+ },
+ "64511:22668": {
+  "icon": "search",
+  "variant": "Standard/Standard"
+ },
+ "64511:22901": {
+  "icon": "external-link",
+  "variant": "Standard/Standard"
+ },
+ "64511:22902": {
+  "icon": "external-link",
+  "variant": "Standard/Small"
+ },
+ "64511:22670": {
+  "icon": "search",
+  "variant": "Bold/Standard"
+ },
+ "64511:22582": {
+  "icon": "close",
+  "variant": "Bold/Standard"
+ },
+ "64511:22985": {
+  "icon": "information",
+  "variant": "Standard/Standard"
+ },
+ "64511:22874": {
+  "icon": "minus",
+  "variant": "Standard/Standard"
+ },
+ "64511:22687": {
+  "icon": "checkmark",
+  "variant": "Standard/Small"
+ },
+ "64511:23077": {
+  "icon": "right-condensed",
+  "variant": "Standard/Standard"
+ },
+ "64511:22523": {
+  "icon": "phone",
+  "variant": "Standard/Standard"
+ },
+ "64511:22976": {
+  "icon": "more",
+  "variant": "Standard/Standard"
+ },
+ "64511:22994": {
+  "icon": "refresh",
+  "variant": "Standard/Standard"
+ },
+ "64511:22790": {
+  "icon": "warning",
+  "variant": "Standard/Small"
+ },
+ "64511:22497": {
+  "icon": "success",
+  "variant": "Standard/Small"
+ },
+ "64511:22517": {
+  "icon": "high-priority",
+  "variant": "Bold/Small"
+ },
+ "64511:22652": {
+  "icon": "star",
+  "variant": "Bold/Standard"
+ },
+ "64511:22650": {
+  "icon": "star",
+  "variant": "Standard/Standard"
+ },
+ "64511:22507": {
+  "icon": "happy-person",
+  "variant": "Bold/Standard"
+ },
+ "73836:22846": {
+  "icon": "lock",
+  "variant": "Standard/Small"
+ },
+ "64511:22988": {
+  "icon": "information",
+  "variant": "Bold/Small"
+ },
+ "73836:22821": {
+  "icon": "error",
+  "variant": "Bold/Small"
+ },
+ "64511:22499": {
+  "icon": "success",
+  "variant": "Bold/Small"
+ },
+ "64511:22883": {
+  "icon": "sort",
+  "variant": "Standard/Standard"
+ },
+ "64511:22659": {
+  "icon": "sort-indicator-down",
+  "variant": "Standard/Standard"
+ },
+ "64511:22762": {
+  "icon": "sort-indicator-up",
+  "variant": "Standard/Standard"
+ },
+ "64511:22580": {
+  "icon": "close",
+  "variant": "Standard/Standard"
+ }
+}

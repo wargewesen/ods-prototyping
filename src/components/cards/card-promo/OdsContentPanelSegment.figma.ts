@@ -5,11 +5,11 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const text = instance.getString("Text#2481:1")
-const showDivider2 = instance.getBoolean("Show Divider#6488:4")
+const text = instance.getString("Text")
+const showDivider2 = instance.getBoolean("Show Divider")
 
 export default {
-  example: figma.code`<OdsContentPanelSegment${text !== undefined && text !== "Segment text" ? (/["{}<>\n]/.test(text) ? ` text={${JSON.stringify(text)}}` : ` text="${text}"`) : ''}${showDivider2 ? '' : ' showDivider={false}'} />`,
+  example: figma.code`<OdsContentPanelSegment${text !== undefined && String(text) !== "Segment text" ? figma.code` text="${text}"` : ''}${showDivider2 ? '' : ' showDivider={false}'} />`,
   imports: ['import { OdsContentPanelSegment } from "@ods/components"'],
   id: 'ods-content-panel-segment',
   metadata: { nestable: true },

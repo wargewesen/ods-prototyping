@@ -5,17 +5,17 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showTitle = instance.getBoolean("Show Title#8219:40")
-const showText2 = instance.getBoolean("Show Text#8219:45")
-const showLinks3 = instance.getBoolean("Show Links#8219:50")
-const show2ndLink4 = instance.getBoolean("Show 2nd Link#8219:55")
-const showCloseButton5 = instance.getBoolean("Show Close Button#8219:60")
-const title6 = instance.getString("Title#8219:65")
-const text7 = instance.getString("Text#8219:70")
+const showTitle = instance.getBoolean("Show Title")
+const showText2 = instance.getBoolean("Show Text")
+const showLinks3 = instance.getBoolean("Show Links")
+const show2ndLink4 = instance.getBoolean("Show 2nd Link")
+const showCloseButton5 = instance.getBoolean("Show Close Button")
+const title6 = instance.getString("Title")
+const text7 = instance.getString("Text")
 const mode8 = instance.getEnum("Mode", { "Error": "error", "Warning": "warning", "Success": "success", "Informative": "informative" })
 
 export default {
-  example: figma.code`<OdsInlineNotification${showTitle ? '' : ' showTitle={false}'}${showText2 ? '' : ' showText={false}'}${showLinks3 ? '' : ' showLinks={false}'}${show2ndLink4 ? '' : ' show2ndLink={false}'}${showCloseButton5 ? '' : ' showCloseButton={false}'}${title6 !== undefined && title6 !== "\u0000" ? (/["{}<>\n]/.test(title6) ? ` title={${JSON.stringify(title6)}}` : ` title="${title6}"`) : ''}${text7 !== undefined && text7 !== "TEXT" ? (/["{}<>\n]/.test(text7) ? ` text={${JSON.stringify(text7)}}` : ` text="${text7}"`) : ''}${mode8 !== undefined && String(mode8) !== "error" ? ` mode="${mode8}"` : ''} />`,
+  example: figma.code`<OdsInlineNotification${showTitle ? '' : ' showTitle={false}'}${showText2 ? '' : ' showText={false}'}${showLinks3 ? '' : ' showLinks={false}'}${show2ndLink4 ? '' : ' show2ndLink={false}'}${showCloseButton5 ? '' : ' showCloseButton={false}'}${title6 !== undefined && String(title6) !== "\u0000" ? figma.code` title="${title6}"` : ''}${text7 !== undefined && String(text7) !== "TEXT" ? figma.code` text="${text7}"` : ''}${mode8 !== undefined && String(mode8) !== "error" ? ` mode="${mode8}"` : ''} />`,
   imports: ['import { OdsInlineNotification } from "@ods/components"'],
   id: 'ods-inline-notification',
   metadata: { nestable: true },

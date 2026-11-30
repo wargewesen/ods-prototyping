@@ -5,21 +5,22 @@
 // not mapped: "State" – interaction state – CSS (:hover/:active/:focus-visible)
 import figma from 'figma'
 const instance = figma.selectedInstance
+const ICONS: Record<string, string> = {"108365:4":"collapse-down","65780:32368":"collapse-up","64511:22498":"success","64511:22987":"information","64511:22791":"warning","73836:22820":"error","64511:22506":"happy-person","64511:23078":"right-condensed","64511:22798":"user","64511:22688":"checkmark","73836:22818":"error","62304:22710":"arrow-right","64511:22686":"checkmark","64511:22689":"checkmark","83786:1752":"image-file","64511:23013":"navigation-left","64511:22488":"navigation-right","64511:22876":"minus","64511:22583":"close","73836:22809":"add","64511:22677":"history","64511:22571":"credit-card","74825:9785":"upload","74825:9794":"draft-file","64511:22505":"happy-person","64511:22489":"navigation-right","62304:22928":"home","64511:22487":"navigation-right","64511:22668":"search","64511:22901":"external-link","64511:22902":"external-link","64511:22670":"search","64511:22582":"close","64511:22985":"information","64511:22874":"minus","64511:22687":"checkmark","64511:23077":"right-condensed","64511:22523":"phone","64511:22976":"more","64511:22994":"refresh","64511:22790":"warning","64511:22497":"success","64511:22517":"high-priority","64511:22652":"star","64511:22650":"star","64511:22507":"happy-person","73836:22846":"lock","64511:22988":"information","73836:22821":"error","64511:22499":"success","64511:22883":"sort","64511:22659":"sort-indicator-down","64511:22762":"sort-indicator-up","64511:22580":"close"}
 
-const showRightIcon = instance.getBoolean("Show Right Icon#556:0")
-const showLeftIcon2 = instance.getBoolean("Show Left Icon#556:2")
-const showCounter3 = instance.getBoolean("Show Counter#556:4")
-const labelText4 = instance.getString("Label Text#556:6")
-const inputText5 = instance.getString("Input Text#556:8")
-const showAsterisk6 = instance.getBoolean("Show Asterisk#615:18")
-const suffixText7 = instance.getString("Suffix Text#615:43")
-const showSuffixText8 = instance.getBoolean("Show Suffix Text#615:68")
-const prefixText9 = instance.getString("Prefix Text#615:93")
-const showPrefixText10 = instance.getBoolean("Show Prefix Text#615:118")
-const leftIconValue11Swap = instance.getInstanceSwap("Left Icon Value#615:159")
-const leftIconValue11 = leftIconValue11Swap && leftIconValue11Swap.type === 'INSTANCE' ? leftIconValue11Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined
-const counterText12 = instance.getString("Counter Text#673:123")
-const placeholderText13 = instance.getString("Placeholder Text#2270:0")
+const showRightIcon = instance.getBoolean("Show Right Icon")
+const showLeftIcon2 = instance.getBoolean("Show Left Icon")
+const showCounter3 = instance.getBoolean("Show Counter")
+const labelText4 = instance.getString("Label Text")
+const inputText5 = instance.getString("Input Text")
+const showAsterisk6 = instance.getBoolean("Show Asterisk")
+const suffixText7 = instance.getString("Suffix Text")
+const showSuffixText8 = instance.getBoolean("Show Suffix Text")
+const prefixText9 = instance.getString("Prefix Text")
+const showPrefixText10 = instance.getBoolean("Show Prefix Text")
+const leftIconValue11Swap = instance.getInstanceSwap("Left Icon Value")
+const leftIconValue11 = leftIconValue11Swap && leftIconValue11Swap.type === 'INSTANCE' ? (ICONS[leftIconValue11Swap.symbolId] || leftIconValue11Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined
+const counterText12 = instance.getString("Counter Text")
+const placeholderText13 = instance.getString("Placeholder Text")
 const size14 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const mode15 = instance.getEnum("Mode", { "Standard": "standard", "Error": "error", "Informative": "informative" })
 const showPlaceholder16 = instance.getEnum("Show Placeholder", { "True": true, "False": false })
@@ -28,7 +29,7 @@ const disabled18 = instance.getEnum("Disabled", { "True": true, "False": false }
 const readOnly19 = instance.getEnum("Read Only", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsTextField${showRightIcon ? ' showRightIcon' : ''}${showLeftIcon2 ? ' showLeftIcon' : ''}${showCounter3 ? ' showCounter' : ''}${labelText4 !== undefined && labelText4 !== "Label" ? (/["{}<>\n]/.test(labelText4) ? ` labelText={${JSON.stringify(labelText4)}}` : ` labelText="${labelText4}"`) : ''}${inputText5 !== undefined && inputText5 !== "\u0000" ? (/["{}<>\n]/.test(inputText5) ? ` inputText={${JSON.stringify(inputText5)}}` : ` inputText="${inputText5}"`) : ''}${showAsterisk6 ? ' showAsterisk' : ''}${suffixText7 !== undefined && suffixText7 !== "Kg" ? (/["{}<>\n]/.test(suffixText7) ? ` suffixText={${JSON.stringify(suffixText7)}}` : ` suffixText="${suffixText7}"`) : ''}${showSuffixText8 ? ' showSuffixText' : ''}${prefixText9 !== undefined && prefixText9 !== "€" ? (/["{}<>\n]/.test(prefixText9) ? ` prefixText={${JSON.stringify(prefixText9)}}` : ` prefixText="${prefixText9}"`) : ''}${showPrefixText10 ? ' showPrefixText' : ''}${leftIconValue11 && leftIconValue11 !== "credit-card" ? ` leftIconValue="${leftIconValue11}"` : ''}${counterText12 !== undefined && counterText12 !== "\u0000" ? (/["{}<>\n]/.test(counterText12) ? ` counterText={${JSON.stringify(counterText12)}}` : ` counterText="${counterText12}"`) : ''}${placeholderText13 !== undefined && placeholderText13 !== "Mask Placeholder" ? (/["{}<>\n]/.test(placeholderText13) ? ` placeholderText={${JSON.stringify(placeholderText13)}}` : ` placeholderText="${placeholderText13}"`) : ''}${size14 !== undefined && String(size14) !== "large" ? ` size="${size14}"` : ''}${mode15 !== undefined && String(mode15) !== "standard" ? ` mode="${mode15}"` : ''}${showPlaceholder16 ? ' showPlaceholder' : ''}${filled17 ? ' filled' : ''}${disabled18 ? ' disabled' : ''}${readOnly19 ? ' readOnly' : ''} />`,
+  example: figma.code`<OdsTextField${showRightIcon ? ' showRightIcon' : ''}${showLeftIcon2 ? ' showLeftIcon' : ''}${showCounter3 ? ' showCounter' : ''}${labelText4 !== undefined && String(labelText4) !== "Label" ? figma.code` labelText="${labelText4}"` : ''}${inputText5 !== undefined && String(inputText5) !== "\u0000" ? figma.code` inputText="${inputText5}"` : ''}${showAsterisk6 ? ' showAsterisk' : ''}${suffixText7 !== undefined && String(suffixText7) !== "Kg" ? figma.code` suffixText="${suffixText7}"` : ''}${showSuffixText8 ? ' showSuffixText' : ''}${prefixText9 !== undefined && String(prefixText9) !== "€" ? figma.code` prefixText="${prefixText9}"` : ''}${showPrefixText10 ? ' showPrefixText' : ''}${leftIconValue11 && leftIconValue11 !== "credit-card" ? ` leftIconValue="${leftIconValue11}"` : ''}${counterText12 !== undefined && String(counterText12) !== "\u0000" ? figma.code` counterText="${counterText12}"` : ''}${placeholderText13 !== undefined && String(placeholderText13) !== "Mask Placeholder" ? figma.code` placeholderText="${placeholderText13}"` : ''}${size14 !== undefined && String(size14) !== "large" ? ` size="${size14}"` : ''}${mode15 !== undefined && String(mode15) !== "standard" ? ` mode="${mode15}"` : ''}${showPlaceholder16 ? ' showPlaceholder' : ''}${filled17 ? ' filled' : ''}${disabled18 ? ' disabled' : ''}${readOnly19 ? ' readOnly' : ''} />`,
   imports: ['import { OdsTextField } from "@ods/components"'],
   id: 'ods-text-field',
   metadata: { nestable: true },

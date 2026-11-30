@@ -6,27 +6,27 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showImageSlot = instance.getBoolean("Show Image Slot#14:221")
-const imageSlotLarge2Swap = true ? instance.getInstanceSwap("Image Slot Large#392:12") : null
+const showImageSlot = instance.getBoolean("Show Image Slot")
+const imageSlotLarge2Swap = true ? instance.getInstanceSwap("Image Slot Large") : null
 const imageSlotLarge2 = imageSlotLarge2Swap && imageSlotLarge2Swap.type === 'INSTANCE' ? imageSlotLarge2Swap.executeTemplate().example : undefined
-const imageSlotMedium3Swap = true ? instance.getInstanceSwap("Image Slot Medium#392:37") : null
+const imageSlotMedium3Swap = true ? instance.getInstanceSwap("Image Slot Medium") : null
 const imageSlotMedium3 = imageSlotMedium3Swap && imageSlotMedium3Swap.type === 'INSTANCE' ? imageSlotMedium3Swap.executeTemplate().example : undefined
-const imageSlotSmall4Swap = true ? instance.getInstanceSwap("Image Slot Small#392:62") : null
+const imageSlotSmall4Swap = true ? instance.getInstanceSwap("Image Slot Small") : null
 const imageSlotSmall4 = imageSlotSmall4Swap && imageSlotSmall4Swap.type === 'INSTANCE' ? imageSlotSmall4Swap.executeTemplate().example : undefined
-const heading5 = instance.getString("Heading#16263:5")
-const showContent6 = instance.getBoolean("Show Content#16263:52")
-const showActionSlot7 = instance.getBoolean("Show Action Slot#16270:0")
-const actionSlot8Swap = instance.getBoolean("Show Action Slot#16270:0") ? instance.getInstanceSwap("Action Slot#16270:1") : null
+const heading5 = instance.getString("Heading")
+const showContent6 = instance.getBoolean("Show Content")
+const showActionSlot7 = instance.getBoolean("Show Action Slot")
+const actionSlot8Swap = instance.getBoolean("Show Action Slot") ? instance.getInstanceSwap("Action Slot") : null
 const actionSlot8 = actionSlot8Swap && actionSlot8Swap.type === 'INSTANCE' ? actionSlot8Swap.executeTemplate().example : undefined
-const label9 = instance.getString("Label#18891:0")
-const showLabel10 = instance.getBoolean("Show Label#18891:7")
-const contentSlot11Swap = true ? instance.getInstanceSwap("Content Slot#18897:14") : null
+const label9 = instance.getString("Label")
+const showLabel10 = instance.getBoolean("Show Label")
+const contentSlot11Swap = true ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot11 = contentSlot11Swap && contentSlot11Swap.type === 'INSTANCE' ? contentSlot11Swap.executeTemplate().example : undefined
 const size12 = instance.getEnum("Size", { "Large": "large", "Medium": "medium", "Small": "small" })
 const customHeight13 = instance.getEnum("Custom Height", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsCardAnchoredImage${showImageSlot ? '' : ' showImageSlot={false}'}${imageSlotLarge2 ? figma.code` imageSlotLarge={${imageSlotLarge2}}` : ''}${imageSlotMedium3 ? figma.code` imageSlotMedium={${imageSlotMedium3}}` : ''}${imageSlotSmall4 ? figma.code` imageSlotSmall={${imageSlotSmall4}}` : ''}${heading5 !== undefined && heading5 !== "Heading" ? (/["{}<>\n]/.test(heading5) ? ` heading={${JSON.stringify(heading5)}}` : ` heading="${heading5}"`) : ''}${showContent6 ? '' : ' showContent={false}'}${showActionSlot7 ? '' : ' showActionSlot={false}'}${actionSlot8 ? figma.code` actionSlot={${actionSlot8}}` : ''}${label9 !== undefined && label9 !== "Label" ? (/["{}<>\n]/.test(label9) ? ` label={${JSON.stringify(label9)}}` : ` label="${label9}"`) : ''}${showLabel10 ? '' : ' showLabel={false}'}${contentSlot11 ? figma.code` contentSlot={${contentSlot11}}` : ''}${size12 !== undefined && String(size12) !== "large" ? ` size="${size12}"` : ''}${customHeight13 ? ' customHeight' : ''} />`,
+  example: figma.code`<OdsCardAnchoredImage${showImageSlot ? '' : ' showImageSlot={false}'}${imageSlotLarge2 ? figma.code` imageSlotLarge={${imageSlotLarge2}}` : ''}${imageSlotMedium3 ? figma.code` imageSlotMedium={${imageSlotMedium3}}` : ''}${imageSlotSmall4 ? figma.code` imageSlotSmall={${imageSlotSmall4}}` : ''}${heading5 !== undefined && String(heading5) !== "Heading" ? figma.code` heading="${heading5}"` : ''}${showContent6 ? '' : ' showContent={false}'}${showActionSlot7 ? '' : ' showActionSlot={false}'}${actionSlot8 ? figma.code` actionSlot={${actionSlot8}}` : ''}${label9 !== undefined && String(label9) !== "Label" ? figma.code` label="${label9}"` : ''}${showLabel10 ? '' : ' showLabel={false}'}${contentSlot11 ? figma.code` contentSlot={${contentSlot11}}` : ''}${size12 !== undefined && String(size12) !== "large" ? ` size="${size12}"` : ''}${customHeight13 ? ' customHeight' : ''} />`,
   imports: ['import { OdsCardAnchoredImage } from "@ods/components"'],
   id: 'ods-card-anchored-image',
   metadata: { nestable: true },

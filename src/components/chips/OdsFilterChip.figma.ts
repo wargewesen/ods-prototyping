@@ -6,13 +6,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#4984:0")
+const label = instance.getString("Label")
 const expanded2 = instance.getEnum("Expanded", { "True": true, "False": false })
 const selected3 = instance.getEnum("Selected", { "True": true, "False": false })
 const disabled4 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsFilterChip${label !== undefined && label !== "Filter" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${expanded2 ? ' expanded' : ''}${selected3 ? ' selected' : ''}${disabled4 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsFilterChip${label !== undefined && String(label) !== "Filter" ? figma.code` label="${label}"` : ''}${expanded2 ? ' expanded' : ''}${selected3 ? ' selected' : ''}${disabled4 ? ' disabled' : ''} />`,
   imports: ['import { OdsFilterChip } from "@ods/components"'],
   id: 'ods-filter-chip',
   metadata: { nestable: true },

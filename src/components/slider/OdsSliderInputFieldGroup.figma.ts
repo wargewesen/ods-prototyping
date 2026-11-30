@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const labelMin = instance.getString("Label Min#1112:0")
-const labelMax2 = instance.getString("Label Max#1112:3")
+const labelMin = instance.getString("Label Min")
+const labelMax2 = instance.getString("Label Max")
 const variant3 = instance.getEnum("Variant", { "Single": "single", "Side by Side": "side-by-side", "Stacked": "stacked" })
 
 export default {
-  example: figma.code`<OdsSliderInputFieldGroup${labelMin !== undefined && labelMin !== "Label" ? (/["{}<>\n]/.test(labelMin) ? ` labelMin={${JSON.stringify(labelMin)}}` : ` labelMin="${labelMin}"`) : ''}${labelMax2 !== undefined && labelMax2 !== "Label" ? (/["{}<>\n]/.test(labelMax2) ? ` labelMax={${JSON.stringify(labelMax2)}}` : ` labelMax="${labelMax2}"`) : ''}${variant3 !== undefined && String(variant3) !== "single" ? ` variant="${variant3}"` : ''} />`,
+  example: figma.code`<OdsSliderInputFieldGroup${labelMin !== undefined && String(labelMin) !== "Label" ? figma.code` labelMin="${labelMin}"` : ''}${labelMax2 !== undefined && String(labelMax2) !== "Label" ? figma.code` labelMax="${labelMax2}"` : ''}${variant3 !== undefined && String(variant3) !== "single" ? ` variant="${variant3}"` : ''} />`,
   imports: ['import { OdsSliderInputFieldGroup } from "@ods/components"'],
   id: 'ods-slider-input-field-group',
   metadata: { nestable: true },

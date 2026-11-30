@@ -5,21 +5,22 @@
 // not mapped: "State" – interaction state – CSS (:hover/:active/:focus-visible)
 import figma from 'figma'
 const instance = figma.selectedInstance
+const ICONS: Record<string, string> = {"108365:4":"collapse-down","65780:32368":"collapse-up","64511:22498":"success","64511:22987":"information","64511:22791":"warning","73836:22820":"error","64511:22506":"happy-person","64511:23078":"right-condensed","64511:22798":"user","64511:22688":"checkmark","73836:22818":"error","62304:22710":"arrow-right","64511:22686":"checkmark","64511:22689":"checkmark","83786:1752":"image-file","64511:23013":"navigation-left","64511:22488":"navigation-right","64511:22876":"minus","64511:22583":"close","73836:22809":"add","64511:22677":"history","64511:22571":"credit-card","74825:9785":"upload","74825:9794":"draft-file","64511:22505":"happy-person","64511:22489":"navigation-right","62304:22928":"home","64511:22487":"navigation-right","64511:22668":"search","64511:22901":"external-link","64511:22902":"external-link","64511:22670":"search","64511:22582":"close","64511:22985":"information","64511:22874":"minus","64511:22687":"checkmark","64511:23077":"right-condensed","64511:22523":"phone","64511:22976":"more","64511:22994":"refresh","64511:22790":"warning","64511:22497":"success","64511:22517":"high-priority","64511:22652":"star","64511:22650":"star","64511:22507":"happy-person","73836:22846":"lock","64511:22988":"information","73836:22821":"error","64511:22499":"success","64511:22883":"sort","64511:22659":"sort-indicator-down","64511:22762":"sort-indicator-up","64511:22580":"close"}
 
-const showRightIcon = instance.getBoolean("Show Right Icon#20146:19")
-const showDescription2 = instance.getBoolean("Show Description#20431:0")
-const title3 = instance.getString("Title#23610:0")
-const description4 = instance.getString("Description#23610:37")
-const icon5Swap = instance.getInstanceSwap("Icon#24215:0")
-const icon5 = icon5Swap && icon5Swap.type === 'INSTANCE' ? icon5Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined
-const rightIcon6Swap = instance.getInstanceSwap("Right Icon#24248:28")
-const rightIcon6 = rightIcon6Swap && rightIcon6Swap.type === 'INSTANCE' ? rightIcon6Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined
+const showRightIcon = instance.getBoolean("Show Right Icon")
+const showDescription2 = instance.getBoolean("Show Description")
+const title3 = instance.getString("Title")
+const description4 = instance.getString("Description")
+const icon5Swap = instance.getInstanceSwap("Icon")
+const icon5 = icon5Swap && icon5Swap.type === 'INSTANCE' ? (ICONS[icon5Swap.symbolId] || icon5Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined
+const rightIcon6Swap = instance.getInstanceSwap("Right Icon")
+const rightIcon6 = rightIcon6Swap && rightIcon6Swap.type === 'INSTANCE' ? (ICONS[rightIcon6Swap.symbolId] || rightIcon6Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined
 const type7 = instance.getEnum("Type", { "Top Icon + Text": "top-icon-text", "Left Icon + Text": "left-icon-text", "Text Only": "text-only" })
 const variant8 = instance.getEnum("Variant", { "Filled": "filled", "Outline": "outline", "Ghost": "ghost" })
 const customWidth9 = instance.getEnum("Custom Width", { "Hug": "hug", "Fill": "fill" })
 
 export default {
-  example: figma.code`<OdsAiPrompt${showRightIcon ? '' : ' showRightIcon={false}'}${showDescription2 ? '' : ' showDescription={false}'}${title3 !== undefined && title3 !== "Title " ? (/["{}<>\n]/.test(title3) ? ` title={${JSON.stringify(title3)}}` : ` title="${title3}"`) : ''}${description4 !== undefined && description4 !== "Description text" ? (/["{}<>\n]/.test(description4) ? ` description={${JSON.stringify(description4)}}` : ` description="${description4}"`) : ''}${icon5 && icon5 !== "happy-person" ? ` icon="${icon5}"` : ''}${rightIcon6 && rightIcon6 !== "right-condensed" ? ` rightIcon="${rightIcon6}"` : ''}${type7 !== undefined && String(type7) !== "top-icon-text" ? ` type="${type7}"` : ''}${variant8 !== undefined && String(variant8) !== "filled" ? ` variant="${variant8}"` : ''}${customWidth9 !== undefined && String(customWidth9) !== "fill" ? ` customWidth="${customWidth9}"` : ''} />`,
+  example: figma.code`<OdsAiPrompt${showRightIcon ? '' : ' showRightIcon={false}'}${showDescription2 ? '' : ' showDescription={false}'}${title3 !== undefined && String(title3) !== "Title " ? figma.code` title="${title3}"` : ''}${description4 !== undefined && String(description4) !== "Description text" ? figma.code` description="${description4}"` : ''}${icon5 && icon5 !== "happy-person" ? ` icon="${icon5}"` : ''}${rightIcon6 && rightIcon6 !== "right-condensed" ? ` rightIcon="${rightIcon6}"` : ''}${type7 !== undefined && String(type7) !== "top-icon-text" ? ` type="${type7}"` : ''}${variant8 !== undefined && String(variant8) !== "filled" ? ` variant="${variant8}"` : ''}${customWidth9 !== undefined && String(customWidth9) !== "fill" ? ` customWidth="${customWidth9}"` : ''} />`,
   imports: ['import { OdsAiPrompt } from "@ods/components"'],
   id: 'ods-ai-prompt',
   metadata: { nestable: true },

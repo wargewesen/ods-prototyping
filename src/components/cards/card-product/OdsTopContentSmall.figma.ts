@@ -5,7 +5,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showProductCardTag = instance.getBoolean("Show Product Card Tag#10054:1")
+const showProductCardTag = instance.getBoolean("Show Product Card Tag")
 
 export default {
   example: figma.code`<OdsTopContentSmall${showProductCardTag ? '' : ' showProductCardTag={false}'} />`,

@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const notificationNumber = instance.getString("Notification Number#4144:0")
+const notificationNumber = instance.getString("Notification Number")
 const variant2 = instance.getEnum("Variant", { "Notification": "notification", "Neutral": "neutral" })
 const size3 = instance.getEnum("Size", { "Large": "large", "Small": "small", "Standard": "standard" })
 
 export default {
-  example: figma.code`<OdsBadgeNumber${notificationNumber !== undefined && notificationNumber !== "1" ? (/["{}<>\n]/.test(notificationNumber) ? ` notificationNumber={${JSON.stringify(notificationNumber)}}` : ` notificationNumber="${notificationNumber}"`) : ''}${variant2 !== undefined && String(variant2) !== "notification" ? ` variant="${variant2}"` : ''}${size3 !== undefined && String(size3) !== "large" ? ` size="${size3}"` : ''} />`,
+  example: figma.code`<OdsBadgeNumber${notificationNumber !== undefined && String(notificationNumber) !== "1" ? figma.code` notificationNumber="${notificationNumber}"` : ''}${variant2 !== undefined && String(variant2) !== "notification" ? ` variant="${variant2}"` : ''}${size3 !== undefined && String(size3) !== "large" ? ` size="${size3}"` : ''} />`,
   imports: ['import { OdsBadgeNumber } from "@ods/components"'],
   id: 'ods-badge-number',
   metadata: { nestable: true },

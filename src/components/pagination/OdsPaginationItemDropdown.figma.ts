@@ -6,15 +6,15 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const pageStart = instance.getString("Page Start#27334:77")
-const pageEnd2 = instance.getString("Page End#27334:96")
-const pageTotal3 = instance.getString("Page Total#27334:115")
+const pageStart = instance.getString("Page Start")
+const pageEnd2 = instance.getString("Page End")
+const pageTotal3 = instance.getString("Page Total")
 const variant4 = instance.getEnum("Variant", { "Single Page": "single-page", "Page Range": "page-range" })
 const expanded5 = instance.getEnum("Expanded", { "True": true, "False": false })
 const disabled6 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsPaginationItemDropdown${pageStart !== undefined && pageStart !== "1" ? (/["{}<>\n]/.test(pageStart) ? ` pageStart={${JSON.stringify(pageStart)}}` : ` pageStart="${pageStart}"`) : ''}${pageEnd2 !== undefined && pageEnd2 !== "10" ? (/["{}<>\n]/.test(pageEnd2) ? ` pageEnd={${JSON.stringify(pageEnd2)}}` : ` pageEnd="${pageEnd2}"`) : ''}${pageTotal3 !== undefined && pageTotal3 !== "100" ? (/["{}<>\n]/.test(pageTotal3) ? ` pageTotal={${JSON.stringify(pageTotal3)}}` : ` pageTotal="${pageTotal3}"`) : ''}${variant4 !== undefined && String(variant4) !== "single-page" ? ` variant="${variant4}"` : ''}${expanded5 ? ' expanded' : ''}${disabled6 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsPaginationItemDropdown${pageStart !== undefined && String(pageStart) !== "1" ? figma.code` pageStart="${pageStart}"` : ''}${pageEnd2 !== undefined && String(pageEnd2) !== "10" ? figma.code` pageEnd="${pageEnd2}"` : ''}${pageTotal3 !== undefined && String(pageTotal3) !== "100" ? figma.code` pageTotal="${pageTotal3}"` : ''}${variant4 !== undefined && String(variant4) !== "single-page" ? ` variant="${variant4}"` : ''}${expanded5 ? ' expanded' : ''}${disabled6 ? ' disabled' : ''} />`,
   imports: ['import { OdsPaginationItemDropdown } from "@ods/components"'],
   id: 'ods-pagination-item-dropdown',
   metadata: { nestable: true },

@@ -5,9 +5,9 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showOverflow = instance.getBoolean("Show Overflow#2046:0")
-const showPage22 = instance.getBoolean("Show Page 2#2046:4")
-const showPage33 = instance.getBoolean("Show Page 3#2046:6")
+const showOverflow = instance.getBoolean("Show Overflow")
+const showPage22 = instance.getBoolean("Show Page 2")
+const showPage33 = instance.getBoolean("Show Page 3")
 const items4 = instance.getEnum("Items", { "Current Page Only": "current-page-only", "Up To 4": "up-to-4" })
 
 export default {

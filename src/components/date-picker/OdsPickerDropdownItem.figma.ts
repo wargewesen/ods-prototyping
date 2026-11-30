@@ -6,12 +6,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#10564:67")
+const label = instance.getString("Label")
 const selected2 = instance.getEnum("Selected", { "True": true, "False": false })
 const disabled3 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsPickerDropdownItem${label !== undefined && label !== "Option" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${selected2 ? ' selected' : ''}${disabled3 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsPickerDropdownItem${label !== undefined && String(label) !== "Option" ? figma.code` label="${label}"` : ''}${selected2 ? ' selected' : ''}${disabled3 ? ' disabled' : ''} />`,
   imports: ['import { OdsPickerDropdownItem } from "@ods/components"'],
   id: 'ods-picker-dropdown-item',
   metadata: { nestable: true },

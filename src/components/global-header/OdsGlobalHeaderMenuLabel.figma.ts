@@ -6,12 +6,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#4875:0")
+const label = instance.getString("Label")
 const size2 = instance.getEnum("Size", { "Small": "small", "Standard": "standard" })
 const selected3 = instance.getEnum("Selected", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsGlobalHeaderMenuLabel${label !== undefined && label !== "Topic" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${size2 !== undefined && String(size2) !== "standard" ? ` size="${size2}"` : ''}${selected3 ? ' selected' : ''} />`,
+  example: figma.code`<OdsGlobalHeaderMenuLabel${label !== undefined && String(label) !== "Topic" ? figma.code` label="${label}"` : ''}${size2 !== undefined && String(size2) !== "standard" ? ` size="${size2}"` : ''}${selected3 ? ' selected' : ''} />`,
   imports: ['import { OdsGlobalHeaderMenuLabel } from "@ods/components"'],
   id: 'ods-global-header-menu-label',
   metadata: { nestable: true },

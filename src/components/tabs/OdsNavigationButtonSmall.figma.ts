@@ -5,7 +5,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const overflowIcon = instance.getBoolean("Overflow Icon#19713:0")
+const overflowIcon = instance.getBoolean("Overflow Icon")
 const overflowDirection2 = instance.getEnum("Overflow Direction", { "Left": "left", "Right": "right" })
 
 export default {

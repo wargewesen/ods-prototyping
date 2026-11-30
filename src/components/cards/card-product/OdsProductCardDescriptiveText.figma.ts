@@ -5,13 +5,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showDescription = instance.getBoolean("Show Description#355:1")
-const showSpecs2 = instance.getBoolean("Show Specs#355:3")
-const content3 = instance.getString("Content#15759:27")
-const heading4 = instance.getString("Heading#15759:29")
+const showDescription = instance.getBoolean("Show Description")
+const showSpecs2 = instance.getBoolean("Show Specs")
+const content3 = instance.getString("Content")
+const heading4 = instance.getString("Heading")
 
 export default {
-  example: figma.code`<OdsProductCardDescriptiveText${showDescription ? '' : ' showDescription={false}'}${showSpecs2 ? '' : ' showSpecs={false}'}${content3 !== undefined && content3 !== "text" ? (/["{}<>\n]/.test(content3) ? ` content={${JSON.stringify(content3)}}` : ` content="${content3}"`) : ''}${heading4 !== undefined && heading4 !== "Product Name" ? (/["{}<>\n]/.test(heading4) ? ` heading={${JSON.stringify(heading4)}}` : ` heading="${heading4}"`) : ''} />`,
+  example: figma.code`<OdsProductCardDescriptiveText${showDescription ? '' : ' showDescription={false}'}${showSpecs2 ? '' : ' showSpecs={false}'}${content3 !== undefined && String(content3) !== "text" ? figma.code` content="${content3}"` : ''}${heading4 !== undefined && String(heading4) !== "Product Name" ? figma.code` heading="${heading4}"` : ''} />`,
   imports: ['import { OdsProductCardDescriptiveText } from "@ods/components"'],
   id: 'ods-product-card-descriptive-text',
   metadata: { nestable: true },

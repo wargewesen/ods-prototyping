@@ -5,8 +5,8 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showHourScrollbar = instance.getBoolean("Show Hour Scrollbar#12910:1")
-const showMinuteScrollbar2 = instance.getBoolean("Show Minute Scrollbar#12910:4")
+const showHourScrollbar = instance.getBoolean("Show Hour Scrollbar")
+const showMinuteScrollbar2 = instance.getBoolean("Show Minute Scrollbar")
 
 export default {
   example: figma.code`<OdsTimePickerFlyoutLarge${showHourScrollbar ? ' showHourScrollbar' : ''}${showMinuteScrollbar2 ? ' showMinuteScrollbar' : ''} />`,

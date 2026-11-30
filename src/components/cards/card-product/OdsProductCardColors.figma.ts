@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showOverflowCount = instance.getBoolean("Show Overflow Count#4175:1")
-const additionalColors2 = instance.getString("Additional colors#4175:2")
+const showOverflowCount = instance.getBoolean("Show Overflow Count")
+const additionalColors2 = instance.getString("Additional colors")
 const numberOfColors3 = instance.getEnum("Number of Colors", { "4": "4", "5+": "5+", "3": "3", "1": "1", "2": "2" })
 
 export default {
-  example: figma.code`<OdsProductCardColors${showOverflowCount ? ' showOverflowCount' : ''}${additionalColors2 !== undefined && additionalColors2 !== "+3" ? (/["{}<>\n]/.test(additionalColors2) ? ` additionalColors={${JSON.stringify(additionalColors2)}}` : ` additionalColors="${additionalColors2}"`) : ''}${numberOfColors3 !== undefined && String(numberOfColors3) !== "3" ? ` numberOfColors="${numberOfColors3}"` : ''} />`,
+  example: figma.code`<OdsProductCardColors${showOverflowCount ? ' showOverflowCount' : ''}${additionalColors2 !== undefined && String(additionalColors2) !== "+3" ? figma.code` additionalColors="${additionalColors2}"` : ''}${numberOfColors3 !== undefined && String(numberOfColors3) !== "3" ? ` numberOfColors="${numberOfColors3}"` : ''} />`,
   imports: ['import { OdsProductCardColors } from "@ods/components"'],
   id: 'ods-product-card-colors',
   metadata: { nestable: true },

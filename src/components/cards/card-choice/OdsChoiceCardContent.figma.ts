@@ -5,11 +5,11 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const content = instance.getString("Content#8790:2")
-const title2 = instance.getString("Title#8790:3")
+const content = instance.getString("Content")
+const title2 = instance.getString("Title")
 
 export default {
-  example: figma.code`<OdsChoiceCardContent${content !== undefined && content !== "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl." ? (/["{}<>\n]/.test(content) ? ` content={${JSON.stringify(content)}}` : ` content="${content}"`) : ''}${title2 !== undefined && title2 !== "Heading" ? (/["{}<>\n]/.test(title2) ? ` title={${JSON.stringify(title2)}}` : ` title="${title2}"`) : ''} />`,
+  example: figma.code`<OdsChoiceCardContent${content !== undefined && String(content) !== "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl." ? figma.code` content="${content}"` : ''}${title2 !== undefined && String(title2) !== "Heading" ? figma.code` title="${title2}"` : ''} />`,
   imports: ['import { OdsChoiceCardContent } from "@ods/components"'],
   id: 'ods-choice-card-content',
   metadata: { nestable: true },

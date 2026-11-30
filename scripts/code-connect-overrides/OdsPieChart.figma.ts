@@ -7,14 +7,14 @@ import figma from 'figma'
 const instance = figma.selectedInstance
 
 const sections = instance.getEnum('Sections', { '1': 1, '2': 2, '3': 3, '4': 4, '5': 5, '6': 6, '7': 7 })
-const showSlots = instance.getBoolean('Show Slices Slots#12414:0')
-const slot1 = showSlots ? instance.getSlot('Content Slot 1#12413:0') : undefined
-const slot2 = showSlots ? instance.getSlot('Content Slot 2#12413:8') : undefined
-const slot3 = showSlots ? instance.getSlot('Content Slot 3#12413:16') : undefined
-const slot4 = showSlots ? instance.getSlot('Content Slot 4#12413:24') : undefined
-const slot5 = showSlots ? instance.getSlot('Content Slot 5#12413:32') : undefined
-const slot6 = showSlots ? instance.getSlot('Content Slot 6#12413:40') : undefined
-const slot7 = showSlots ? instance.getSlot('Content Slot 7#12413:48') : undefined
+const showSlots = instance.getBoolean('Show Slices Slots')
+const slot1 = showSlots ? instance.getSlot('Content Slot 1') : undefined
+const slot2 = showSlots ? instance.getSlot('Content Slot 2') : undefined
+const slot3 = showSlots ? instance.getSlot('Content Slot 3') : undefined
+const slot4 = showSlots ? instance.getSlot('Content Slot 4') : undefined
+const slot5 = showSlots ? instance.getSlot('Content Slot 5') : undefined
+const slot6 = showSlots ? instance.getSlot('Content Slot 6') : undefined
+const slot7 = showSlots ? instance.getSlot('Content Slot 7') : undefined
 const item = (n: number, slot: ReturnType<typeof instance.getSlot>) => n <= (sections ?? 0) ? figma.code`{ label: "Section ${n}", value: 1${slot ? figma.code`, content: <>${slot}</>` : ''} }, ` : ''
 
 export default {

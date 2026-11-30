@@ -5,10 +5,10 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const text = instance.getString("Text#20439:0")
+const text = instance.getString("Text")
 
 export default {
-  example: figma.code`<OdsTextBody${text !== undefined && text !== "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur blandit tempus porttitor. Integer posuere erat a ante venenatis dapibus" ? (/["{}<>\n]/.test(text) ? ` text={${JSON.stringify(text)}}` : ` text="${text}"`) : ''} />`,
+  example: figma.code`<OdsTextBody${text !== undefined && String(text) !== "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur blandit tempus porttitor. Integer posuere erat a ante venenatis dapibus" ? figma.code` text="${text}"` : ''} />`,
   imports: ['import { OdsTextBody } from "@ods/components"'],
   id: 'ods-text-body',
   metadata: { nestable: true },

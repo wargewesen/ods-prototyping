@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const title = instance.getString("Title#8651:1")
-const helperText2 = instance.getString("Helper Text#8651:4")
-const showHelperText3 = instance.getBoolean("Show Helper Text#8651:7")
+const title = instance.getString("Title")
+const helperText2 = instance.getString("Helper Text")
+const showHelperText3 = instance.getBoolean("Show Helper Text")
 
 export default {
-  example: figma.code`<OdsSpeedometerContentSlot${title !== undefined && title !== "134" ? (/["{}<>\n]/.test(title) ? ` title={${JSON.stringify(title)}}` : ` title="${title}"`) : ''}${helperText2 !== undefined && helperText2 !== "mb/s" ? (/["{}<>\n]/.test(helperText2) ? ` helperText={${JSON.stringify(helperText2)}}` : ` helperText="${helperText2}"`) : ''}${showHelperText3 ? '' : ' showHelperText={false}'} />`,
+  example: figma.code`<OdsSpeedometerContentSlot${title !== undefined && String(title) !== "134" ? figma.code` title="${title}"` : ''}${helperText2 !== undefined && String(helperText2) !== "mb/s" ? figma.code` helperText="${helperText2}"` : ''}${showHelperText3 ? '' : ' showHelperText={false}'} />`,
   imports: ['import { OdsSpeedometerContentSlot } from "@ods/components"'],
   id: 'ods-speedometer-content-slot',
   metadata: { nestable: true },

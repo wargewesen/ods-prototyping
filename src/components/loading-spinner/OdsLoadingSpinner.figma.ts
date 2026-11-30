@@ -5,13 +5,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const labelText = instance.getString("Label Text#763:3")
+const labelText = instance.getString("Label Text")
 const variant2 = instance.getEnum("Variant", { "Standard": "standard", "White": "white", "Black": "black" })
 const size3 = instance.getEnum("Size", { "Large": "large", "Small": "small", "X-Small": "x-small" })
 const labelAlignment4 = instance.getEnum("Label Alignment", { "Horizontal": "horizontal", "Vertical": "vertical", "None": "none" })
 
 export default {
-  example: figma.code`<OdsLoadingSpinner${labelText !== undefined && labelText !== "Loading …" ? (/["{}<>\n]/.test(labelText) ? ` labelText={${JSON.stringify(labelText)}}` : ` labelText="${labelText}"`) : ''}${variant2 !== undefined && String(variant2) !== "standard" ? ` variant="${variant2}"` : ''}${size3 !== undefined && String(size3) !== "large" ? ` size="${size3}"` : ''}${labelAlignment4 !== undefined && String(labelAlignment4) !== "none" ? ` labelAlignment="${labelAlignment4}"` : ''} />`,
+  example: figma.code`<OdsLoadingSpinner${labelText !== undefined && String(labelText) !== "Loading …" ? figma.code` labelText="${labelText}"` : ''}${variant2 !== undefined && String(variant2) !== "standard" ? ` variant="${variant2}"` : ''}${size3 !== undefined && String(size3) !== "large" ? ` size="${size3}"` : ''}${labelAlignment4 !== undefined && String(labelAlignment4) !== "none" ? ` labelAlignment="${labelAlignment4}"` : ''} />`,
   imports: ['import { OdsLoadingSpinner } from "@ods/components"'],
   id: 'ods-loading-spinner',
   metadata: { nestable: true },

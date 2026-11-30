@@ -6,13 +6,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#9359:2")
+const label = instance.getString("Label")
 const viewport2 = instance.getEnum("Viewport", { "Medium - XX Large": "medium-xx-large", "Small": "small" })
 const disabled3 = instance.getEnum("Disabled", { "True": true, "False": false })
 const customWidth4 = instance.getEnum("Custom Width", { "Hug": "hug", "Fill": "fill" })
 
 export default {
-  example: figma.code`<OdsFooterMenuItem${label !== undefined && label !== "Menu Item Label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${viewport2 !== undefined && String(viewport2) !== "medium-xx-large" ? ` viewport="${viewport2}"` : ''}${disabled3 ? ' disabled' : ''}${customWidth4 !== undefined && String(customWidth4) !== "hug" ? ` customWidth="${customWidth4}"` : ''} />`,
+  example: figma.code`<OdsFooterMenuItem${label !== undefined && String(label) !== "Menu Item Label" ? figma.code` label="${label}"` : ''}${viewport2 !== undefined && String(viewport2) !== "medium-xx-large" ? ` viewport="${viewport2}"` : ''}${disabled3 ? ' disabled' : ''}${customWidth4 !== undefined && String(customWidth4) !== "hug" ? ` customWidth="${customWidth4}"` : ''} />`,
   imports: ['import { OdsFooterMenuItem } from "@ods/components"'],
   id: 'ods-footer-menu-item',
   metadata: { nestable: true },

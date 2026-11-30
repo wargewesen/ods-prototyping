@@ -5,18 +5,19 @@
 // not mapped: "State" – interaction state – CSS (:hover/:active/:focus-visible)
 import figma from 'figma'
 const instance = figma.selectedInstance
+const ICONS: Record<string, string> = {"108365:4":"collapse-down","65780:32368":"collapse-up","64511:22498":"success","64511:22987":"information","64511:22791":"warning","73836:22820":"error","64511:22506":"happy-person","64511:23078":"right-condensed","64511:22798":"user","64511:22688":"checkmark","73836:22818":"error","62304:22710":"arrow-right","64511:22686":"checkmark","64511:22689":"checkmark","83786:1752":"image-file","64511:23013":"navigation-left","64511:22488":"navigation-right","64511:22876":"minus","64511:22583":"close","73836:22809":"add","64511:22677":"history","64511:22571":"credit-card","74825:9785":"upload","74825:9794":"draft-file","64511:22505":"happy-person","64511:22489":"navigation-right","62304:22928":"home","64511:22487":"navigation-right","64511:22668":"search","64511:22901":"external-link","64511:22902":"external-link","64511:22670":"search","64511:22582":"close","64511:22985":"information","64511:22874":"minus","64511:22687":"checkmark","64511:23077":"right-condensed","64511:22523":"phone","64511:22976":"more","64511:22994":"refresh","64511:22790":"warning","64511:22497":"success","64511:22517":"high-priority","64511:22652":"star","64511:22650":"star","64511:22507":"happy-person","73836:22846":"lock","64511:22988":"information","73836:22821":"error","64511:22499":"success","64511:22883":"sort","64511:22659":"sort-indicator-down","64511:22762":"sort-indicator-up","64511:22580":"close"}
 
-const label = instance.getString("Label#10554:0")
-const showLabel2 = instance.getBoolean("Show Label#10554:21")
-const showIcon3 = instance.getBoolean("Show Icon#10554:42")
-const icon4Swap = instance.getInstanceSwap("Icon#10554:63")
-const icon4 = icon4Swap && icon4Swap.type === 'INSTANCE' ? icon4Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined
+const label = instance.getString("Label")
+const showLabel2 = instance.getBoolean("Show Label")
+const showIcon3 = instance.getBoolean("Show Icon")
+const icon4Swap = instance.getInstanceSwap("Icon")
+const icon4 = icon4Swap && icon4Swap.type === 'INSTANCE' ? (ICONS[icon4Swap.symbolId] || icon4Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined
 const variant5 = instance.getEnum("Variant", { "Hug": "hug", "Fill": "fill" })
 const selected6 = instance.getEnum("Selected", { "True": true, "False": false })
 const disabled7 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsSegmentsLarge${label !== undefined && label !== "\u0000" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${showLabel2 ? '' : ' showLabel={false}'}${showIcon3 ? ' showIcon' : ''}${icon4 && icon4 !== "\u0000" ? ` icon="${icon4}"` : ''}${variant5 !== undefined && String(variant5) !== "\u0000" ? ` variant="${variant5}"` : ''}${selected6 ? ' selected' : ''}${disabled7 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsSegmentsLarge${label !== undefined && String(label) !== "\u0000" ? figma.code` label="${label}"` : ''}${showLabel2 ? '' : ' showLabel={false}'}${showIcon3 ? ' showIcon' : ''}${icon4 && icon4 !== "\u0000" ? ` icon="${icon4}"` : ''}${variant5 !== undefined && String(variant5) !== "\u0000" ? ` variant="${variant5}"` : ''}${selected6 ? ' selected' : ''}${disabled7 ? ' disabled' : ''} />`,
   imports: ['import { OdsSegmentsLarge } from "@ods/components"'],
   id: 'ods-segments-large',
   metadata: { nestable: true },

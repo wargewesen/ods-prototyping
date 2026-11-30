@@ -6,7 +6,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const value = instance.getString("Value#20223:25")
+const value = instance.getString("Value")
 const type2 = instance.getEnum("Type", { "Outline": "outline", "Ghost": "ghost" })
 const size3 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const showRemoveIcon4 = instance.getEnum("Show Remove Icon", { "True": true, "False": false })
@@ -14,7 +14,7 @@ const disabled5 = instance.getEnum("Disabled", { "True": true, "False": false })
 const readOnly6 = instance.getEnum("Read Only", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsInputStepper${value !== '' && !isNaN(Number(value)) ? ` value={${Number(value)}}` : ''}${type2 !== undefined && String(type2) !== "outline" ? ` type="${type2}"` : ''}${size3 !== undefined && String(size3) !== "small" ? ` size="${size3}"` : ''}${showRemoveIcon4 ? ' showRemoveIcon' : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
+  example: figma.code`<OdsInputStepper${value !== undefined ? figma.code` value={Number("${value}")}` : ''}${type2 !== undefined && String(type2) !== "outline" ? ` type="${type2}"` : ''}${size3 !== undefined && String(size3) !== "small" ? ` size="${size3}"` : ''}${showRemoveIcon4 ? ' showRemoveIcon' : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
   imports: ['import { OdsInputStepper } from "@ods/components"'],
   id: 'ods-input-stepper',
   metadata: { nestable: true },

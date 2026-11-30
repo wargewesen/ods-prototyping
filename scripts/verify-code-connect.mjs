@@ -23,14 +23,17 @@ const render = (v) => {
   if (Array.isArray(v)) return v.map(render).join('');
   if (v[CODE]) return v.parts.map(render).join('');
   if (v.type === 'SLOT') return '<span data-slot />';
+  if (v.type === 'TEXT_SECTION') return v.value;
   return '\u0001[object]\u0001';
 };
 const mkFigma = (defs, overrides) => {
-  const val = (key) => (key in overrides ? overrides[key] : defs.find((d) => d.key === key)?.default);
-  const known = (key) => { if (!defs.some((d) => d.key === key)) throw new Error(`template reads unknown property "${key}"`); };
-  const swap = { type: 'INSTANCE', name: 'Happy Person', executeTemplate: () => ({ example: code`<span data-instance />`, metadata: {} }), hasCodeConnect: () => true, codeConnectId: () => null };
+  const val = (name) => (name in overrides ? overrides[name] : defs.find((d) => d.name === name)?.default);
+  // Figma resolves properties by name; reading by key ("Label#2644:0") silently yields nothing in production
+const known = (name) => { if (!defs.some((d) => d.name === name)) throw new Error(`template reads unknown property "${name}"${/#\d+:\d+$/.test(name) ? ' (use the property NAME, not its #id key)' : ''}`); };
+  // like Figma: .name is the original layer name, symbolId identifies the swapped component (Close)
+  const swap = { type: 'INSTANCE', name: 'Happy Person', symbolId: '64511:22580', executeTemplate: () => ({ example: code`<span data-instance />`, metadata: {} }), hasCodeConnect: () => true, codeConnectId: () => null };
   const instance = {
-    getString: (k) => { known(k); return String(val(k) ?? ''); },
+    getString: (k) => { known(k); return { type: 'TEXT_SECTION', value: String(val(k) ?? '') }; },
     getBoolean: (k, m) => { known(k); const b = !!val(k); return m ? m[b] : b; },
     getEnum: (k, m) => { known(k); const v = val(k); if (!(v in m)) throw new Error(`getEnum("${k}") has no mapping for option "${v}"`); return m[v]; },
     getInstanceSwap: (k) => { known(k); return swap; },
@@ -69,7 +72,7 @@ for (const m of map.components) {
   const defs = figmaProps[m.figma.nodeId] || [];
   // coverage: every Figma prop is read by the template or documented as not mapped (State is CSS)
   for (const d of defs) {
-    const read = src.includes(JSON.stringify(d.key)) || src.includes(`'${d.key}'`);
+    const read = src.includes(JSON.stringify(d.name)) || src.includes(`'${d.name}'`);
     const documented = src.includes(`not mapped: "${d.name}"`) || src.includes(`not mapped: "${d.name.trim()}"`);
     if (!read && !documented && d.name !== 'State') problems.push(`${m.code.name}: Figma property "${d.name}" neither mapped nor documented`);
   }
@@ -79,20 +82,24 @@ for (const m of map.components) {
   const scenarios = [{ name: 'default', o: {} }];
   for (const d of defs) {
     if (d.name === 'State') continue;
-    if (d.type === 'VARIANT') for (const opt of d.options) if (opt !== d.default) scenarios.push({ name: `${d.name}=${opt}`, o: { [d.key]: opt } });
-    if (d.type === 'BOOLEAN') scenarios.push({ name: `${d.name}=${!d.default}`, o: { [d.key]: !d.default } });
-    if (d.type === 'TEXT') scenarios.push({ name: `${d.name}=quoted`, o: { [d.key]: 'Say "hi" <b>' } });
+    if (d.type === 'VARIANT') for (const opt of d.options) if (opt !== d.default) scenarios.push({ name: `${d.name}=${opt}`, o: { [d.name]: opt } });
+    if (d.type === 'BOOLEAN') scenarios.push({ name: `${d.name}=${!d.default}`, o: { [d.name]: !d.default } });
+    if (d.type === 'TEXT') scenarios.push({ name: `${d.name}=changed`, o: { [d.name]: 'Changed text 42' } });
   }
   for (const s of scenarios) {
     runs++;
     let out;
     try { out = fn(mkFigma(defs, s.o)); } catch (e) { problems.push(`${m.code.name} [${s.name}]: template threw – ${e.message}`); continue; }
     const text = render(out.example).replace(/\s+/g, ' ').trim();
-    if (text.includes('\u0001')) problems.push(`${m.code.name} [${s.name}]: output contains ${text.includes('undefined') ? 'undefined' : '[object Object]'} → ${text.slice(0, 160)}`);
+    if (text.includes('\u0001') || text.includes('[object Object]')) problems.push(`${m.code.name} [${s.name}]: output contains ${text.includes('undefined') ? 'undefined' : '[object Object]'} → ${text.slice(0, 160)}`);
     if (!out.imports?.some((i) => i.includes(`{ ${m.code.name} }`))) problems.push(`${m.code.name}: imports do not include the component`);
     snippets.push({ comp: m.code.name, scenario: s.name, text: text.replace(/\u0001/g, '') });
   }
 }
+
+// the swapped icon must resolve via symbolId, not the layer name
+const btn = snippets.find((x) => x.comp === 'OdsButton' && x.scenario === 'default');
+if (!btn || !btn.text.includes('buttonIcon="close"')) problems.push(`OdsButton: swapped icon not resolved from symbolId → ${btn?.text}`);
 
 // ── 4. type-check every produced snippet against the real components ─────
 const dir = 'reports/.code-connect-snippets';

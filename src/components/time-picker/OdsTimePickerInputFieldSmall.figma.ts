@@ -6,18 +6,18 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const placeholderText = instance.getString("Placeholder Text#389:0")
-const label2 = instance.getString("Label#556:6")
-const showCusor3 = instance.getBoolean("Show Cusor#1515:0")
-const inputText4 = instance.getString("Input Text#24917:0")
-const showAsterisk5 = instance.getBoolean("Show Asterisk#60484:73")
+const placeholderText = instance.getString("Placeholder Text")
+const label2 = instance.getString("Label")
+const showCusor3 = instance.getBoolean("Show Cusor")
+const inputText4 = instance.getString("Input Text")
+const showAsterisk5 = instance.getBoolean("Show Asterisk")
 const status6 = instance.getEnum("Status", { "Unfilled": "unfilled", "Editing": "editing", "Filled": "filled" })
 const mode7 = instance.getEnum("Mode", { "Standard": "standard", "Error": "error", "Informative": "informative" })
 const disabled8 = instance.getEnum("Disabled", { "True": true, "False": false })
 const readOnly9 = instance.getEnum("Read Only", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsTimePickerInputFieldSmall${placeholderText !== undefined && placeholderText !== "\u0000" ? (/["{}<>\n]/.test(placeholderText) ? ` placeholderText={${JSON.stringify(placeholderText)}}` : ` placeholderText="${placeholderText}"`) : ''}${label2 !== undefined && label2 !== "\u0000" ? (/["{}<>\n]/.test(label2) ? ` label={${JSON.stringify(label2)}}` : ` label="${label2}"`) : ''}${showCusor3 ? '' : ' showCusor={false}'}${inputText4 !== undefined && inputText4 !== "\u0000" ? (/["{}<>\n]/.test(inputText4) ? ` inputText={${JSON.stringify(inputText4)}}` : ` inputText="${inputText4}"`) : ''}${showAsterisk5 ? ' showAsterisk' : ''}${status6 !== undefined && String(status6) !== "\u0000" ? ` status="${status6}"` : ''}${mode7 !== undefined && String(mode7) !== "\u0000" ? ` mode="${mode7}"` : ''}${disabled8 ? ' disabled' : ''}${readOnly9 ? ' readOnly' : ''} />`,
+  example: figma.code`<OdsTimePickerInputFieldSmall${placeholderText !== undefined && String(placeholderText) !== "\u0000" ? figma.code` placeholderText="${placeholderText}"` : ''}${label2 !== undefined && String(label2) !== "\u0000" ? figma.code` label="${label2}"` : ''}${showCusor3 ? '' : ' showCusor={false}'}${inputText4 !== undefined && String(inputText4) !== "\u0000" ? figma.code` inputText="${inputText4}"` : ''}${showAsterisk5 ? ' showAsterisk' : ''}${status6 !== undefined && String(status6) !== "\u0000" ? ` status="${status6}"` : ''}${mode7 !== undefined && String(mode7) !== "\u0000" ? ` mode="${mode7}"` : ''}${disabled8 ? ' disabled' : ''}${readOnly9 ? ' readOnly' : ''} />`,
   imports: ['import { OdsTimePickerInputFieldSmall } from "@ods/components"'],
   id: 'ods-time-picker-input-field-small',
   metadata: { nestable: true },

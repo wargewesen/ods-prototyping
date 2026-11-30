@@ -6,13 +6,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const contentSlot = true ? instance.getSlot("Content Slot#15:3") : undefined
-const imageOverlaySlot2 = instance.getBoolean("Show Image Overlay Slot#54:481") ? instance.getSlot("Image Overlay Slot#15:4") : undefined
-const showImageOverlaySlot3 = instance.getBoolean("Show Image Overlay Slot#54:481")
-const indicatorSlot4 = instance.getBoolean("Show Indicator Slot#434:0") ? instance.getSlot("Indicator Slot#54:771") : undefined
-const anchoredImageSlot5 = instance.getBoolean("Show Anchored Image Slot#435:0") ? instance.getSlot("Anchored Image Slot#433:0") : undefined
-const showIndicatorSlot6 = instance.getBoolean("Show Indicator Slot#434:0")
-const showAnchoredImageSlot7 = instance.getBoolean("Show Anchored Image Slot#435:0")
+const contentSlot = true ? instance.getSlot("Content Slot") : undefined
+const imageOverlaySlot2 = instance.getBoolean("Show Image Overlay Slot") ? instance.getSlot("Image Overlay Slot") : undefined
+const showImageOverlaySlot3 = instance.getBoolean("Show Image Overlay Slot")
+const indicatorSlot4 = instance.getBoolean("Show Indicator Slot") ? instance.getSlot("Indicator Slot") : undefined
+const anchoredImageSlot5 = instance.getBoolean("Show Anchored Image Slot") ? instance.getSlot("Anchored Image Slot") : undefined
+const showIndicatorSlot6 = instance.getBoolean("Show Indicator Slot")
+const showAnchoredImageSlot7 = instance.getBoolean("Show Anchored Image Slot")
 const type8 = instance.getEnum("Type", { "Filled": "filled", "Outline": "outline" })
 const image9 = instance.getEnum("Image", { "None": "none", "Top": "top", "Left": "left", "Bottom": "bottom", "Right": "right", "Full": "full" })
 const customHeight10 = instance.getEnum("Custom Height", { "True": true, "False": false })

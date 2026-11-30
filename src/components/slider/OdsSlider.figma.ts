@@ -5,13 +5,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const min = instance.getString("Min#25734:27")
-const max2 = instance.getString("Max#25734:30")
+const min = instance.getString("Min")
+const max2 = instance.getString("Max")
 const twoThumbs3 = instance.getEnum("Two Thumbs", { "True": true, "False": false })
 const range4 = instance.getEnum("Range", { "Max": "max", "Selected": "selected" })
 
 export default {
-  example: figma.code`<OdsSlider${min !== undefined && min !== "0" ? (/["{}<>\n]/.test(min) ? ` min={${JSON.stringify(min)}}` : ` min="${min}"`) : ''}${max2 !== undefined && max2 !== "100" ? (/["{}<>\n]/.test(max2) ? ` max={${JSON.stringify(max2)}}` : ` max="${max2}"`) : ''}${twoThumbs3 ? ' twoThumbs' : ''}${range4 !== undefined && String(range4) !== "max" ? ` range="${range4}"` : ''} />`,
+  example: figma.code`<OdsSlider${min !== undefined && String(min) !== "0" ? figma.code` min="${min}"` : ''}${max2 !== undefined && String(max2) !== "100" ? figma.code` max="${max2}"` : ''}${twoThumbs3 ? ' twoThumbs' : ''}${range4 !== undefined && String(range4) !== "max" ? ` range="${range4}"` : ''} />`,
   imports: ['import { OdsSlider } from "@ods/components"'],
   id: 'ods-slider',
   metadata: { nestable: true },

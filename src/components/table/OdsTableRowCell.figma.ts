@@ -5,16 +5,16 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#17568:19")
-const show2ndTag2 = instance.getBoolean("Show 2nd Tag#17568:30")
-const show3rdTag3 = instance.getBoolean("Show 3rd Tag#17568:38")
-const show4thTag4 = instance.getBoolean("Show 4th Tag#17679:0")
-const filledCell5 = instance.getBoolean("Filled Cell#32555:0")
+const label = instance.getString("Label")
+const show2ndTag2 = instance.getBoolean("Show 2nd Tag")
+const show3rdTag3 = instance.getBoolean("Show 3rd Tag")
+const show4thTag4 = instance.getBoolean("Show 4th Tag")
+const filledCell5 = instance.getBoolean("Filled Cell")
 const type6 = instance.getEnum("Type", { "Link": "link", "Label": "label", "Slot": "slot", "Tags": "tags", "Action": "action", "Menu": "menu", "Progress": "progress" })
 const alignment7 = instance.getEnum("Alignment", { "Right": "right", "Left": "left" })
 
 export default {
-  example: figma.code`<OdsTableRowCell${label !== undefined && label !== "Label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${show2ndTag2 ? ' show2ndTag' : ''}${show3rdTag3 ? ' show3rdTag' : ''}${show4thTag4 ? ' show4thTag' : ''}${filledCell5 ? '' : ' filledCell={false}'}${type6 !== undefined && String(type6) !== "label" ? ` type="${type6}"` : ''}${alignment7 !== undefined && String(alignment7) !== "left" ? ` alignment="${alignment7}"` : ''} />`,
+  example: figma.code`<OdsTableRowCell${label !== undefined && String(label) !== "Label" ? figma.code` label="${label}"` : ''}${show2ndTag2 ? ' show2ndTag' : ''}${show3rdTag3 ? ' show3rdTag' : ''}${show4thTag4 ? ' show4thTag' : ''}${filledCell5 ? '' : ' filledCell={false}'}${type6 !== undefined && String(type6) !== "label" ? ` type="${type6}"` : ''}${alignment7 !== undefined && String(alignment7) !== "left" ? ` alignment="${alignment7}"` : ''} />`,
   imports: ['import { OdsTableRowCell } from "@ods/components"'],
   id: 'ods-table-row-cell',
   metadata: { nestable: true },

@@ -5,17 +5,17 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const heading = instance.getString("Heading#16716:2")
-const subtitle2 = instance.getString("Subtitle#16716:3")
-const showSubtitle3 = instance.getBoolean("Show Subtitle#16716:4")
-const content4 = instance.getString("Content#16716:5")
-const showContent5 = instance.getBoolean("Show Content#16745:6")
-const showImage6 = instance.getBoolean("Show Image#17678:1")
-const showHeader7 = instance.getBoolean("Show header#17678:3")
+const heading = instance.getString("Heading")
+const subtitle2 = instance.getString("Subtitle")
+const showSubtitle3 = instance.getBoolean("Show Subtitle")
+const content4 = instance.getString("Content")
+const showContent5 = instance.getBoolean("Show Content")
+const showImage6 = instance.getBoolean("Show Image")
+const showHeader7 = instance.getBoolean("Show header")
 const type8 = instance.getEnum("Type", { "General With Image": "general-with-image", "Text Area Input": "text-area-input" })
 
 export default {
-  example: figma.code`<OdsDialogPreferredContent${heading !== undefined && heading !== "Header" ? (/["{}<>\n]/.test(heading) ? ` heading={${JSON.stringify(heading)}}` : ` heading="${heading}"`) : ''}${subtitle2 !== undefined && subtitle2 !== "Subtitle" ? (/["{}<>\n]/.test(subtitle2) ? ` subtitle={${JSON.stringify(subtitle2)}}` : ` subtitle="${subtitle2}"`) : ''}${showSubtitle3 ? '' : ' showSubtitle={false}'}${content4 !== undefined && content4 !== "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl." ? (/["{}<>\n]/.test(content4) ? ` content={${JSON.stringify(content4)}}` : ` content="${content4}"`) : ''}${showContent5 ? '' : ' showContent={false}'}${showImage6 ? '' : ' showImage={false}'}${showHeader7 ? '' : ' showHeader={false}'}${type8 !== undefined && String(type8) !== "general-with-image" ? ` type="${type8}"` : ''} />`,
+  example: figma.code`<OdsDialogPreferredContent${heading !== undefined && String(heading) !== "Header" ? figma.code` heading="${heading}"` : ''}${subtitle2 !== undefined && String(subtitle2) !== "Subtitle" ? figma.code` subtitle="${subtitle2}"` : ''}${showSubtitle3 ? '' : ' showSubtitle={false}'}${content4 !== undefined && String(content4) !== "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi condimentum, erat eget imperdiet tempus, risus massa mollis nunc, eu convallis dolor enim vitae nisl." ? figma.code` content="${content4}"` : ''}${showContent5 ? '' : ' showContent={false}'}${showImage6 ? '' : ' showImage={false}'}${showHeader7 ? '' : ' showHeader={false}'}${type8 !== undefined && String(type8) !== "general-with-image" ? ` type="${type8}"` : ''} />`,
   imports: ['import { OdsDialogPreferredContent } from "@ods/components"'],
   id: 'ods-dialog-preferred-content-48002-2632',
   metadata: { nestable: true },

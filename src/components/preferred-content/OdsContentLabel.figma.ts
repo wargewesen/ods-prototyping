@@ -5,10 +5,10 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const text = instance.getString("Text#20439:25")
+const text = instance.getString("Text")
 
 export default {
-  example: figma.code`<OdsContentLabel${text !== undefined && text !== "Label" ? (/["{}<>\n]/.test(text) ? ` text={${JSON.stringify(text)}}` : ` text="${text}"`) : ''} />`,
+  example: figma.code`<OdsContentLabel${text !== undefined && String(text) !== "Label" ? figma.code` text="${text}"` : ''} />`,
   imports: ['import { OdsContentLabel } from "@ods/components"'],
   id: 'ods-content-label',
   metadata: { nestable: true },

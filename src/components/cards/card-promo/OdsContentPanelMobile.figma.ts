@@ -5,13 +5,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const titleSlotSwap = true ? instance.getInstanceSwap("Title Slot#5486:0") : null
+const titleSlotSwap = true ? instance.getInstanceSwap("Title Slot") : null
 const titleSlot = titleSlotSwap && titleSlotSwap.type === 'INSTANCE' ? titleSlotSwap.executeTemplate().example : undefined
-const segmentText2 = instance.getString("Segment Text#6722:0")
+const segmentText2 = instance.getString("Segment Text")
 const segments3 = instance.getEnum("Segments", { "1": "1", "2": "2", "3": "3" })
 
 export default {
-  example: figma.code`<OdsContentPanelMobile${titleSlot ? figma.code` titleSlot={${titleSlot}}` : ''}${segmentText2 !== undefined && segmentText2 !== "Segment text" ? (/["{}<>\n]/.test(segmentText2) ? ` segmentText={${JSON.stringify(segmentText2)}}` : ` segmentText="${segmentText2}"`) : ''}${segments3 !== undefined && String(segments3) !== "3" ? ` segments="${segments3}"` : ''} />`,
+  example: figma.code`<OdsContentPanelMobile${titleSlot ? figma.code` titleSlot={${titleSlot}}` : ''}${segmentText2 !== undefined && String(segmentText2) !== "Segment text" ? figma.code` segmentText="${segmentText2}"` : ''}${segments3 !== undefined && String(segments3) !== "3" ? ` segments="${segments3}"` : ''} />`,
   imports: ['import { OdsContentPanelMobile } from "@ods/components"'],
   id: 'ods-content-panel-mobile',
   metadata: { nestable: true },

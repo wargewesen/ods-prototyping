@@ -5,9 +5,9 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showSecondCard = instance.getBoolean("Show Second Card#18237:0")
-const showThirdCard2 = instance.getBoolean("Show Third Card#18237:5")
-const showAction3 = instance.getBoolean("Show Action#18292:15")
+const showSecondCard = instance.getBoolean("Show Second Card")
+const showThirdCard2 = instance.getBoolean("Show Third Card")
+const showAction3 = instance.getBoolean("Show Action")
 const viewAll4 = instance.getEnum("View All", { "Centered": "centered", "Right Side": "right-side", "Left Side": "left-side" })
 
 export default {

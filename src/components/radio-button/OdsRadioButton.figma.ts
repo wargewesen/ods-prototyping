@@ -6,7 +6,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#1047:849")
+const label = instance.getString("Label")
 const size2 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const mode3 = instance.getEnum("Mode", { "Error": "error", "Informative": "informative", "Standard": "standard" })
 const selected4 = instance.getEnum("Selected", { "True": true, "False": false })
@@ -14,7 +14,7 @@ const disabled5 = instance.getEnum("Disabled", { "True": true, "False": false })
 const readOnly6 = instance.getEnum("Read Only", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsRadioButton${label !== undefined && label !== "Radio label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${size2 !== undefined && String(size2) !== "large" ? ` size="${size2}"` : ''}${mode3 !== undefined && String(mode3) !== "standard" ? ` mode="${mode3}"` : ''}${selected4 ? ' selected' : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
+  example: figma.code`<OdsRadioButton${label !== undefined && String(label) !== "Radio label" ? figma.code` label="${label}"` : ''}${size2 !== undefined && String(size2) !== "large" ? ` size="${size2}"` : ''}${mode3 !== undefined && String(mode3) !== "standard" ? ` mode="${mode3}"` : ''}${selected4 ? ' selected' : ''}${disabled5 ? ' disabled' : ''}${readOnly6 ? ' readOnly' : ''} />`,
   imports: ['import { OdsRadioButton } from "@ods/components"'],
   id: 'ods-radio-button',
   metadata: { nestable: true },

@@ -6,17 +6,17 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const labelText = instance.getString("Label Text#556:6")
-const inputText2 = instance.getString("Input Text#556:8")
-const showSuggestionList3 = instance.getBoolean("Show Suggestion List#3694:0")
-const showResultList4 = instance.getBoolean("Show Result List#3694:11")
-const show2ndResultList5 = instance.getBoolean("Show 2nd Result List#3694:22")
+const labelText = instance.getString("Label Text")
+const inputText2 = instance.getString("Input Text")
+const showSuggestionList3 = instance.getBoolean("Show Suggestion List")
+const showResultList4 = instance.getBoolean("Show Result List")
+const show2ndResultList5 = instance.getBoolean("Show 2nd Result List")
 const usageState6 = instance.getEnum("Usage State", { "Unfilled": "unfilled", "Cleared": "cleared", "Typing": "typing", "Submitted": "submitted" })
 const size7 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const disabled8 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsInlineSearch${labelText !== undefined && labelText !== "Search" ? (/["{}<>\n]/.test(labelText) ? ` labelText={${JSON.stringify(labelText)}}` : ` labelText="${labelText}"`) : ''}${inputText2 !== undefined && inputText2 !== "\u0000" ? (/["{}<>\n]/.test(inputText2) ? ` inputText={${JSON.stringify(inputText2)}}` : ` inputText="${inputText2}"`) : ''}${showSuggestionList3 ? ' showSuggestionList' : ''}${showResultList4 ? '' : ' showResultList={false}'}${show2ndResultList5 ? ' show2ndResultList' : ''}${usageState6 !== undefined && String(usageState6) !== "\u0000" ? ` usageState="${usageState6}"` : ''}${size7 !== undefined && String(size7) !== "large" ? ` size="${size7}"` : ''}${disabled8 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsInlineSearch${labelText !== undefined && String(labelText) !== "Search" ? figma.code` labelText="${labelText}"` : ''}${inputText2 !== undefined && String(inputText2) !== "\u0000" ? figma.code` inputText="${inputText2}"` : ''}${showSuggestionList3 ? ' showSuggestionList' : ''}${showResultList4 ? '' : ' showResultList={false}'}${show2ndResultList5 ? ' show2ndResultList' : ''}${usageState6 !== undefined && String(usageState6) !== "\u0000" ? ` usageState="${usageState6}"` : ''}${size7 !== undefined && String(size7) !== "large" ? ` size="${size7}"` : ''}${disabled8 ? ' disabled' : ''} />`,
   imports: ['import { OdsInlineSearch } from "@ods/components"'],
   id: 'ods-inline-search',
   metadata: { nestable: true },

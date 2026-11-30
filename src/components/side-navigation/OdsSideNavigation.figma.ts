@@ -5,14 +5,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showBottomBar = instance.getBoolean("Show Bottom Bar#20911:64")
-const scrollable2 = instance.getBoolean("Scrollable#20917:3")
-const showActionSlot3 = instance.getBoolean("Show Action Slot#23869:49")
-const showLeftSlot4 = instance.getBoolean("Show Left Slot#23869:52")
-const showHeaderSlot5 = instance.getBoolean("Show Header Slot#23869:55")
-const headerSlot6 = instance.getBoolean("Show Header Slot#23869:55") ? instance.getSlot("Header Slot#24478:0") : undefined
-const bottomLeftSlot7 = true ? instance.getSlot("Bottom Left Slot#24478:3") : undefined
-const bottomActionSlot8 = true ? instance.getSlot("Bottom Action Slot#24478:6") : undefined
+const showBottomBar = instance.getBoolean("Show Bottom Bar")
+const scrollable2 = instance.getBoolean("Scrollable")
+const showActionSlot3 = instance.getBoolean("Show Action Slot")
+const showLeftSlot4 = instance.getBoolean("Show Left Slot")
+const showHeaderSlot5 = instance.getBoolean("Show Header Slot")
+const headerSlot6 = instance.getBoolean("Show Header Slot") ? instance.getSlot("Header Slot") : undefined
+const bottomLeftSlot7 = true ? instance.getSlot("Bottom Left Slot") : undefined
+const bottomActionSlot8 = true ? instance.getSlot("Bottom Action Slot") : undefined
 const expanded9 = instance.getEnum("Expanded", { "True": true, "False": false })
 
 export default {

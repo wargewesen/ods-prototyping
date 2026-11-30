@@ -6,12 +6,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const number = instance.getString("Number#6815:0")
+const number = instance.getString("Number")
 const type2 = instance.getEnum("Type", { "Current": "current", "Next": "next", "Pending": "pending", "Success": "success", "Error": "error" })
 const size3 = instance.getEnum("Size", { "Standard": "standard", "Small": "small" })
 
 export default {
-  example: figma.code`<OdsProgressStepperItem${number !== undefined && number !== "1" ? (/["{}<>\n]/.test(number) ? ` number={${JSON.stringify(number)}}` : ` number="${number}"`) : ''}${type2 !== undefined && String(type2) !== "current" ? ` type="${type2}"` : ''}${size3 !== undefined && String(size3) !== "standard" ? ` size="${size3}"` : ''} />`,
+  example: figma.code`<OdsProgressStepperItem${number !== undefined && String(number) !== "1" ? figma.code` number="${number}"` : ''}${type2 !== undefined && String(type2) !== "current" ? ` type="${type2}"` : ''}${size3 !== undefined && String(size3) !== "standard" ? ` size="${size3}"` : ''} />`,
   imports: ['import { OdsProgressStepperItem } from "@ods/components"'],
   id: 'ods-progress-stepper-item',
   metadata: { nestable: true },

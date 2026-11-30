@@ -5,13 +5,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showApplicationName = instance.getBoolean("Show Application Name#13230:89")
-const showCategories2 = instance.getBoolean("Show Categories#21479:24")
-const applicationName3 = instance.getString("Application Name#21492:5")
+const showApplicationName = instance.getBoolean("Show Application Name")
+const showCategories2 = instance.getBoolean("Show Categories")
+const applicationName3 = instance.getString("Application Name")
 const level4 = instance.getEnum("Level", { "1": "1", "2": "2", "3": "3" })
 
 export default {
-  example: figma.code`<OdsGlobalHeaderTabletMobileMenu${showApplicationName ? '' : ' showApplicationName={false}'}${showCategories2 ? '' : ' showCategories={false}'}${applicationName3 !== undefined && applicationName3 !== "Application name" ? (/["{}<>\n]/.test(applicationName3) ? ` applicationName={${JSON.stringify(applicationName3)}}` : ` applicationName="${applicationName3}"`) : ''}${level4 !== undefined && String(level4) !== "1" ? ` level="${level4}"` : ''} />`,
+  example: figma.code`<OdsGlobalHeaderTabletMobileMenu${showApplicationName ? '' : ' showApplicationName={false}'}${showCategories2 ? '' : ' showCategories={false}'}${applicationName3 !== undefined && String(applicationName3) !== "Application name" ? figma.code` applicationName="${applicationName3}"` : ''}${level4 !== undefined && String(level4) !== "1" ? ` level="${level4}"` : ''} />`,
   imports: ['import { OdsGlobalHeaderTabletMobileMenu } from "@ods/components"'],
   id: 'ods-global-header-tablet-mobile-menu',
   metadata: { nestable: true },

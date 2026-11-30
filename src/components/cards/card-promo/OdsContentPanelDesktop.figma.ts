@@ -5,8 +5,8 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showScrollbar = instance.getBoolean("Show Scrollbar#5472:0")
-const titleSlot2Swap = true ? instance.getInstanceSwap("Title Slot#5486:4") : null
+const showScrollbar = instance.getBoolean("Show Scrollbar")
+const titleSlot2Swap = true ? instance.getInstanceSwap("Title Slot") : null
 const titleSlot2 = titleSlot2Swap && titleSlot2Swap.type === 'INSTANCE' ? titleSlot2Swap.executeTemplate().example : undefined
 const segments3 = instance.getEnum("Segments", { "1": "1", "2": "2", "3": "3" })
 

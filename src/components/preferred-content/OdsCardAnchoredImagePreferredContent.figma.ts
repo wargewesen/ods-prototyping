@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const dataLabel = instance.getString("Data Label#17592:0")
-const usageLabel2 = instance.getString("Usage Label#17592:4")
+const dataLabel = instance.getString("Data Label")
+const usageLabel2 = instance.getString("Usage Label")
 const content3 = instance.getEnum("Content", { "Overview": "overview", "Progress Bar": "progress-bar", "Bars": "bars" })
 
 export default {
-  example: figma.code`<OdsCardAnchoredImagePreferredContent${dataLabel !== undefined && dataLabel !== "4 GB left for 5 days" ? (/["{}<>\n]/.test(dataLabel) ? ` dataLabel={${JSON.stringify(dataLabel)}}` : ` dataLabel="${dataLabel}"`) : ''}${usageLabel2 !== undefined && usageLabel2 !== "1.2GB/day on average" ? (/["{}<>\n]/.test(usageLabel2) ? ` usageLabel={${JSON.stringify(usageLabel2)}}` : ` usageLabel="${usageLabel2}"`) : ''}${content3 !== undefined && String(content3) !== "overview" ? ` content="${content3}"` : ''} />`,
+  example: figma.code`<OdsCardAnchoredImagePreferredContent${dataLabel !== undefined && String(dataLabel) !== "4 GB left for 5 days" ? figma.code` dataLabel="${dataLabel}"` : ''}${usageLabel2 !== undefined && String(usageLabel2) !== "1.2GB/day on average" ? figma.code` usageLabel="${usageLabel2}"` : ''}${content3 !== undefined && String(content3) !== "overview" ? ` content="${content3}"` : ''} />`,
   imports: ['import { OdsCardAnchoredImagePreferredContent } from "@ods/components"'],
   id: 'ods-card-anchored-image-preferred-content',
   metadata: { nestable: true },

@@ -5,18 +5,18 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showSupportText = instance.getBoolean("Show Support Text#355:4")
-const price2 = instance.getString("Price#8673:0")
-const supportText3 = instance.getString("Support Text#8673:2")
-const beforePrice4 = instance.getString("Before Price#8727:0")
-const priceText5 = instance.getString("Price Text#9250:20")
-const installmentPrice6 = instance.getString("Installment Price#9250:23")
-const installmentText7 = instance.getString("Installment Text#9250:27")
+const showSupportText = instance.getBoolean("Show Support Text")
+const price2 = instance.getString("Price")
+const supportText3 = instance.getString("Support Text")
+const beforePrice4 = instance.getString("Before Price")
+const priceText5 = instance.getString("Price Text")
+const installmentPrice6 = instance.getString("Installment Price")
+const installmentText7 = instance.getString("Installment Text")
 const variant8 = instance.getEnum("Variant", { "Standard": "standard", "Savings": "savings" })
 const financialOptions9 = instance.getEnum("Financial Options", { "Installments Only": "installments-only", "One Time Only": "one-time-only", "One Time Or Installments": "one-time-or-installments" })
 
 export default {
-  example: figma.code`<OdsProductCardPrice${showSupportText ? '' : ' showSupportText={false}'}${price2 !== undefined && price2 !== "999,95 €" ? (/["{}<>\n]/.test(price2) ? ` price={${JSON.stringify(price2)}}` : ` price="${price2}"`) : ''}${supportText3 !== undefined && supportText3 !== "Lorem ipsum price in 30 days before the promotion" ? (/["{}<>\n]/.test(supportText3) ? ` supportText={${JSON.stringify(supportText3)}}` : ` supportText="${supportText3}"`) : ''}${beforePrice4 !== undefined && beforePrice4 !== "1100 €" ? (/["{}<>\n]/.test(beforePrice4) ? ` beforePrice={${JSON.stringify(beforePrice4)}}` : ` beforePrice="${beforePrice4}"`) : ''}${priceText5 !== undefined && priceText5 !== "Single payment from" ? (/["{}<>\n]/.test(priceText5) ? ` priceText={${JSON.stringify(priceText5)}}` : ` priceText="${priceText5}"`) : ''}${installmentPrice6 !== undefined && installmentPrice6 !== "10 €/mo. + 639,95 € upfront" ? (/["{}<>\n]/.test(installmentPrice6) ? ` installmentPrice={${JSON.stringify(installmentPrice6)}}` : ` installmentPrice="${installmentPrice6}"`) : ''}${installmentText7 !== undefined && installmentText7 !== "Lorem ipsum in 36 month from*" ? (/["{}<>\n]/.test(installmentText7) ? ` installmentText={${JSON.stringify(installmentText7)}}` : ` installmentText="${installmentText7}"`) : ''}${variant8 !== undefined && String(variant8) !== "standard" ? ` variant="${variant8}"` : ''}${financialOptions9 !== undefined && String(financialOptions9) !== "one-time-only" ? ` financialOptions="${financialOptions9}"` : ''} />`,
+  example: figma.code`<OdsProductCardPrice${showSupportText ? '' : ' showSupportText={false}'}${price2 !== undefined && String(price2) !== "999,95 €" ? figma.code` price="${price2}"` : ''}${supportText3 !== undefined && String(supportText3) !== "Lorem ipsum price in 30 days before the promotion" ? figma.code` supportText="${supportText3}"` : ''}${beforePrice4 !== undefined && String(beforePrice4) !== "1100 €" ? figma.code` beforePrice="${beforePrice4}"` : ''}${priceText5 !== undefined && String(priceText5) !== "Single payment from" ? figma.code` priceText="${priceText5}"` : ''}${installmentPrice6 !== undefined && String(installmentPrice6) !== "10 €/mo. + 639,95 € upfront" ? figma.code` installmentPrice="${installmentPrice6}"` : ''}${installmentText7 !== undefined && String(installmentText7) !== "Lorem ipsum in 36 month from*" ? figma.code` installmentText="${installmentText7}"` : ''}${variant8 !== undefined && String(variant8) !== "standard" ? ` variant="${variant8}"` : ''}${financialOptions9 !== undefined && String(financialOptions9) !== "one-time-only" ? ` financialOptions="${financialOptions9}"` : ''} />`,
   imports: ['import { OdsProductCardPrice } from "@ods/components"'],
   id: 'ods-product-card-price',
   metadata: { nestable: true },

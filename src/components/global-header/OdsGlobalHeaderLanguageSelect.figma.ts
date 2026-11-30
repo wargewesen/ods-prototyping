@@ -6,11 +6,11 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#3569:10")
+const label = instance.getString("Label")
 const selected2 = instance.getEnum("Selected", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsGlobalHeaderLanguageSelect${label !== undefined && label !== "EN" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${selected2 ? ' selected' : ''} />`,
+  example: figma.code`<OdsGlobalHeaderLanguageSelect${label !== undefined && String(label) !== "EN" ? figma.code` label="${label}"` : ''}${selected2 ? ' selected' : ''} />`,
   imports: ['import { OdsGlobalHeaderLanguageSelect } from "@ods/components"'],
   id: 'ods-global-header-language-select',
   metadata: { nestable: true },

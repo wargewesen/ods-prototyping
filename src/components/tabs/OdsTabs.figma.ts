@@ -5,9 +5,9 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showDividingLine = instance.getBoolean("Show Dividing Line#16139:0")
-const showLeftNavButtonSmall2 = instance.getBoolean("Show Left Nav Button Small#16689:0")
-const showRightNavButtonSmall3 = instance.getBoolean("Show Right Nav Button Small#16689:17")
+const showDividingLine = instance.getBoolean("Show Dividing Line")
+const showLeftNavButtonSmall2 = instance.getBoolean("Show Left Nav Button Small")
+const showRightNavButtonSmall3 = instance.getBoolean("Show Right Nav Button Small")
 const variant4 = instance.getEnum("Variant", { "Hug": "hug", "Fill": "fill" })
 const size5 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const numberOfTabs6 = instance.getEnum("Number Of Tabs", { "5": "5", "4": "4", "3": "3", "2": "2" })

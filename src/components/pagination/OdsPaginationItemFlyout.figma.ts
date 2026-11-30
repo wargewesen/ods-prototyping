@@ -5,7 +5,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showScrollbar = instance.getBoolean("Show Scrollbar#25294:1")
+const showScrollbar = instance.getBoolean("Show Scrollbar")
 
 export default {
   example: figma.code`<OdsPaginationItemFlyout${showScrollbar ? '' : ' showScrollbar={false}'} />`,

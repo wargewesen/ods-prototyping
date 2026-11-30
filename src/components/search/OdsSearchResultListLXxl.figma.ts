@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showLabel = instance.getBoolean("Show Label#17681:7")
-const label2 = instance.getString("Label#25185:0")
+const showLabel = instance.getBoolean("Show Label")
+const label2 = instance.getString("Label")
 const results3 = instance.getEnum("Results", { "5": "5", "4": "4", "3": "3" })
 
 export default {
-  example: figma.code`<OdsSearchResultListLXxl${showLabel ? ' showLabel' : ''}${label2 !== undefined && label2 !== "\u0000" ? (/["{}<>\n]/.test(label2) ? ` label={${JSON.stringify(label2)}}` : ` label="${label2}"`) : ''}${results3 !== undefined && String(results3) !== "\u0000" ? ` results="${results3}"` : ''} />`,
+  example: figma.code`<OdsSearchResultListLXxl${showLabel ? ' showLabel' : ''}${label2 !== undefined && String(label2) !== "\u0000" ? figma.code` label="${label2}"` : ''}${results3 !== undefined && String(results3) !== "\u0000" ? ` results="${results3}"` : ''} />`,
   imports: ['import { OdsSearchResultListLXxl } from "@ods/components"'],
   id: 'ods-search-result-list-lxxl',
   metadata: { nestable: true },

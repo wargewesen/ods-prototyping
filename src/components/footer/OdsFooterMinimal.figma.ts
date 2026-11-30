@@ -5,17 +5,17 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const copyrightText = instance.getString("Copyright Text#10382:0")
-const showItem62 = instance.getBoolean("Show Item 6#24235:0")
-const showItem53 = instance.getBoolean("Show Item 5#24235:4")
-const showItem44 = instance.getBoolean("Show Item 4#24235:8")
-const showItem35 = instance.getBoolean("Show Item 3#24235:12")
-const showItem26 = instance.getBoolean("Show Item 2#24235:16")
-const showItem17 = instance.getBoolean("Show Item 1#24235:20")
+const copyrightText = instance.getString("Copyright Text")
+const showItem62 = instance.getBoolean("Show Item 6")
+const showItem53 = instance.getBoolean("Show Item 5")
+const showItem44 = instance.getBoolean("Show Item 4")
+const showItem35 = instance.getBoolean("Show Item 3")
+const showItem26 = instance.getBoolean("Show Item 2")
+const showItem17 = instance.getBoolean("Show Item 1")
 const viewport8 = instance.getEnum("Viewport", { "Large - XX Large": "large-xx-large", "Medium": "medium", "Small": "small" })
 
 export default {
-  example: figma.code`<OdsFooterMinimal${copyrightText !== undefined && copyrightText !== "© Deutsche Telekom AG" ? (/["{}<>\n]/.test(copyrightText) ? ` copyrightText={${JSON.stringify(copyrightText)}}` : ` copyrightText="${copyrightText}"`) : ''}${showItem62 ? '' : ' showItem6={false}'}${showItem53 ? '' : ' showItem5={false}'}${showItem44 ? '' : ' showItem4={false}'}${showItem35 ? '' : ' showItem3={false}'}${showItem26 ? '' : ' showItem2={false}'}${showItem17 ? '' : ' showItem1={false}'}${viewport8 !== undefined && String(viewport8) !== "\u0000" ? ` viewport="${viewport8}"` : ''} />`,
+  example: figma.code`<OdsFooterMinimal${copyrightText !== undefined && String(copyrightText) !== "© Deutsche Telekom AG" ? figma.code` copyrightText="${copyrightText}"` : ''}${showItem62 ? '' : ' showItem6={false}'}${showItem53 ? '' : ' showItem5={false}'}${showItem44 ? '' : ' showItem4={false}'}${showItem35 ? '' : ' showItem3={false}'}${showItem26 ? '' : ' showItem2={false}'}${showItem17 ? '' : ' showItem1={false}'}${viewport8 !== undefined && String(viewport8) !== "\u0000" ? ` viewport="${viewport8}"` : ''} />`,
   imports: ['import { OdsFooterMinimal } from "@ods/components"'],
   id: 'ods-footer-minimal',
   metadata: { nestable: true },

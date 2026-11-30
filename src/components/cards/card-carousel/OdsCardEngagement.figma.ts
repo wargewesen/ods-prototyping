@@ -6,10 +6,10 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#1129:0")
+const label = instance.getString("Label")
 
 export default {
-  example: figma.code`<OdsCardEngagement${label !== undefined && label !== "\u0000" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''} />`,
+  example: figma.code`<OdsCardEngagement${label !== undefined && String(label) !== "\u0000" ? figma.code` label="${label}"` : ''} />`,
   imports: ['import { OdsCardEngagement } from "@ods/components"'],
   id: 'ods-card-engagement',
   metadata: { nestable: true },

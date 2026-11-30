@@ -5,17 +5,17 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showLabel = instance.getBoolean("Show Label#1169:0")
-const showContent2 = instance.getBoolean("Show Content#1169:6")
-const showDivider3 = instance.getBoolean("Show Divider#1170:0")
-const label4 = instance.getString("Label#6815:9")
-const text5 = instance.getString("Text#6815:12")
-const showText6 = instance.getBoolean("Show Text#7875:3")
+const showLabel = instance.getBoolean("Show Label")
+const showContent2 = instance.getBoolean("Show Content")
+const showDivider3 = instance.getBoolean("Show Divider")
+const label4 = instance.getString("Label")
+const text5 = instance.getString("Text")
+const showText6 = instance.getBoolean("Show Text")
 const variant7 = instance.getEnum("Variant", { "Horizontal": "horizontal", "Vertical": "vertical" })
 const size8 = instance.getEnum("Size", { "Standard": "standard", "Small": "small" })
 
 export default {
-  example: figma.code`<OdsProgressStepper${showLabel ? '' : ' showLabel={false}'}${showContent2 ? '' : ' showContent={false}'}${showDivider3 ? '' : ' showDivider={false}'}${label4 !== undefined && label4 !== "Label" ? (/["{}<>\n]/.test(label4) ? ` label={${JSON.stringify(label4)}}` : ` label="${label4}"`) : ''}${text5 !== undefined && text5 !== "Text" ? (/["{}<>\n]/.test(text5) ? ` text={${JSON.stringify(text5)}}` : ` text="${text5}"`) : ''}${showText6 ? '' : ' showText={false}'}${variant7 !== undefined && String(variant7) !== "horizontal" ? ` variant="${variant7}"` : ''}${size8 !== undefined && String(size8) !== "standard" ? ` size="${size8}"` : ''} />`,
+  example: figma.code`<OdsProgressStepper${showLabel ? '' : ' showLabel={false}'}${showContent2 ? '' : ' showContent={false}'}${showDivider3 ? '' : ' showDivider={false}'}${label4 !== undefined && String(label4) !== "Label" ? figma.code` label="${label4}"` : ''}${text5 !== undefined && String(text5) !== "Text" ? figma.code` text="${text5}"` : ''}${showText6 ? '' : ' showText={false}'}${variant7 !== undefined && String(variant7) !== "horizontal" ? ` variant="${variant7}"` : ''}${size8 !== undefined && String(size8) !== "standard" ? ` size="${size8}"` : ''} />`,
   imports: ['import { OdsProgressStepper } from "@ods/components"'],
   id: 'ods-progress-stepper',
   metadata: { nestable: true },

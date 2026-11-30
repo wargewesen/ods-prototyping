@@ -5,13 +5,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const title = instance.getString("Title#21479:0")
-const subtitle2 = instance.getString("Subtitle#21479:3")
-const registerLabel3 = instance.getString("Register Label#21479:6")
+const title = instance.getString("Title")
+const subtitle2 = instance.getString("Subtitle")
+const registerLabel3 = instance.getString("Register Label")
 const loggedIn4 = instance.getEnum("Logged In", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsProfileMenuSubComponent${title !== undefined && title !== "\u0000" ? (/["{}<>\n]/.test(title) ? ` title={${JSON.stringify(title)}}` : ` title="${title}"`) : ''}${subtitle2 !== undefined && subtitle2 !== "\u0000" ? (/["{}<>\n]/.test(subtitle2) ? ` subtitle={${JSON.stringify(subtitle2)}}` : ` subtitle="${subtitle2}"`) : ''}${registerLabel3 !== undefined && registerLabel3 !== "Need an account?" ? (/["{}<>\n]/.test(registerLabel3) ? ` registerLabel={${JSON.stringify(registerLabel3)}}` : ` registerLabel="${registerLabel3}"`) : ''}${loggedIn4 ? '' : ' loggedIn={false}'} />`,
+  example: figma.code`<OdsProfileMenuSubComponent${title !== undefined && String(title) !== "\u0000" ? figma.code` title="${title}"` : ''}${subtitle2 !== undefined && String(subtitle2) !== "\u0000" ? figma.code` subtitle="${subtitle2}"` : ''}${registerLabel3 !== undefined && String(registerLabel3) !== "Need an account?" ? figma.code` registerLabel="${registerLabel3}"` : ''}${loggedIn4 ? '' : ' loggedIn={false}'} />`,
   imports: ['import { OdsProfileMenuSubComponent } from "@ods/components"'],
   id: 'ods-profile-menu-sub-component',
   metadata: { nestable: true },

@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const helperText = instance.getString("Helper Text#35724:0")
+const helperText = instance.getString("Helper Text")
 const mode2 = instance.getEnum("Mode", { "Informative": "informative", "Error": "error", "Success": "success" })
 const disabled3 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsSupportMessage${helperText !== undefined && helperText !== "Message" ? (/["{}<>\n]/.test(helperText) ? ` helperText={${JSON.stringify(helperText)}}` : ` helperText="${helperText}"`) : ''}${mode2 !== undefined && String(mode2) !== "informative" ? ` mode="${mode2}"` : ''}${disabled3 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsSupportMessage${helperText !== undefined && String(helperText) !== "Message" ? figma.code` helperText="${helperText}"` : ''}${mode2 !== undefined && String(mode2) !== "informative" ? ` mode="${mode2}"` : ''}${disabled3 ? ' disabled' : ''} />`,
   imports: ['import { OdsSupportMessage } from "@ods/components"'],
   id: 'ods-support-message',
   metadata: { nestable: true },

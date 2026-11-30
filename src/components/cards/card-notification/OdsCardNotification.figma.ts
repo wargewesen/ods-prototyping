@@ -6,19 +6,19 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showActionSlot = instance.getBoolean("Show Action Slot#1837:20")
-const showCloseButton2 = instance.getBoolean("Show Close Button#1837:37")
-const text3 = instance.getString("Text#1839:54")
-const showText4 = instance.getBoolean("Show Text#1839:88")
-const actionSlot5Swap = instance.getBoolean("Show Action Slot#1837:20") ? instance.getInstanceSwap("Action Slot#11636:7") : null
+const showActionSlot = instance.getBoolean("Show Action Slot")
+const showCloseButton2 = instance.getBoolean("Show Close Button")
+const text3 = instance.getString("Text")
+const showText4 = instance.getBoolean("Show Text")
+const actionSlot5Swap = instance.getBoolean("Show Action Slot") ? instance.getInstanceSwap("Action Slot") : null
 const actionSlot5 = actionSlot5Swap && actionSlot5Swap.type === 'INSTANCE' ? actionSlot5Swap.executeTemplate().example : undefined
-const imageSlot6Swap = true ? instance.getInstanceSwap("Image Slot#13192:0") : null
+const imageSlot6Swap = true ? instance.getInstanceSwap("Image Slot") : null
 const imageSlot6 = imageSlot6Swap && imageSlot6Swap.type === 'INSTANCE' ? imageSlot6Swap.executeTemplate().example : undefined
-const titleLabel7 = instance.getString("Title Label#17774:25")
+const titleLabel7 = instance.getString("Title Label")
 const showImageSlot8 = instance.getEnum("Show Image Slot", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsCardNotification${showActionSlot ? '' : ' showActionSlot={false}'}${showCloseButton2 ? '' : ' showCloseButton={false}'}${text3 !== undefined && text3 !== "LOREM" ? (/["{}<>\n]/.test(text3) ? ` text={${JSON.stringify(text3)}}` : ` text="${text3}"`) : ''}${showText4 ? '' : ' showText={false}'}${actionSlot5 ? figma.code` actionSlot={${actionSlot5}}` : ''}${imageSlot6 ? figma.code` imageSlot={${imageSlot6}}` : ''}${titleLabel7 !== undefined && titleLabel7 !== "LOREM" ? (/["{}<>\n]/.test(titleLabel7) ? ` titleLabel={${JSON.stringify(titleLabel7)}}` : ` titleLabel="${titleLabel7}"`) : ''}${showImageSlot8 ? '' : ' showImageSlot={false}'} />`,
+  example: figma.code`<OdsCardNotification${showActionSlot ? '' : ' showActionSlot={false}'}${showCloseButton2 ? '' : ' showCloseButton={false}'}${text3 !== undefined && String(text3) !== "LOREM" ? figma.code` text="${text3}"` : ''}${showText4 ? '' : ' showText={false}'}${actionSlot5 ? figma.code` actionSlot={${actionSlot5}}` : ''}${imageSlot6 ? figma.code` imageSlot={${imageSlot6}}` : ''}${titleLabel7 !== undefined && String(titleLabel7) !== "LOREM" ? figma.code` titleLabel="${titleLabel7}"` : ''}${showImageSlot8 ? '' : ' showImageSlot={false}'} />`,
   imports: ['import { OdsCardNotification } from "@ods/components"'],
   id: 'ods-card-notification',
   metadata: { nestable: true },

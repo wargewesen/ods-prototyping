@@ -5,8 +5,8 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showCloseButton = instance.getBoolean("Show Close Button#6581:2")
-const showControlPanel2 = instance.getBoolean("Show Control Panel#6761:2")
+const showCloseButton = instance.getBoolean("Show Close Button")
+const showControlPanel2 = instance.getBoolean("Show Control Panel")
 
 export default {
   example: figma.code`<OdsVideoPlayer${showCloseButton ? '' : ' showCloseButton={false}'}${showControlPanel2 ? '' : ' showControlPanel={false}'} />`,

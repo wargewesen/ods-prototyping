@@ -5,7 +5,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const expanded = instance.getBoolean("Expanded#16202:0")
+const expanded = instance.getBoolean("Expanded")
 const size2 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const status3 = instance.getEnum("Status", { "Unfilled": "unfilled", "Editing": "editing", "Filled": "filled" })
 

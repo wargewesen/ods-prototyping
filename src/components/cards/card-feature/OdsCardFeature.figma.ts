@@ -5,7 +5,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const contentSlotSwap = true ? instance.getInstanceSwap("Content Slot#9079:3") : null
+const contentSlotSwap = true ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot = contentSlotSwap && contentSlotSwap.type === 'INSTANCE' ? contentSlotSwap.executeTemplate().example : undefined
 
 export default {

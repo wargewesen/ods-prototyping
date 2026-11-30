@@ -5,23 +5,23 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showLabel = instance.getBoolean("Show Label#1407:151")
-const labelText2 = instance.getString("Label Text#1407:185")
-const showCounterText3 = instance.getBoolean("Show Counter Text#1407:219")
-const counterText4 = instance.getString("Counter Text#1407:253")
-const showHelperText5 = instance.getBoolean("Show Helper Text#1407:457")
-const helperText6 = instance.getString("Helper Text#1407:491")
-const extraDataText7 = instance.getString("Extra Data Text#1407:559")
-const showExtraDataLabel8 = instance.getBoolean("Show Extra Data Label#4661:0")
-const showExtraData9 = instance.getBoolean("Show Extra Data#7527:0")
-const showMainDataIcon10 = instance.getBoolean("Show Main Data Icon#7527:86")
-const showExtraDataIcon11 = instance.getBoolean("Show Extra Data Icon#7527:90")
+const showLabel = instance.getBoolean("Show Label")
+const labelText2 = instance.getString("Label Text")
+const showCounterText3 = instance.getBoolean("Show Counter Text")
+const counterText4 = instance.getString("Counter Text")
+const showHelperText5 = instance.getBoolean("Show Helper Text")
+const helperText6 = instance.getString("Helper Text")
+const extraDataText7 = instance.getString("Extra Data Text")
+const showExtraDataLabel8 = instance.getBoolean("Show Extra Data Label")
+const showExtraData9 = instance.getBoolean("Show Extra Data")
+const showMainDataIcon10 = instance.getBoolean("Show Main Data Icon")
+const showExtraDataIcon11 = instance.getBoolean("Show Extra Data Icon")
 const size12 = instance.getEnum("Size", { "Small": "small", "Medium": "medium", "Large": "large" })
 const mode13 = instance.getEnum("Mode", { "Standard": "standard", "Highlight": "highlight", "Error": "error", "Success": "success" })
 const disabled14 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsProgressBar${showLabel ? '' : ' showLabel={false}'}${labelText2 !== undefined && labelText2 !== "Label" ? (/["{}<>\n]/.test(labelText2) ? ` labelText={${JSON.stringify(labelText2)}}` : ` labelText="${labelText2}"`) : ''}${showCounterText3 ? '' : ' showCounterText={false}'}${counterText4 !== undefined && counterText4 !== "Counter text" ? (/["{}<>\n]/.test(counterText4) ? ` counterText={${JSON.stringify(counterText4)}}` : ` counterText="${counterText4}"`) : ''}${showHelperText5 ? '' : ' showHelperText={false}'}${helperText6 !== undefined && helperText6 !== "Helper text" ? (/["{}<>\n]/.test(helperText6) ? ` helperText={${JSON.stringify(helperText6)}}` : ` helperText="${helperText6}"`) : ''}${extraDataText7 !== undefined && extraDataText7 !== "+Extra data" ? (/["{}<>\n]/.test(extraDataText7) ? ` extraDataText={${JSON.stringify(extraDataText7)}}` : ` extraDataText="${extraDataText7}"`) : ''}${showExtraDataLabel8 ? '' : ' showExtraDataLabel={false}'}${showExtraData9 ? '' : ' showExtraData={false}'}${showMainDataIcon10 ? '' : ' showMainDataIcon={false}'}${showExtraDataIcon11 ? '' : ' showExtraDataIcon={false}'}${size12 !== undefined && String(size12) !== "small" ? ` size="${size12}"` : ''}${mode13 !== undefined && String(mode13) !== "standard" ? ` mode="${mode13}"` : ''}${disabled14 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsProgressBar${showLabel ? '' : ' showLabel={false}'}${labelText2 !== undefined && String(labelText2) !== "Label" ? figma.code` labelText="${labelText2}"` : ''}${showCounterText3 ? '' : ' showCounterText={false}'}${counterText4 !== undefined && String(counterText4) !== "Counter text" ? figma.code` counterText="${counterText4}"` : ''}${showHelperText5 ? '' : ' showHelperText={false}'}${helperText6 !== undefined && String(helperText6) !== "Helper text" ? figma.code` helperText="${helperText6}"` : ''}${extraDataText7 !== undefined && String(extraDataText7) !== "+Extra data" ? figma.code` extraDataText="${extraDataText7}"` : ''}${showExtraDataLabel8 ? '' : ' showExtraDataLabel={false}'}${showExtraData9 ? '' : ' showExtraData={false}'}${showMainDataIcon10 ? '' : ' showMainDataIcon={false}'}${showExtraDataIcon11 ? '' : ' showExtraDataIcon={false}'}${size12 !== undefined && String(size12) !== "small" ? ` size="${size12}"` : ''}${mode13 !== undefined && String(mode13) !== "standard" ? ` mode="${mode13}"` : ''}${disabled14 ? ' disabled' : ''} />`,
   imports: ['import { OdsProgressBar } from "@ods/components"'],
   id: 'ods-progress-bar',
   metadata: { nestable: true },

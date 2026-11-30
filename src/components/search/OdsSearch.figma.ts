@@ -5,15 +5,15 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showResultList = instance.getBoolean("Show Result List#15905:0")
-const resultListSlotLXxl2Swap = true ? instance.getInstanceSwap("Result List Slot L-XXL#16748:13") : null
+const showResultList = instance.getBoolean("Show Result List")
+const resultListSlotLXxl2Swap = true ? instance.getInstanceSwap("Result List Slot L-XXL") : null
 const resultListSlotLXxl2 = resultListSlotLXxl2Swap && resultListSlotLXxl2Swap.type === 'INSTANCE' ? resultListSlotLXxl2Swap.executeTemplate().example : undefined
-const showSuggestionList3 = instance.getBoolean("Show Suggestion List#16748:39")
-const suggestionListSlotLXxl4Swap = true ? instance.getInstanceSwap("Suggestion List Slot L-XXL#19729:39") : null
+const showSuggestionList3 = instance.getBoolean("Show Suggestion List")
+const suggestionListSlotLXxl4Swap = true ? instance.getInstanceSwap("Suggestion List Slot L-XXL") : null
 const suggestionListSlotLXxl4 = suggestionListSlotLXxl4Swap && suggestionListSlotLXxl4Swap.type === 'INSTANCE' ? suggestionListSlotLXxl4Swap.executeTemplate().example : undefined
-const suggestionListSlotSM5Swap = true ? instance.getInstanceSwap("Suggestion List Slot S-M#19742:50") : null
+const suggestionListSlotSM5Swap = true ? instance.getInstanceSwap("Suggestion List Slot S-M") : null
 const suggestionListSlotSM5 = suggestionListSlotSM5Swap && suggestionListSlotSM5Swap.type === 'INSTANCE' ? suggestionListSlotSM5Swap.executeTemplate().example : undefined
-const resultListSlotSM6Swap = true ? instance.getInstanceSwap("Result List Slot S-M#19742:61") : null
+const resultListSlotSM6Swap = true ? instance.getInstanceSwap("Result List Slot S-M") : null
 const resultListSlotSM6 = resultListSlotSM6Swap && resultListSlotSM6Swap.type === 'INSTANCE' ? resultListSlotSM6Swap.executeTemplate().example : undefined
 const breakpoint7 = instance.getEnum("Breakpoint", { "L-XXL": "l-xxl", "S-M": "s-m" })
 const type8 = instance.getEnum("Type", { "Unfilled": "unfilled", "Clear": "clear", "Typing": "typing", "Submitted": "submitted" })

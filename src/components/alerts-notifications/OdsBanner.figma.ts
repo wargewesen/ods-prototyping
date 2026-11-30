@@ -5,17 +5,17 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showTitle = instance.getBoolean("Show Title#8219:75")
-const showText2 = instance.getBoolean("Show Text#8219:80")
-const showLinks3 = instance.getBoolean("Show Links#8219:85")
-const show2ndLink4 = instance.getBoolean("Show 2nd Link#8219:90")
-const title5 = instance.getString("Title#8219:100")
-const text6 = instance.getString("Text#8219:105")
-const showCloseButton7 = instance.getBoolean("Show Close Button#19231:0")
+const showTitle = instance.getBoolean("Show Title")
+const showText2 = instance.getBoolean("Show Text")
+const showLinks3 = instance.getBoolean("Show Links")
+const show2ndLink4 = instance.getBoolean("Show 2nd Link")
+const title5 = instance.getString("Title")
+const text6 = instance.getString("Text")
+const showCloseButton7 = instance.getBoolean("Show Close Button")
 const mode8 = instance.getEnum("Mode", { "Error": "error", "Warning": "warning", "Success": "success", "Informative": "informative" })
 
 export default {
-  example: figma.code`<OdsBanner${showTitle ? '' : ' showTitle={false}'}${showText2 ? '' : ' showText={false}'}${showLinks3 ? '' : ' showLinks={false}'}${show2ndLink4 ? '' : ' show2ndLink={false}'}${title5 !== undefined && title5 !== "\u0000" ? (/["{}<>\n]/.test(title5) ? ` title={${JSON.stringify(title5)}}` : ` title="${title5}"`) : ''}${text6 !== undefined && text6 !== "TEXT" ? (/["{}<>\n]/.test(text6) ? ` text={${JSON.stringify(text6)}}` : ` text="${text6}"`) : ''}${showCloseButton7 ? '' : ' showCloseButton={false}'}${mode8 !== undefined && String(mode8) !== "error" ? ` mode="${mode8}"` : ''} />`,
+  example: figma.code`<OdsBanner${showTitle ? '' : ' showTitle={false}'}${showText2 ? '' : ' showText={false}'}${showLinks3 ? '' : ' showLinks={false}'}${show2ndLink4 ? '' : ' show2ndLink={false}'}${title5 !== undefined && String(title5) !== "\u0000" ? figma.code` title="${title5}"` : ''}${text6 !== undefined && String(text6) !== "TEXT" ? figma.code` text="${text6}"` : ''}${showCloseButton7 ? '' : ' showCloseButton={false}'}${mode8 !== undefined && String(mode8) !== "error" ? ` mode="${mode8}"` : ''} />`,
   imports: ['import { OdsBanner } from "@ods/components"'],
   id: 'ods-banner',
   metadata: { nestable: true },

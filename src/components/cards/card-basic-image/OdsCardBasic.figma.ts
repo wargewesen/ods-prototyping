@@ -6,10 +6,10 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showActionSlot = instance.getBoolean("Show Action Slot#16270:0")
-const actionSlot2Swap = instance.getBoolean("Show Action Slot#16270:0") ? instance.getInstanceSwap("Action Slot#16270:1") : null
+const showActionSlot = instance.getBoolean("Show Action Slot")
+const actionSlot2Swap = instance.getBoolean("Show Action Slot") ? instance.getInstanceSwap("Action Slot") : null
 const actionSlot2 = actionSlot2Swap && actionSlot2Swap.type === 'INSTANCE' ? actionSlot2Swap.executeTemplate().example : undefined
-const contentSlot3Swap = true ? instance.getInstanceSwap("Content Slot#16327:0") : null
+const contentSlot3Swap = true ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot3 = contentSlot3Swap && contentSlot3Swap.type === 'INSTANCE' ? contentSlot3Swap.executeTemplate().example : undefined
 const size4 = instance.getEnum("Size", { "Small": "small", "Medium": "medium", "Large": "large" })
 const customHeight5 = instance.getEnum("Custom Height", { "True": true, "False": false })

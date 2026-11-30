@@ -5,7 +5,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showArrows = instance.getBoolean("Show Arrows#124613:0")
+const showArrows = instance.getBoolean("Show Arrows")
 const dots2 = instance.getEnum("Dots", { "3": "3", "4": "4", "5": "5", "6": "6", "7": "7" })
 
 export default {

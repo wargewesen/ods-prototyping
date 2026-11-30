@@ -5,9 +5,9 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const show3rdButton = instance.getBoolean("Show 3rd Button#19475:0")
-const show2ndButton2 = instance.getBoolean("Show 2nd Button#19475:3")
-const showButton3 = instance.getBoolean("Show Button#19475:6")
+const show3rdButton = instance.getBoolean("Show 3rd Button")
+const show2ndButton2 = instance.getBoolean("Show 2nd Button")
+const showButton3 = instance.getBoolean("Show Button")
 const variant4 = instance.getEnum("Variant", { "Stacked": "stacked", "Side by Side": "side-by-side", "Side by Side Fill": "side-by-side-fill" })
 
 export default {

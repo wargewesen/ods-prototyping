@@ -5,12 +5,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#4467:0")
+const label = instance.getString("Label")
 const placement2 = instance.getEnum("Placement", { "Top": "top", "Bottom": "bottom", "Right": "right", "Left": "left" })
 const alignment3 = instance.getEnum("Alignment", { "Start": "start", "Center": "center", "End": "end" })
 
 export default {
-  example: figma.code`<OdsTooltip${label !== undefined && label !== "Tooltip label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${placement2 !== undefined && String(placement2) !== "top" ? ` placement="${placement2}"` : ''}${alignment3 !== undefined && String(alignment3) !== "center" ? ` alignment="${alignment3}"` : ''} />`,
+  example: figma.code`<OdsTooltip${label !== undefined && String(label) !== "Tooltip label" ? figma.code` label="${label}"` : ''}${placement2 !== undefined && String(placement2) !== "top" ? ` placement="${placement2}"` : ''}${alignment3 !== undefined && String(alignment3) !== "center" ? ` alignment="${alignment3}"` : ''} />`,
   imports: ['import { OdsTooltip } from "@ods/components"'],
   id: 'ods-tooltip',
   metadata: { nestable: true },

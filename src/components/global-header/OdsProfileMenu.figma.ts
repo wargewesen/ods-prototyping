@@ -5,13 +5,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showApplicationName = instance.getBoolean("Show Application Name#21479:12")
-const applicationName2 = instance.getString("Application Name#21479:17")
+const showApplicationName = instance.getBoolean("Show Application Name")
+const applicationName2 = instance.getString("Application Name")
 const viewport3 = instance.getEnum("Viewport", { "Desktop": "desktop", "Tablet": "tablet", "Mobile": "mobile" })
 const loggedIn4 = instance.getEnum("Logged In", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsProfileMenu${showApplicationName ? '' : ' showApplicationName={false}'}${applicationName2 !== undefined && applicationName2 !== "Application name" ? (/["{}<>\n]/.test(applicationName2) ? ` applicationName={${JSON.stringify(applicationName2)}}` : ` applicationName="${applicationName2}"`) : ''}${viewport3 !== undefined && String(viewport3) !== "desktop" ? ` viewport="${viewport3}"` : ''}${loggedIn4 ? ' loggedIn' : ''} />`,
+  example: figma.code`<OdsProfileMenu${showApplicationName ? '' : ' showApplicationName={false}'}${applicationName2 !== undefined && String(applicationName2) !== "Application name" ? figma.code` applicationName="${applicationName2}"` : ''}${viewport3 !== undefined && String(viewport3) !== "desktop" ? ` viewport="${viewport3}"` : ''}${loggedIn4 ? ' loggedIn' : ''} />`,
   imports: ['import { OdsProfileMenu } from "@ods/components"'],
   id: 'ods-profile-menu',
   metadata: { nestable: true },

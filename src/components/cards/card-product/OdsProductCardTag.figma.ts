@@ -5,11 +5,11 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const labelText = instance.getString("Label Text#15116:0")
+const labelText = instance.getString("Label Text")
 const variant2 = instance.getEnum("Variant", { "Default": "default", "Discount": "discount", "Pre Order": "pre-order" })
 
 export default {
-  example: figma.code`<OdsProductCardTag${labelText !== undefined && labelText !== "Popular" ? (/["{}<>\n]/.test(labelText) ? ` labelText={${JSON.stringify(labelText)}}` : ` labelText="${labelText}"`) : ''}${variant2 !== undefined && String(variant2) !== "default" ? ` variant="${variant2}"` : ''} />`,
+  example: figma.code`<OdsProductCardTag${labelText !== undefined && String(labelText) !== "Popular" ? figma.code` labelText="${labelText}"` : ''}${variant2 !== undefined && String(variant2) !== "default" ? ` variant="${variant2}"` : ''} />`,
   imports: ['import { OdsProductCardTag } from "@ods/components"'],
   id: 'ods-product-card-tag',
   metadata: { nestable: true },

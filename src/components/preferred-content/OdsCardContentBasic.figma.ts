@@ -5,17 +5,17 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showLabel = instance.getBoolean("Show Label#16716:0")
-const label2 = instance.getString("Label#16716:1")
-const heading3 = instance.getString("Heading#16716:2")
-const subtitle4 = instance.getString("Subtitle#16716:3")
-const showSubtitle5 = instance.getBoolean("Show Subtitle#16716:4")
-const content6 = instance.getString("Content#16716:5")
-const showContent7 = instance.getBoolean("Show Content#16745:6")
+const showLabel = instance.getBoolean("Show Label")
+const label2 = instance.getString("Label")
+const heading3 = instance.getString("Heading")
+const subtitle4 = instance.getString("Subtitle")
+const showSubtitle5 = instance.getBoolean("Show Subtitle")
+const content6 = instance.getString("Content")
+const showContent7 = instance.getBoolean("Show Content")
 const size8 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 
 export default {
-  example: figma.code`<OdsCardContentBasic${showLabel ? '' : ' showLabel={false}'}${label2 !== undefined && label2 !== "Label" ? (/["{}<>\n]/.test(label2) ? ` label={${JSON.stringify(label2)}}` : ` label="${label2}"`) : ''}${heading3 !== undefined && heading3 !== "Heading" ? (/["{}<>\n]/.test(heading3) ? ` heading={${JSON.stringify(heading3)}}` : ` heading="${heading3}"`) : ''}${subtitle4 !== undefined && subtitle4 !== "Subtitle" ? (/["{}<>\n]/.test(subtitle4) ? ` subtitle={${JSON.stringify(subtitle4)}}` : ` subtitle="${subtitle4}"`) : ''}${showSubtitle5 ? '' : ' showSubtitle={false}'}${content6 !== undefined && content6 !== "LOREM" ? (/["{}<>\n]/.test(content6) ? ` content={${JSON.stringify(content6)}}` : ` content="${content6}"`) : ''}${showContent7 ? '' : ' showContent={false}'}${size8 !== undefined && String(size8) !== "large" ? ` size="${size8}"` : ''} />`,
+  example: figma.code`<OdsCardContentBasic${showLabel ? '' : ' showLabel={false}'}${label2 !== undefined && String(label2) !== "Label" ? figma.code` label="${label2}"` : ''}${heading3 !== undefined && String(heading3) !== "Heading" ? figma.code` heading="${heading3}"` : ''}${subtitle4 !== undefined && String(subtitle4) !== "Subtitle" ? figma.code` subtitle="${subtitle4}"` : ''}${showSubtitle5 ? '' : ' showSubtitle={false}'}${content6 !== undefined && String(content6) !== "LOREM" ? figma.code` content="${content6}"` : ''}${showContent7 ? '' : ' showContent={false}'}${size8 !== undefined && String(size8) !== "large" ? ` size="${size8}"` : ''} />`,
   imports: ['import { OdsCardContentBasic } from "@ods/components"'],
   id: 'ods-card-content-basic',
   metadata: { nestable: true },

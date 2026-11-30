@@ -5,16 +5,17 @@
 // not mapped: "State" – interaction state – CSS (:hover/:active/:focus-visible)
 import figma from 'figma'
 const instance = figma.selectedInstance
+const ICONS: Record<string, string> = {"108365:4":"collapse-down","65780:32368":"collapse-up","64511:22498":"success","64511:22987":"information","64511:22791":"warning","73836:22820":"error","64511:22506":"happy-person","64511:23078":"right-condensed","64511:22798":"user","64511:22688":"checkmark","73836:22818":"error","62304:22710":"arrow-right","64511:22686":"checkmark","64511:22689":"checkmark","83786:1752":"image-file","64511:23013":"navigation-left","64511:22488":"navigation-right","64511:22876":"minus","64511:22583":"close","73836:22809":"add","64511:22677":"history","64511:22571":"credit-card","74825:9785":"upload","74825:9794":"draft-file","64511:22505":"happy-person","64511:22489":"navigation-right","62304:22928":"home","64511:22487":"navigation-right","64511:22668":"search","64511:22901":"external-link","64511:22902":"external-link","64511:22670":"search","64511:22582":"close","64511:22985":"information","64511:22874":"minus","64511:22687":"checkmark","64511:23077":"right-condensed","64511:22523":"phone","64511:22976":"more","64511:22994":"refresh","64511:22790":"warning","64511:22497":"success","64511:22517":"high-priority","64511:22652":"star","64511:22650":"star","64511:22507":"happy-person","73836:22846":"lock","64511:22988":"information","73836:22821":"error","64511:22499":"success","64511:22883":"sort","64511:22659":"sort-indicator-down","64511:22762":"sort-indicator-up","64511:22580":"close"}
 
-const showIcon = instance.getBoolean("Show Icon#1111:0")
-const icon2Swap = instance.getInstanceSwap("Icon#1111:3")
-const icon2 = icon2Swap && icon2Swap.type === 'INSTANCE' ? icon2Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined
-const label3 = instance.getString("Label#1111:9")
-const selectedValue4 = instance.getString("Selected Value#1151:8")
-const inputText5 = instance.getString("Input Text#9344:0")
-const placeholderText6 = instance.getString("Placeholder Text#9344:39")
-const showExpandIcon7 = instance.getBoolean("Show Expand Icon#17292:306")
-const required8 = instance.getBoolean("Required#18666:0")
+const showIcon = instance.getBoolean("Show Icon")
+const icon2Swap = instance.getInstanceSwap("Icon")
+const icon2 = icon2Swap && icon2Swap.type === 'INSTANCE' ? (ICONS[icon2Swap.symbolId] || icon2Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined
+const label3 = instance.getString("Label")
+const selectedValue4 = instance.getString("Selected Value")
+const inputText5 = instance.getString("Input Text")
+const placeholderText6 = instance.getString("Placeholder Text")
+const showExpandIcon7 = instance.getBoolean("Show Expand Icon")
+const required8 = instance.getBoolean("Required")
 const size9 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const status10 = instance.getEnum("Status", { "Unfilled": "unfilled", "Cleared": "cleared", "Typing": "typing", "Filled": "filled" })
 const mode11 = instance.getEnum("Mode", { "Standard": "standard", "Informative": "informative", "Error": "error" })
@@ -23,7 +24,7 @@ const readOnly13 = instance.getEnum("Read Only", { "True": true, "False": false 
 const loading14 = instance.getEnum("Loading", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsCombobox${showIcon ? ' showIcon' : ''}${icon2 && icon2 !== "credit-card" ? ` icon="${icon2}"` : ''}${label3 !== undefined && label3 !== "Label" ? (/["{}<>\n]/.test(label3) ? ` label={${JSON.stringify(label3)}}` : ` label="${label3}"`) : ''}${selectedValue4 !== undefined && selectedValue4 !== "\u0000" ? (/["{}<>\n]/.test(selectedValue4) ? ` selectedValue={${JSON.stringify(selectedValue4)}}` : ` selectedValue="${selectedValue4}"`) : ''}${inputText5 !== undefined && inputText5 !== "\u0000" ? (/["{}<>\n]/.test(inputText5) ? ` inputText={${JSON.stringify(inputText5)}}` : ` inputText="${inputText5}"`) : ''}${placeholderText6 !== undefined && placeholderText6 !== "Placeholder" ? (/["{}<>\n]/.test(placeholderText6) ? ` placeholderText={${JSON.stringify(placeholderText6)}}` : ` placeholderText="${placeholderText6}"`) : ''}${showExpandIcon7 ? '' : ' showExpandIcon={false}'}${required8 ? ' required' : ''}${size9 !== undefined && String(size9) !== "large" ? ` size="${size9}"` : ''}${status10 !== undefined && String(status10) !== "\u0000" ? ` status="${status10}"` : ''}${mode11 !== undefined && String(mode11) !== "standard" ? ` mode="${mode11}"` : ''}${disabled12 ? ' disabled' : ''}${readOnly13 ? ' readOnly' : ''}${loading14 ? ' loading' : ''} />`,
+  example: figma.code`<OdsCombobox${showIcon ? ' showIcon' : ''}${icon2 && icon2 !== "credit-card" ? ` icon="${icon2}"` : ''}${label3 !== undefined && String(label3) !== "Label" ? figma.code` label="${label3}"` : ''}${selectedValue4 !== undefined && String(selectedValue4) !== "\u0000" ? figma.code` selectedValue="${selectedValue4}"` : ''}${inputText5 !== undefined && String(inputText5) !== "\u0000" ? figma.code` inputText="${inputText5}"` : ''}${placeholderText6 !== undefined && String(placeholderText6) !== "Placeholder" ? figma.code` placeholderText="${placeholderText6}"` : ''}${showExpandIcon7 ? '' : ' showExpandIcon={false}'}${required8 ? ' required' : ''}${size9 !== undefined && String(size9) !== "large" ? ` size="${size9}"` : ''}${status10 !== undefined && String(status10) !== "\u0000" ? ` status="${status10}"` : ''}${mode11 !== undefined && String(mode11) !== "standard" ? ` mode="${mode11}"` : ''}${disabled12 ? ' disabled' : ''}${readOnly13 ? ' readOnly' : ''}${loading14 ? ' loading' : ''} />`,
   imports: ['import { OdsCombobox } from "@ods/components"'],
   id: 'ods-combobox',
   metadata: { nestable: true },

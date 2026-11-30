@@ -6,9 +6,9 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showMetrics = instance.getBoolean("Show Metrics#8523:3")
-const showContent2 = instance.getBoolean("Show Content#8523:4")
-const contentSlot3Swap = true ? instance.getInstanceSwap("Content Slot#11297:0") : null
+const showMetrics = instance.getBoolean("Show Metrics")
+const showContent2 = instance.getBoolean("Show Content")
+const contentSlot3Swap = true ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot3 = contentSlot3Swap && contentSlot3Swap.type === 'INSTANCE' ? contentSlot3Swap.executeTemplate().example : undefined
 
 export default {

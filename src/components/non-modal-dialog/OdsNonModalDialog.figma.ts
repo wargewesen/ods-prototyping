@@ -5,22 +5,22 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showTitle = instance.getBoolean("Show Title#21055:0")
-const scrollable2 = instance.getBoolean("Scrollable#21055:1")
-const contentSlot3Swap = instance.getBoolean("Show Content Slot#21055:4") ? instance.getInstanceSwap("Content Slot#21055:2") : null
+const showTitle = instance.getBoolean("Show Title")
+const scrollable2 = instance.getBoolean("Scrollable")
+const contentSlot3Swap = instance.getBoolean("Show Content Slot") ? instance.getInstanceSwap("Content Slot") : null
 const contentSlot3 = contentSlot3Swap && contentSlot3Swap.type === 'INSTANCE' ? contentSlot3Swap.executeTemplate().example : undefined
-const showContentSlot4 = instance.getBoolean("Show Content Slot#21055:4")
-const showActionSlot5 = instance.getBoolean("Show Action Slot#21055:5")
-const showTextSection6 = instance.getBoolean("Show Text Section#21055:6")
-const bodyText7 = instance.getString("Body Text#21055:7")
-const headerText8 = instance.getString("Header Text#21055:9")
-const actionSlot9Swap = instance.getBoolean("Show Action Slot#21055:5") ? instance.getInstanceSwap("Action Slot#24792:0") : null
+const showContentSlot4 = instance.getBoolean("Show Content Slot")
+const showActionSlot5 = instance.getBoolean("Show Action Slot")
+const showTextSection6 = instance.getBoolean("Show Text Section")
+const bodyText7 = instance.getString("Body Text")
+const headerText8 = instance.getString("Header Text")
+const actionSlot9Swap = instance.getBoolean("Show Action Slot") ? instance.getInstanceSwap("Action Slot") : null
 const actionSlot9 = actionSlot9Swap && actionSlot9Swap.type === 'INSTANCE' ? actionSlot9Swap.executeTemplate().example : undefined
-const showCloseButton10 = instance.getBoolean("Show Close Button#24988:0")
+const showCloseButton10 = instance.getBoolean("Show Close Button")
 const stickyButton11 = instance.getEnum("Sticky Button", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsNonModalDialog${showTitle ? '' : ' showTitle={false}'}${scrollable2 ? ' scrollable' : ''}${contentSlot3 ? figma.code` contentSlot={${contentSlot3}}` : ''}${showContentSlot4 ? '' : ' showContentSlot={false}'}${showActionSlot5 ? '' : ' showActionSlot={false}'}${showTextSection6 ? '' : ' showTextSection={false}'}${bodyText7 !== undefined && bodyText7 !== "LOREM" ? (/["{}<>\n]/.test(bodyText7) ? ` bodyText={${JSON.stringify(bodyText7)}}` : ` bodyText="${bodyText7}"`) : ''}${headerText8 !== undefined && headerText8 !== "Header" ? (/["{}<>\n]/.test(headerText8) ? ` headerText={${JSON.stringify(headerText8)}}` : ` headerText="${headerText8}"`) : ''}${actionSlot9 ? figma.code` actionSlot={${actionSlot9}}` : ''}${showCloseButton10 ? '' : ' showCloseButton={false}'}${stickyButton11 ? ' stickyButton' : ''} />`,
+  example: figma.code`<OdsNonModalDialog${showTitle ? '' : ' showTitle={false}'}${scrollable2 ? ' scrollable' : ''}${contentSlot3 ? figma.code` contentSlot={${contentSlot3}}` : ''}${showContentSlot4 ? '' : ' showContentSlot={false}'}${showActionSlot5 ? '' : ' showActionSlot={false}'}${showTextSection6 ? '' : ' showTextSection={false}'}${bodyText7 !== undefined && String(bodyText7) !== "LOREM" ? figma.code` bodyText="${bodyText7}"` : ''}${headerText8 !== undefined && String(headerText8) !== "Header" ? figma.code` headerText="${headerText8}"` : ''}${actionSlot9 ? figma.code` actionSlot={${actionSlot9}}` : ''}${showCloseButton10 ? '' : ' showCloseButton={false}'}${stickyButton11 ? ' stickyButton' : ''} />`,
   imports: ['import { OdsNonModalDialog } from "@ods/components"'],
   id: 'ods-non-modal-dialog',
   metadata: { nestable: true },

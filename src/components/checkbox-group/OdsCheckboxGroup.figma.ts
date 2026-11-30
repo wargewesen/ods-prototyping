@@ -5,14 +5,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const title = instance.getBoolean("Title#5657:0")
-const titleText2 = instance.getString("Title Text#5751:0")
-const supportMessage3 = instance.getBoolean("Support Message#5962:0")
+const title = instance.getBoolean("Title")
+const titleText2 = instance.getString("Title Text")
+const supportMessage3 = instance.getBoolean("Support Message")
 const type4 = instance.getEnum("Type", { "Standard": "standard", "Nested": "nested" })
 const size5 = instance.getEnum("Size", { "Small": "small", "Large": "large" })
 
 export default {
-  example: figma.code`<OdsCheckboxGroup${title ? '' : ' title={false}'}${titleText2 !== undefined && titleText2 !== "Title" ? (/["{}<>\n]/.test(titleText2) ? ` titleText={${JSON.stringify(titleText2)}}` : ` titleText="${titleText2}"`) : ''}${supportMessage3 ? '' : ' supportMessage={false}'}${type4 !== undefined && String(type4) !== "standard" ? ` type="${type4}"` : ''}${size5 !== undefined && String(size5) !== "large" ? ` size="${size5}"` : ''} />`,
+  example: figma.code`<OdsCheckboxGroup${title ? '' : ' title={false}'}${titleText2 !== undefined && String(titleText2) !== "Title" ? figma.code` titleText="${titleText2}"` : ''}${supportMessage3 ? '' : ' supportMessage={false}'}${type4 !== undefined && String(type4) !== "standard" ? ` type="${type4}"` : ''}${size5 !== undefined && String(size5) !== "large" ? ` size="${size5}"` : ''} />`,
   imports: ['import { OdsCheckboxGroup } from "@ods/components"'],
   id: 'ods-checkbox-group',
   metadata: { nestable: true },

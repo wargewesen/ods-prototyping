@@ -6,14 +6,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#17568:19")
-const showLabel2 = instance.getBoolean("Show Label#17703:9")
+const label = instance.getString("Label")
+const showLabel2 = instance.getBoolean("Show Label")
 const type3 = instance.getEnum("Type", { "Unsorted": "unsorted", "Sorted Down": "sorted-down", "Sorted Up": "sorted-up" })
 const alignment4 = instance.getEnum("Alignment", { "Left": "left", "Right": "right" })
 const showSortIndicator5 = instance.getEnum("Show Sort Indicator", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsTableHeadCell${label !== undefined && label !== "Label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${showLabel2 ? '' : ' showLabel={false}'}${type3 !== undefined && String(type3) !== "unsorted" ? ` type="${type3}"` : ''}${alignment4 !== undefined && String(alignment4) !== "left" ? ` alignment="${alignment4}"` : ''}${showSortIndicator5 ? ' showSortIndicator' : ''} />`,
+  example: figma.code`<OdsTableHeadCell${label !== undefined && String(label) !== "Label" ? figma.code` label="${label}"` : ''}${showLabel2 ? '' : ' showLabel={false}'}${type3 !== undefined && String(type3) !== "unsorted" ? ` type="${type3}"` : ''}${alignment4 !== undefined && String(alignment4) !== "left" ? ` alignment="${alignment4}"` : ''}${showSortIndicator5 ? ' showSortIndicator' : ''} />`,
   imports: ['import { OdsTableHeadCell } from "@ods/components"'],
   id: 'ods-table-head-cell',
   metadata: { nestable: true },

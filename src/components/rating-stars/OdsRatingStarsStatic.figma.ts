@@ -5,14 +5,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showLabel = instance.getBoolean("Show Label#18836:0")
-const label2 = instance.getString("Label#18836:6")
-const helperText3 = instance.getString("Helper Text#18836:12")
-const showHelperText4 = instance.getBoolean("Show Helper Text#18836:18")
+const showLabel = instance.getBoolean("Show Label")
+const label2 = instance.getString("Label")
+const helperText3 = instance.getString("Helper Text")
+const showHelperText4 = instance.getBoolean("Show Helper Text")
 const stars5 = instance.getEnum("Stars", { "1": "1", "2": "2", "3": "3", "4": "4", "5": "5" })
 
 export default {
-  example: figma.code`<OdsRatingStarsStatic${showLabel ? '' : ' showLabel={false}'}${label2 !== undefined && label2 !== "Rating Label" ? (/["{}<>\n]/.test(label2) ? ` label={${JSON.stringify(label2)}}` : ` label="${label2}"`) : ''}${helperText3 !== undefined && helperText3 !== "Helper Text" ? (/["{}<>\n]/.test(helperText3) ? ` helperText={${JSON.stringify(helperText3)}}` : ` helperText="${helperText3}"`) : ''}${showHelperText4 ? '' : ' showHelperText={false}'}${stars5 !== undefined && String(stars5) !== "1" ? ` stars="${stars5}"` : ''} />`,
+  example: figma.code`<OdsRatingStarsStatic${showLabel ? '' : ' showLabel={false}'}${label2 !== undefined && String(label2) !== "Rating Label" ? figma.code` label="${label2}"` : ''}${helperText3 !== undefined && String(helperText3) !== "Helper Text" ? figma.code` helperText="${helperText3}"` : ''}${showHelperText4 ? '' : ' showHelperText={false}'}${stars5 !== undefined && String(stars5) !== "1" ? ` stars="${stars5}"` : ''} />`,
   imports: ['import { OdsRatingStarsStatic } from "@ods/components"'],
   id: 'ods-rating-stars-static',
   metadata: { nestable: true },

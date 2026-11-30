@@ -6,14 +6,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const headerText = instance.getString("Header Text#2798:0")
-const contentSlot2 = true ? instance.getSlot("Content Slot#108234:0") : undefined
+const headerText = instance.getString("Header Text")
+const contentSlot2 = true ? instance.getSlot("Content Slot") : undefined
 const size3 = instance.getEnum("Size", { "Large": "large", "Small": "small" })
 const expanded4 = instance.getEnum("Expanded", { "True": true, "False": false })
 const disabled5 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsAccordion${headerText !== undefined && headerText !== "Header" ? (/["{}<>\n]/.test(headerText) ? ` headerText={${JSON.stringify(headerText)}}` : ` headerText="${headerText}"`) : ''}${contentSlot2 ? figma.code` contentSlot={<>${contentSlot2}</>}` : ''}${size3 !== undefined && String(size3) !== "large" ? ` size="${size3}"` : ''}${expanded4 ? ' expanded' : ''}${disabled5 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsAccordion${headerText !== undefined && String(headerText) !== "Header" ? figma.code` headerText="${headerText}"` : ''}${contentSlot2 ? figma.code` contentSlot={<>${contentSlot2}</>}` : ''}${size3 !== undefined && String(size3) !== "large" ? ` size="${size3}"` : ''}${expanded4 ? ' expanded' : ''}${disabled5 ? ' disabled' : ''} />`,
   imports: ['import { OdsAccordion } from "@ods/components"'],
   id: 'ods-accordion',
   metadata: { nestable: true },

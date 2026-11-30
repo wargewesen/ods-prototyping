@@ -6,14 +6,14 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#39998:7")
+const label = instance.getString("Label")
 const selected2 = instance.getEnum("Selected", { "True": true, "False": false })
 const inActiveMonth3 = instance.getEnum("In Active Month", { "True": true, "False": false })
 const showToday4 = instance.getEnum("Show Today", { "True": true, "False": false })
 const disabled5 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsDatePickerDaySmall${label !== undefined && label !== "\u0000" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${selected2 ? ' selected' : ''}${inActiveMonth3 ? ' inActiveMonth' : ''}${showToday4 ? ' showToday' : ''}${disabled5 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsDatePickerDaySmall${label !== undefined && String(label) !== "\u0000" ? figma.code` label="${label}"` : ''}${selected2 ? ' selected' : ''}${inActiveMonth3 ? ' inActiveMonth' : ''}${showToday4 ? ' showToday' : ''}${disabled5 ? ' disabled' : ''} />`,
   imports: ['import { OdsDatePickerDaySmall } from "@ods/components"'],
   id: 'ods-date-picker-day-small',
   metadata: { nestable: true },

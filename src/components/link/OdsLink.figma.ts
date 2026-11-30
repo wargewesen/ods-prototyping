@@ -5,20 +5,21 @@
 // not mapped: "State" – interaction state – CSS (:hover/:active/:focus-visible)
 import figma from 'figma'
 const instance = figma.selectedInstance
+const ICONS: Record<string, string> = {"108365:4":"collapse-down","65780:32368":"collapse-up","64511:22498":"success","64511:22987":"information","64511:22791":"warning","73836:22820":"error","64511:22506":"happy-person","64511:23078":"right-condensed","64511:22798":"user","64511:22688":"checkmark","73836:22818":"error","62304:22710":"arrow-right","64511:22686":"checkmark","64511:22689":"checkmark","83786:1752":"image-file","64511:23013":"navigation-left","64511:22488":"navigation-right","64511:22876":"minus","64511:22583":"close","73836:22809":"add","64511:22677":"history","64511:22571":"credit-card","74825:9785":"upload","74825:9794":"draft-file","64511:22505":"happy-person","64511:22489":"navigation-right","62304:22928":"home","64511:22487":"navigation-right","64511:22668":"search","64511:22901":"external-link","64511:22902":"external-link","64511:22670":"search","64511:22582":"close","64511:22985":"information","64511:22874":"minus","64511:22687":"checkmark","64511:23077":"right-condensed","64511:22523":"phone","64511:22976":"more","64511:22994":"refresh","64511:22790":"warning","64511:22497":"success","64511:22517":"high-priority","64511:22652":"star","64511:22650":"star","64511:22507":"happy-person","73836:22846":"lock","64511:22988":"information","73836:22821":"error","64511:22499":"success","64511:22883":"sort","64511:22659":"sort-indicator-down","64511:22762":"sort-indicator-up","64511:22580":"close"}
 
-const showLeftIcon = instance.getBoolean("Show Left Icon#2339:0")
-const showRightIcon2 = instance.getBoolean("Show Right Icon#2339:5")
-const rightIcon3Swap = instance.getInstanceSwap("Right Icon#2339:10")
-const rightIcon3 = rightIcon3Swap && rightIcon3Swap.type === 'INSTANCE' ? rightIcon3Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined
-const leftIcon4Swap = instance.getInstanceSwap("Left Icon#2339:47")
-const leftIcon4 = leftIcon4Swap && leftIcon4Swap.type === 'INSTANCE' ? leftIcon4Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') : undefined
-const label5 = instance.getString("Label#2744:31")
+const showLeftIcon = instance.getBoolean("Show Left Icon")
+const showRightIcon2 = instance.getBoolean("Show Right Icon")
+const rightIcon3Swap = instance.getInstanceSwap("Right Icon")
+const rightIcon3 = rightIcon3Swap && rightIcon3Swap.type === 'INSTANCE' ? (ICONS[rightIcon3Swap.symbolId] || rightIcon3Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined
+const leftIcon4Swap = instance.getInstanceSwap("Left Icon")
+const leftIcon4 = leftIcon4Swap && leftIcon4Swap.type === 'INSTANCE' ? (ICONS[leftIcon4Swap.symbolId] || leftIcon4Swap.name.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) : undefined
+const label5 = instance.getString("Label")
 const type6 = instance.getEnum("Type", { "Primary": "primary", "Secondary": "secondary" })
 const alignment7 = instance.getEnum("Alignment", { "Left": "left", "Right": "right", "Centered": "centered" })
 const disabled8 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsLink${showLeftIcon ? ' showLeftIcon' : ''}${showRightIcon2 ? ' showRightIcon' : ''}${rightIcon3 && rightIcon3 !== "navigation-right" ? ` rightIcon="${rightIcon3}"` : ''}${leftIcon4 && leftIcon4 !== "navigation-left" ? ` leftIcon="${leftIcon4}"` : ''}${label5 !== undefined && label5 !== "Link" ? (/["{}<>\n]/.test(label5) ? ` label={${JSON.stringify(label5)}}` : ` label="${label5}"`) : ''}${type6 !== undefined && String(type6) !== "primary" ? ` type="${type6}"` : ''}${alignment7 !== undefined && String(alignment7) !== "left" ? ` alignment="${alignment7}"` : ''}${disabled8 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsLink${showLeftIcon ? ' showLeftIcon' : ''}${showRightIcon2 ? ' showRightIcon' : ''}${rightIcon3 && rightIcon3 !== "navigation-right" ? ` rightIcon="${rightIcon3}"` : ''}${leftIcon4 && leftIcon4 !== "navigation-left" ? ` leftIcon="${leftIcon4}"` : ''}${label5 !== undefined && String(label5) !== "Link" ? figma.code` label="${label5}"` : ''}${type6 !== undefined && String(type6) !== "primary" ? ` type="${type6}"` : ''}${alignment7 !== undefined && String(alignment7) !== "left" ? ` alignment="${alignment7}"` : ''}${disabled8 ? ' disabled' : ''} />`,
   imports: ['import { OdsLink } from "@ods/components"'],
   id: 'ods-link',
   metadata: { nestable: true },

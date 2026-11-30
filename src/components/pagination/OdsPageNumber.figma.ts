@@ -6,12 +6,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#796:1")
+const label = instance.getString("Label")
 const selected2 = instance.getEnum("Selected", { "True": true, "False": false })
 const dots3 = instance.getEnum("Dots", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsPageNumber${label !== undefined && label !== "1" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${selected2 ? ' selected' : ''}${dots3 ? ' dots' : ''} />`,
+  example: figma.code`<OdsPageNumber${label !== undefined && String(label) !== "1" ? figma.code` label="${label}"` : ''}${selected2 ? ' selected' : ''}${dots3 ? ' dots' : ''} />`,
   imports: ['import { OdsPageNumber } from "@ods/components"'],
   id: 'ods-page-number',
   metadata: { nestable: true },

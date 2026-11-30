@@ -5,18 +5,18 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showMainIconMenu = instance.getBoolean("Show Main Icon Menu#848:0")
-const showTools2 = instance.getBoolean("Show Tools#11790:120")
-const showApplicationName3 = instance.getBoolean("Show Application Name#13058:15")
-const applicationName4 = instance.getString("Application Name#21595:0")
-const showPrimaryLinks5 = instance.getBoolean("Show Primary Links#22116:66")
-const showSecondaryLinks6 = instance.getBoolean("Show Secondary Links#22116:77")
-const showLanguageSelection7 = instance.getBoolean("Show Language Selection#22116:88")
+const showMainIconMenu = instance.getBoolean("Show Main Icon Menu")
+const showTools2 = instance.getBoolean("Show Tools")
+const showApplicationName3 = instance.getBoolean("Show Application Name")
+const applicationName4 = instance.getString("Application Name")
+const showPrimaryLinks5 = instance.getBoolean("Show Primary Links")
+const showSecondaryLinks6 = instance.getBoolean("Show Secondary Links")
+const showLanguageSelection7 = instance.getBoolean("Show Language Selection")
 const viewport8 = instance.getEnum("Viewport", { "XXL Large Desktop": "xxl-large-desktop", "XL Desktop": "xl-desktop", "L Laptop": "l-laptop", "M Tablet": "m-tablet", "S Mobile": "s-mobile" })
 const profileMenu9 = instance.getEnum("Profile Menu", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsSubtleGlobalHeader${showMainIconMenu ? '' : ' showMainIconMenu={false}'}${showTools2 ? '' : ' showTools={false}'}${showApplicationName3 ? '' : ' showApplicationName={false}'}${applicationName4 !== undefined && applicationName4 !== "\u0000" ? (/["{}<>\n]/.test(applicationName4) ? ` applicationName={${JSON.stringify(applicationName4)}}` : ` applicationName="${applicationName4}"`) : ''}${showPrimaryLinks5 ? '' : ' showPrimaryLinks={false}'}${showSecondaryLinks6 ? '' : ' showSecondaryLinks={false}'}${showLanguageSelection7 ? '' : ' showLanguageSelection={false}'}${viewport8 !== undefined && String(viewport8) !== "\u0000" ? ` viewport="${viewport8}"` : ''}${profileMenu9 ? ' profileMenu' : ''} />`,
+  example: figma.code`<OdsSubtleGlobalHeader${showMainIconMenu ? '' : ' showMainIconMenu={false}'}${showTools2 ? '' : ' showTools={false}'}${showApplicationName3 ? '' : ' showApplicationName={false}'}${applicationName4 !== undefined && String(applicationName4) !== "\u0000" ? figma.code` applicationName="${applicationName4}"` : ''}${showPrimaryLinks5 ? '' : ' showPrimaryLinks={false}'}${showSecondaryLinks6 ? '' : ' showSecondaryLinks={false}'}${showLanguageSelection7 ? '' : ' showLanguageSelection={false}'}${viewport8 !== undefined && String(viewport8) !== "\u0000" ? ` viewport="${viewport8}"` : ''}${profileMenu9 ? ' profileMenu' : ''} />`,
   imports: ['import { OdsSubtleGlobalHeader } from "@ods/components"'],
   id: 'ods-subtle-global-header',
   metadata: { nestable: true },

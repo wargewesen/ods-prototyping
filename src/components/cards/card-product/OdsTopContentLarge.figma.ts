@@ -5,9 +5,9 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showEnergyLabel = instance.getBoolean("Show Energy Label#10054:0")
-const showProductCardTag2 = instance.getBoolean("Show Product Card Tag#10054:1")
-const energyLabelSlot3Swap = true ? instance.getInstanceSwap("Energy Label Slot#10484:17") : null
+const showEnergyLabel = instance.getBoolean("Show Energy Label")
+const showProductCardTag2 = instance.getBoolean("Show Product Card Tag")
+const energyLabelSlot3Swap = true ? instance.getInstanceSwap("Energy Label Slot") : null
 const energyLabelSlot3 = energyLabelSlot3Swap && energyLabelSlot3Swap.type === 'INSTANCE' ? energyLabelSlot3Swap.executeTemplate().example : undefined
 
 export default {

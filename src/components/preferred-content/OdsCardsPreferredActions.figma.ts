@@ -5,7 +5,7 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showFirstAction = instance.getBoolean("Show First Action#366:0")
+const showFirstAction = instance.getBoolean("Show First Action")
 const type2 = instance.getEnum("Type", { "Single Action": "single-action", "Double Action": "double-action", "More Actions": "more-actions", "More Actions Expanded": "more-actions-expanded" })
 
 export default {

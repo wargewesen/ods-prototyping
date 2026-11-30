@@ -6,8 +6,8 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showGraph1 = instance.getBoolean('Show Graph 1#7414:51')
-const showGraph2 = instance.getBoolean('Show Graph 2#7414:54')
+const showGraph1 = instance.getBoolean('Show Graph 1')
+const showGraph2 = instance.getBoolean('Show Graph 2')
 const selected = instance.getEnum('Selected', { 'False': false, 'True': true })
 
 export default {

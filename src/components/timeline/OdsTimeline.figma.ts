@@ -5,16 +5,16 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showContentSlot = instance.getBoolean("Show Content Slot#1169:6")
-const contentSlot2 = instance.getBoolean("Show Content Slot#1169:6") ? instance.getSlot("Content Slot#2761:17") : undefined
-const status3 = instance.getString("Status#5052:90")
-const actionSlot4 = instance.getBoolean("Show Action Slot#5063:118") ? instance.getSlot("Action Slot#5063:0") : undefined
-const showActionSlot5 = instance.getBoolean("Show Action Slot#5063:118")
-const showDivider6 = instance.getBoolean("Show Divider#25601:0")
+const showContentSlot = instance.getBoolean("Show Content Slot")
+const contentSlot2 = instance.getBoolean("Show Content Slot") ? instance.getSlot("Content Slot") : undefined
+const status3 = instance.getString("Status")
+const actionSlot4 = instance.getBoolean("Show Action Slot") ? instance.getSlot("Action Slot") : undefined
+const showActionSlot5 = instance.getBoolean("Show Action Slot")
+const showDivider6 = instance.getBoolean("Show Divider")
 const variant7 = instance.getEnum("Variant", { "Horizontal": "horizontal", "Vertical": "vertical" })
 
 export default {
-  example: figma.code`<OdsTimeline${showContentSlot ? '' : ' showContentSlot={false}'}${contentSlot2 ? figma.code` contentSlot={<>${contentSlot2}</>}` : ''}${status3 !== undefined && status3 !== "Status" ? (/["{}<>\n]/.test(status3) ? ` status={${JSON.stringify(status3)}}` : ` status="${status3}"`) : ''}${actionSlot4 ? figma.code` actionSlot={<>${actionSlot4}</>}` : ''}${showActionSlot5 ? '' : ' showActionSlot={false}'}${showDivider6 ? '' : ' showDivider={false}'}${variant7 !== undefined && String(variant7) !== "horizontal" ? ` variant="${variant7}"` : ''} />`,
+  example: figma.code`<OdsTimeline${showContentSlot ? '' : ' showContentSlot={false}'}${contentSlot2 ? figma.code` contentSlot={<>${contentSlot2}</>}` : ''}${status3 !== undefined && String(status3) !== "Status" ? figma.code` status="${status3}"` : ''}${actionSlot4 ? figma.code` actionSlot={<>${actionSlot4}</>}` : ''}${showActionSlot5 ? '' : ' showActionSlot={false}'}${showDivider6 ? '' : ' showDivider={false}'}${variant7 !== undefined && String(variant7) !== "horizontal" ? ` variant="${variant7}"` : ''} />`,
   imports: ['import { OdsTimeline } from "@ods/components"'],
   id: 'ods-timeline',
   metadata: { nestable: true },

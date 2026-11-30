@@ -6,12 +6,12 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#2537:0")
+const label = instance.getString("Label")
 const active2 = instance.getEnum("Active", { "True": true, "False": false })
 const disabled3 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsMegaMenuSubcategoryLabel${label !== undefined && label !== "Tertiary Subcategory" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${active2 ? ' active' : ''}${disabled3 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsMegaMenuSubcategoryLabel${label !== undefined && String(label) !== "Tertiary Subcategory" ? figma.code` label="${label}"` : ''}${active2 ? ' active' : ''}${disabled3 ? ' disabled' : ''} />`,
   imports: ['import { OdsMegaMenuSubcategoryLabel } from "@ods/components"'],
   id: 'ods-mega-menu-subcategory-label',
   metadata: { nestable: true },

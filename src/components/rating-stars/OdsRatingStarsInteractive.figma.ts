@@ -5,15 +5,15 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const ratingLabel = instance.getString("Rating Label#17568:0")
-const helperText2 = instance.getString("Helper Text#17568:4")
-const showHelperText3 = instance.getBoolean("Show Helper Text#17568:8")
-const showRatingLabel4 = instance.getBoolean("Show Rating Label#17568:12")
+const ratingLabel = instance.getString("Rating Label")
+const helperText2 = instance.getString("Helper Text")
+const showHelperText3 = instance.getBoolean("Show Helper Text")
+const showRatingLabel4 = instance.getBoolean("Show Rating Label")
 const readOnly5 = instance.getEnum("Read Only", { "True": true, "False": false })
 const disabled6 = instance.getEnum("Disabled", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsRatingStarsInteractive${ratingLabel !== undefined && ratingLabel !== "Rating Label" ? (/["{}<>\n]/.test(ratingLabel) ? ` ratingLabel={${JSON.stringify(ratingLabel)}}` : ` ratingLabel="${ratingLabel}"`) : ''}${helperText2 !== undefined && helperText2 !== "Helper Text" ? (/["{}<>\n]/.test(helperText2) ? ` helperText={${JSON.stringify(helperText2)}}` : ` helperText="${helperText2}"`) : ''}${showHelperText3 ? '' : ' showHelperText={false}'}${showRatingLabel4 ? '' : ' showRatingLabel={false}'}${readOnly5 ? ' readOnly' : ''}${disabled6 ? ' disabled' : ''} />`,
+  example: figma.code`<OdsRatingStarsInteractive${ratingLabel !== undefined && String(ratingLabel) !== "Rating Label" ? figma.code` ratingLabel="${ratingLabel}"` : ''}${helperText2 !== undefined && String(helperText2) !== "Helper Text" ? figma.code` helperText="${helperText2}"` : ''}${showHelperText3 ? '' : ' showHelperText={false}'}${showRatingLabel4 ? '' : ' showRatingLabel={false}'}${readOnly5 ? ' readOnly' : ''}${disabled6 ? ' disabled' : ''} />`,
   imports: ['import { OdsRatingStarsInteractive } from "@ods/components"'],
   id: 'ods-rating-stars-interactive',
   metadata: { nestable: true },

@@ -5,10 +5,10 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const titleLabel = instance.getString("Title Label#70224:0")
+const titleLabel = instance.getString("Title Label")
 
 export default {
-  example: figma.code`<OdsSheetTitleLabel${titleLabel !== undefined && titleLabel !== "Title Label" ? (/["{}<>\n]/.test(titleLabel) ? ` titleLabel={${JSON.stringify(titleLabel)}}` : ` titleLabel="${titleLabel}"`) : ''} />`,
+  example: figma.code`<OdsSheetTitleLabel${titleLabel !== undefined && String(titleLabel) !== "Title Label" ? figma.code` titleLabel="${titleLabel}"` : ''} />`,
   imports: ['import { OdsSheetTitleLabel } from "@ods/components"'],
   id: 'ods-sheet-title-label',
   metadata: { nestable: true },

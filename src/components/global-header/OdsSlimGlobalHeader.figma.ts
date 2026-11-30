@@ -5,16 +5,16 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const showMainIconMenu = instance.getBoolean("Show Main Icon Menu#848:33")
-const showApplicationName2 = instance.getBoolean("Show Application Name#11516:33")
-const applicationName3 = instance.getString("Application Name#21479:61")
+const showMainIconMenu = instance.getBoolean("Show Main Icon Menu")
+const showApplicationName2 = instance.getBoolean("Show Application Name")
+const applicationName3 = instance.getString("Application Name")
 const viewport4 = instance.getEnum("Viewport", { "XXL Large Desktop": "xxl-large-desktop", "XXL Large Desktop Scrolled": "xxl-large-desktop-scrolled", "XL Desktop": "xl-desktop", "XL Desktop Scrolled": "xl-desktop-scrolled", "L Laptop": "l-laptop", "M Tablet": "m-tablet", "S Mobile": "s-mobile" })
 const megaMenu5 = instance.getEnum("Mega Menu", { "True": true, "False": false })
 const flyoutMenu6 = instance.getEnum("Flyout Menu", { "True": true, "False": false })
 const profileMenu7 = instance.getEnum("Profile Menu", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsSlimGlobalHeader${showMainIconMenu ? '' : ' showMainIconMenu={false}'}${showApplicationName2 ? '' : ' showApplicationName={false}'}${applicationName3 !== undefined && applicationName3 !== "\u0000" ? (/["{}<>\n]/.test(applicationName3) ? ` applicationName={${JSON.stringify(applicationName3)}}` : ` applicationName="${applicationName3}"`) : ''}${viewport4 !== undefined && String(viewport4) !== "\u0000" ? ` viewport="${viewport4}"` : ''}${megaMenu5 ? ' megaMenu' : ''}${flyoutMenu6 ? ' flyoutMenu' : ''}${profileMenu7 ? ' profileMenu' : ''} />`,
+  example: figma.code`<OdsSlimGlobalHeader${showMainIconMenu ? '' : ' showMainIconMenu={false}'}${showApplicationName2 ? '' : ' showApplicationName={false}'}${applicationName3 !== undefined && String(applicationName3) !== "\u0000" ? figma.code` applicationName="${applicationName3}"` : ''}${viewport4 !== undefined && String(viewport4) !== "\u0000" ? ` viewport="${viewport4}"` : ''}${megaMenu5 ? ' megaMenu' : ''}${flyoutMenu6 ? ' flyoutMenu' : ''}${profileMenu7 ? ' profileMenu' : ''} />`,
   imports: ['import { OdsSlimGlobalHeader } from "@ods/components"'],
   id: 'ods-slim-global-header',
   metadata: { nestable: true },

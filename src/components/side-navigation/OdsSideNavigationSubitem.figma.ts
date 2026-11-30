@@ -6,13 +6,13 @@
 import figma from 'figma'
 const instance = figma.selectedInstance
 
-const label = instance.getString("Label#21981:8")
-const showBadge2 = instance.getBoolean("Show Badge#22479:0")
+const label = instance.getString("Label")
+const showBadge2 = instance.getBoolean("Show Badge")
 const active3 = instance.getEnum("Active", { "True": true, "False": false })
 const locked4 = instance.getEnum("Locked", { "True": true, "False": false })
 
 export default {
-  example: figma.code`<OdsSideNavigationSubitem${label !== undefined && label !== "Label" ? (/["{}<>\n]/.test(label) ? ` label={${JSON.stringify(label)}}` : ` label="${label}"`) : ''}${showBadge2 ? ' showBadge' : ''}${active3 ? ' active' : ''}${locked4 ? ' locked' : ''} />`,
+  example: figma.code`<OdsSideNavigationSubitem${label !== undefined && String(label) !== "Label" ? figma.code` label="${label}"` : ''}${showBadge2 ? ' showBadge' : ''}${active3 ? ' active' : ''}${locked4 ? ' locked' : ''} />`,
   imports: ['import { OdsSideNavigationSubitem } from "@ods/components"'],
   id: 'ods-side-navigation-subitem',
   metadata: { nestable: true },
