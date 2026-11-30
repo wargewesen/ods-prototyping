@@ -1,0 +1,21 @@
+/* [Sub] ODS Sheet Header Image – values taken 1:1 from the Figma bindings */
+.ods-sheet-header-image {
+  display: flex; flex-direction: column; box-sizing: border-box; width: 100%;
+  padding: var(--ods-spacing-component-6) var(--ods-spacing-component-5) var(--ods-spacing-component-6) var(--ods-spacing-component-8);
+  background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text);
+}
+.ods-sheet-header-image .ods-sheet-header-image__title {
+  margin: 0; color: var(--ods-colours-basic-text); text-transform: none;
+  font-family: var(--ods-typography-title-m-font-family), sans-serif;
+  font-size: var(--ods-typography-title-m-size); font-weight: var(--ods-typography-title-m-weight);
+  line-height: var(--ods-typography-title-m-line-height); letter-spacing: var(--ods-typography-title-m-letter-spacing);
+}
+.ods-sheet-header-image--scrolled {
+  padding: var(--ods-spacing-component-8) var(--ods-spacing-layout-7) var(--ods-spacing-component-6) var(--ods-spacing-component-8);
+  box-shadow: var(--ods-elevation-app-bar-top-raised-x) var(--ods-elevation-app-bar-top-raised-y) var(--ods-elevation-app-bar-top-raised-blur) var(--ods-elevation-app-bar-top-raised-spread) var(--ods-elevation-app-bar-top-raised-colour);
+}
+.ods-sheet-header-image--scrolled .ods-sheet-header-image__title {
+  font-family: var(--ods-typography-body-l-font-family), sans-serif;
+  font-size: var(--ods-typography-body-l-size); font-weight: var(--ods-typography-body-l-weight);
+  line-height: var(--ods-typography-body-l-line-height); letter-spacing: var(--ods-typography-body-l-letter-spacing);
+}
