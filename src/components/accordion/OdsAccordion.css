@@ -1,0 +1,46 @@
+/* ODS Accordion – values from Figma bindings (47890:13180) */
+.ods-accordion { display: flex; flex-direction: column; gap: var(--ods-spacing-component-2); width: 100%; box-sizing: border-box; color: var(--ods-colours-basic-text); }
+.ods-accordion__heading { margin: 0; font: inherit; }
+
+.ods-accordion__header {
+  all: unset; box-sizing: border-box; display: flex; align-items: center; width: 100%; cursor: pointer;
+  gap: var(--ods-spacing-component-5);
+  border-radius: var(--ods-radius-medium);
+  color: var(--ods-colours-basic-text);
+}
+.ods-accordion__header:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-accordion__header:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+/* Figma "#NE Focus": 2px ring, 6px outside the header (radius 16 + 6 = 22) */
+.ods-accordion__header:focus-visible {
+  outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+  outline-offset: calc(var(--ods-spacing-component-2) + var(--ods-spacing-component-1));
+}
+.ods-accordion__header:disabled { cursor: not-allowed; background: var(--ods-colours-interaction-states-disabled-background-disabled); color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+
+.ods-accordion__header-text { flex: 1 1 auto; min-width: 0; text-align: start; }
+.ods-accordion__icon { display: inline-flex; flex: none; align-items: center; justify-content: center; width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area); }
+
+/* Size=Large */
+.ods-accordion--large .ods-accordion__header {
+  min-height: var(--ods-sizing-component-16);
+  padding: var(--ods-spacing-component-3) var(--ods-spacing-component-3) var(--ods-spacing-component-3) var(--ods-spacing-component-7);
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  line-height: var(--ods-typography-body-l-line-height); font-weight: var(--ods-typography-body-l-weight); letter-spacing: var(--ods-typography-body-l-letter-spacing);
+}
+/* Size=Small – Figma min-height 58 (raw) = tappable area 48 + 10 */
+.ods-accordion--small .ods-accordion__header {
+  min-height: calc(var(--ods-sizing-minimum-tappable-area) + var(--ods-sizing-component-5));
+  padding: 0 var(--ods-spacing-component-3) 0 var(--ods-spacing-component-7);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-accordion--small .ods-accordion__icon .ods-icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
+
+/* Content Slot – default "[Pref Cont] ODS Text Body" padding */
+.ods-accordion__content { padding: 0 var(--ods-spacing-component-3) var(--ods-spacing-component-5) var(--ods-spacing-component-7); }
+.ods-accordion__content[hidden] { display: none; }
+.ods-accordion__text {
+  margin: 0; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-regular-size);
+  line-height: var(--ods-typography-body-m-regular-line-height); font-weight: var(--ods-typography-body-m-regular-weight); letter-spacing: var(--ods-typography-body-m-regular-letter-spacing);
+}
