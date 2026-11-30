@@ -1,0 +1,47 @@
+/* ODS File Upload / Upload Box / Thumbnail – values from Figma bindings (74825:10304 / 10254 / 10296).
+   Text unbound in Figma: filename 16/655/20, box title 22/655/22, description 16/500/20, info 12/655/15.6 */
+.ods-file-upload {
+  display: flex; flex-direction: column; box-sizing: border-box;
+  padding: var(--ods-spacing-component-5) var(--ods-spacing-component-5) var(--ods-spacing-component-5) var(--ods-spacing-component-6);
+  border-radius: var(--ods-radius-medium); background: var(--ods-colours-basic-background-subtle);
+}
+.ods-file-upload--subtle { background: var(--ods-colours-basic-background-card-subtle); }
+.ods-file-upload__content, .ods-file-upload__main, .ods-file-upload__text { display: flex; align-items: center; gap: var(--ods-spacing-component-5); }
+.ods-file-upload__main, .ods-file-upload__text, .ods-file-upload__progress { flex: 1 1 auto; min-width: 0; }
+.ods-file-upload__name {
+  flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; text-wrap: nowrap; color: var(--ods-colours-basic-text);
+  font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; font-size: var(--ods-font-sizes-16);
+  font-weight: var(--ods-font-weights-655); line-height: var(--ods-line-heights-125);
+}
+
+.ods-thumbnail {
+  display: inline-flex; flex: none; align-items: center; justify-content: center; overflow: hidden;
+  width: var(--ods-sizing-component-13); height: var(--ods-sizing-component-13); color: var(--ods-colours-basic-text);
+}
+.ods-thumbnail--image { border-radius: var(--ods-radius-small); }
+.ods-thumbnail__image { width: 100%; height: 100%; object-fit: cover; }
+.ods-thumbnail__placeholder { width: 100%; height: 100%; background: var(--ods-colours-shades-neutral-shades-200); }
+
+.ods-upload-box {
+  position: relative; display: flex; flex-direction: column; align-items: center; box-sizing: border-box;
+  gap: var(--ods-spacing-component-7); padding-block: var(--ods-spacing-component-8);
+  border-radius: var(--ods-radius-large); background: var(--ods-colours-basic-background-subtle); text-align: center;
+}
+.ods-upload-box:hover, .ods-upload-box--dragging {
+  background: var(--ods-colours-interaction-states-hover-background-subtle-hover);
+  outline: var(--ods-strokes-3) dashed var(--ods-colours-basic-stroke-subtle);
+}
+.ods-upload-box:active { background: var(--ods-colours-interaction-states-pressed-background-subtle-pressed); outline: 0; }
+.ods-upload-box:has(.ods-button:focus-visible)::after {
+  content: ''; position: absolute; pointer-events: none; inset: calc(-1 * (var(--ods-spacing-component-2) + var(--ods-spacing-component-1)));
+  border: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); border-radius: var(--ods-radius-large);
+}
+.ods-upload-box__icon-text { display: flex; flex-direction: column; align-items: center; gap: var(--ods-spacing-component-4); align-self: stretch; padding-inline: var(--ods-spacing-component-5); }
+.ods-upload-box__icon { color: var(--ods-colours-basic-text); }
+.ods-upload-box__text { display: flex; flex-direction: column; align-items: center; gap: var(--ods-spacing-component-3); }
+.ods-upload-box__title, .ods-upload-box__description, .ods-upload-box__info { font-family: var(--ods-font-family-teleneo-var), system-ui, sans-serif; }
+.ods-upload-box__title { color: var(--ods-colours-basic-text); font-size: var(--ods-font-sizes-22); font-weight: var(--ods-font-weights-655); line-height: var(--ods-line-heights-100); }
+.ods-upload-box__description { color: var(--ods-colours-basic-text-recessive); font-size: var(--ods-font-sizes-16); font-weight: var(--ods-font-weights-500); line-height: var(--ods-line-heights-125); }
+.ods-upload-box__button-text { display: flex; flex-direction: column; align-items: center; gap: var(--ods-spacing-component-2); }
+.ods-upload-box__info { color: var(--ods-colours-basic-text-recessive); font-size: var(--ods-font-sizes-12); font-weight: var(--ods-font-weights-655); line-height: var(--ods-line-heights-130); }
+.ods-upload-box__input { display: none; }
