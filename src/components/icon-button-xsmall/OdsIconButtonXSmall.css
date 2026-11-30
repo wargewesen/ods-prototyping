@@ -1,0 +1,56 @@
+/* ODS Icon Button XSmall – values taken 1:1 from the Figma bindings */
+.ods-icon-button-xsmall {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; flex: none;
+  width: var(--ods-sizing-component-10); height: var(--ods-sizing-component-10); margin: 0; padding: 0; border: 0;
+  background: none; cursor: pointer; border-radius: var(--ods-radius-full); vertical-align: middle;
+  -webkit-tap-highlight-color: transparent;
+}
+.ods-icon-button-xsmall:focus-visible { outline: none; }
+.ods-icon-button-xsmall:disabled { cursor: default; }
+.ods-icon-button-xsmall__bg { position: absolute; inset: 0; box-sizing: border-box; border-radius: var(--ods-radius-full); pointer-events: none; }
+/* Hovered: the background grows by 1px on every side */
+.ods-icon-button-xsmall:hover:not(:disabled) .ods-icon-button-xsmall__bg { inset: calc(var(--ods-sizing-component-1) * -1); }
+.ods-icon-button-xsmall:focus-visible .ods-icon-button-xsmall__bg { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-2); }
+.ods-icon-button-xsmall__content { position: relative; display: inline-flex; padding-block: var(--ods-spacing-component-2); }
+.ods-icon-button-xsmall__spinner { position: absolute; inset: 0; justify-content: center; }
+.ods-icon-button-xsmall--loading .ods-icon-button-xsmall__content { opacity: 0; }
+
+.ods-icon-button-xsmall--primary { color: var(--ods-colours-basic-text-on-accent); }
+.ods-icon-button-xsmall--primary .ods-icon-button-xsmall__bg { background: var(--ods-colours-basic-accent); }
+.ods-icon-button-xsmall--primary:hover:not(:disabled) { color: var(--ods-colours-interaction-states-hover-text-on-accent-hover); }
+.ods-icon-button-xsmall--primary:hover:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-icon-button-xsmall--primary:active:not(:disabled) { color: var(--ods-colours-interaction-states-pressed-text-on-accent-pressed); }
+.ods-icon-button-xsmall--primary:active:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-icon-button-xsmall--primary:disabled { color: var(--ods-colours-interaction-states-disabled-text-on-accent-disabled); }
+.ods-icon-button-xsmall--primary:disabled .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-disabled-accent-disabled); }
+
+.ods-icon-button-xsmall--secondary { color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-icon-button-xsmall--secondary .ods-icon-button-xsmall__bg { background: var(--ods-colours-basic-accent-secondary); }
+.ods-icon-button-xsmall--secondary:hover:not(:disabled) { color: var(--ods-colours-interaction-states-hover-text-on-accent-secondary-hover); }
+.ods-icon-button-xsmall--secondary:hover:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-hover-accent-secondary-hover); }
+.ods-icon-button-xsmall--secondary:active:not(:disabled) { color: var(--ods-colours-interaction-states-pressed-text-on-accent-secondary-pressed); }
+.ods-icon-button-xsmall--secondary:active:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-pressed-accent-secondary-pressed); }
+.ods-icon-button-xsmall--secondary:disabled { color: var(--ods-colours-interaction-states-disabled-text-on-accent-secondary-disabled); }
+.ods-icon-button-xsmall--secondary:disabled .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-disabled-accent-secondary-disabled); }
+
+.ods-icon-button-xsmall--outline,
+.ods-icon-button-xsmall--subtle,
+.ods-icon-button-xsmall--ghost { color: var(--ods-colours-basic-text); }
+.ods-icon-button-xsmall--outline:disabled,
+.ods-icon-button-xsmall--subtle:disabled,
+.ods-icon-button-xsmall--ghost:disabled { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+
+.ods-icon-button-xsmall--outline .ods-icon-button-xsmall__bg { border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke); }
+.ods-icon-button-xsmall--outline:hover:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-hover-background-hover); border-color: var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-icon-button-xsmall--outline:active:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-pressed-background-pressed); border-color: var(--ods-colours-interaction-states-pressed-stroke-pressed); }
+.ods-icon-button-xsmall--outline:disabled .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-disabled-background-disabled); border-color: var(--ods-colours-interaction-states-disabled-stroke-disabled); }
+
+.ods-icon-button-xsmall--subtle .ods-icon-button-xsmall__bg { background: var(--ods-colours-shades-accents-accent-secondary-subtle); }
+.ods-icon-button-xsmall--subtle:hover:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-hover-accent-secondary-subtle-hover); }
+.ods-icon-button-xsmall--subtle:active:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-pressed-accent-secondary-subtle-pressed); }
+.ods-icon-button-xsmall--subtle:disabled .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-disabled-background-subtle-disabled); }
+
+.ods-icon-button-xsmall--ghost:hover:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-icon-button-xsmall--ghost:active:not(:disabled) .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-icon-button-xsmall--ghost:disabled .ods-icon-button-xsmall__bg { background: var(--ods-colours-interaction-states-disabled-background-disabled); }
+
