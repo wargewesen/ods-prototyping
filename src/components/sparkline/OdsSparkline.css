@@ -1,0 +1,4 @@
+/* ODS Sparkline – values taken 1:1 from the Figma bindings */
+.ods-sparkline { display: inline-block; flex: none; vertical-align: middle; overflow: visible; }
+.ods-sparkline__track { fill: var(--ods-colours-shades-neutral-shades-200); }
+.ods-sparkline__fill, .ods-sparkline__dot { fill: var(--ods-colours-basic-text); }
