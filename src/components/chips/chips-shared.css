@@ -1,0 +1,8 @@
+/* Shared ODS chip typography */
+.ods-chip-label {
+  white-space: nowrap;
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-chip-picture { display: block; flex: none; width: var(--ods-sizing-component-12); height: var(--ods-sizing-component-12); border-radius: var(--ods-radius-full); object-fit: cover; }

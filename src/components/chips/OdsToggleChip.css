@@ -1,0 +1,37 @@
+/* ODS Toggle Chip – values taken 1:1 from the Figma bindings */
+.ods-toggle-chip {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; vertical-align: middle;
+  min-width: var(--ods-sizing-component-15); min-height: var(--ods-sizing-minimum-tappable-area);
+  margin: 0; padding: 0; border: 0; background: none; cursor: pointer; color: var(--ods-colours-basic-text);
+  -webkit-tap-highlight-color: transparent;
+}
+.ods-toggle-chip:focus-visible { outline: none; }
+.ods-toggle-chip:disabled { cursor: default; }
+.ods-toggle-chip__chip {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  min-width: var(--ods-sizing-component-15); min-height: var(--ods-sizing-component-13);
+  gap: var(--ods-spacing-component-3); padding: 0 var(--ods-spacing-component-6);
+  border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-background);
+  box-shadow: inset 0 0 0 var(--ods-sizing-component-1) var(--ods-colours-basic-stroke);
+}
+.ods-toggle-chip--image .ods-toggle-chip__chip { padding-left: var(--ods-spacing-component-2); }
+.ods-toggle-chip:focus-visible .ods-toggle-chip__chip { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
+.ods-toggle-chip:hover:not(:disabled) .ods-toggle-chip__chip { background: var(--ods-colours-interaction-states-hover-background-hover); box-shadow: inset 0 0 0 var(--ods-sizing-component-1) var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-toggle-chip:active:not(:disabled) .ods-toggle-chip__chip { background: var(--ods-colours-interaction-states-pressed-background-pressed); box-shadow: inset 0 0 0 var(--ods-sizing-component-1) var(--ods-colours-interaction-states-pressed-stroke-pressed); }
+.ods-toggle-chip:disabled { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-toggle-chip:disabled .ods-toggle-chip__chip { background: var(--ods-colours-interaction-states-disabled-background-disabled); box-shadow: inset 0 0 0 var(--ods-sizing-component-1) var(--ods-colours-interaction-states-disabled-stroke-disabled); }
+
+/* Selected=True */
+.ods-toggle-chip--selected { color: var(--ods-colours-basic-text-on-accent-secondary); }
+.ods-toggle-chip--selected .ods-toggle-chip__chip,
+.ods-toggle-chip--selected:hover:not(:disabled) .ods-toggle-chip__chip,
+.ods-toggle-chip--selected:active:not(:disabled) .ods-toggle-chip__chip { box-shadow: none; background: var(--ods-colours-basic-accent-secondary); }
+.ods-toggle-chip--selected:hover:not(:disabled) .ods-toggle-chip__chip { background: var(--ods-colours-interaction-states-hover-accent-secondary-hover); }
+.ods-toggle-chip--selected:active:not(:disabled) .ods-toggle-chip__chip { background: var(--ods-colours-interaction-states-pressed-accent-secondary-pressed); }
+.ods-toggle-chip--selected:disabled { color: var(--ods-colours-interaction-states-disabled-text-on-accent-secondary-disabled); }
+.ods-toggle-chip--selected:disabled .ods-toggle-chip__chip { box-shadow: none; background: var(--ods-colours-interaction-states-disabled-accent-secondary-disabled); }
+
+/* Loading=True: content hidden, X-Small Standard spinner centred */
+.ods-toggle-chip--loading .ods-toggle-chip__fade { opacity: 0; }
+.ods-toggle-chip__spinner { position: absolute; inset: 0; justify-content: center; }

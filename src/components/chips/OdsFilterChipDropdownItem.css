@@ -1,0 +1,15 @@
+/* [Sub] ODS Filter Chip Dropdown Item – values taken 1:1 from the Figma bindings */
+.ods-filter-chip-dropdown-item {
+  display: flex; align-items: center; justify-content: space-between; box-sizing: border-box; width: 100%;
+  min-width: var(--ods-sizing-component-18); min-height: var(--ods-sizing-minimum-tappable-area);
+  gap: var(--ods-spacing-component-7); margin: 0; padding: 0 var(--ods-spacing-component-3); border: 0;
+  border-radius: var(--ods-radius-small); background: none; cursor: pointer; text-align: start;
+  color: var(--ods-colours-basic-text);
+}
+.ods-filter-chip-dropdown-item:hover:not(:disabled) { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-filter-chip-dropdown-item:active:not(:disabled) { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-filter-chip-dropdown-item:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-3); }
+.ods-filter-chip-dropdown-item:disabled { cursor: default; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-filter-chip-dropdown-item__content { display: inline-flex; align-items: center; gap: var(--ods-spacing-component-3); }
+.ods-filter-chip-dropdown-item__check { display: inline-flex; align-items: center; justify-content: flex-end; flex: 1 1 auto; padding-left: var(--ods-spacing-component-5); min-height: var(--ods-sizing-component-8); }
+.ods-filter-chip-dropdown-item__icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }

@@ -1,0 +1,22 @@
+/* ODS Dismissible Chip – values taken 1:1 from the Figma bindings */
+.ods-dismissible-chip {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; vertical-align: middle;
+  min-width: var(--ods-sizing-component-15); min-height: var(--ods-sizing-minimum-tappable-area);
+}
+.ods-dismissible-chip__chip {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  min-width: var(--ods-sizing-component-15); min-height: var(--ods-sizing-component-13);
+  gap: var(--ods-spacing-component-3); padding: 0 var(--ods-spacing-component-6);
+  border-radius: var(--ods-radius-full);
+  background: var(--ods-colours-basic-accent-secondary); color: var(--ods-colours-basic-text-on-accent-secondary);
+}
+.ods-dismissible-chip--with-picture .ods-dismissible-chip__chip { padding-left: var(--ods-spacing-component-2); }
+.ods-dismissible-chip__action {
+  display: inline-flex; align-items: center; justify-content: center; flex: none; margin: 0; padding: 0; border: 0;
+  background: none; color: inherit; cursor: pointer; border-radius: var(--ods-radius-extra-small);
+}
+.ods-dismissible-chip__action:hover:not(:disabled) { background: var(--ods-colours-interaction-states-hover-accent-secondary-hover); }
+.ods-dismissible-chip__action:active:not(:disabled) { background: var(--ods-colours-interaction-states-pressed-accent-secondary-pressed); }
+.ods-dismissible-chip__action:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-basic-text-on-accent-secondary); outline-offset: var(--ods-sizing-component-1); }
+.ods-dismissible-chip__action:disabled { cursor: default; }
+.ods-dismissible-chip--disabled .ods-dismissible-chip__chip { background: var(--ods-colours-interaction-states-disabled-accent-secondary-disabled); color: var(--ods-colours-interaction-states-disabled-text-on-accent-secondary-disabled); }
