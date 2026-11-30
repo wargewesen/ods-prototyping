@@ -6,6 +6,9 @@
     ],
     "label": "React",
     "language": "tsx",
-    "documentUrlSubstitutions": {}
+    "documentUrlSubstitutions": {},
+    "exclude": [
+      "src/components/**/v2/**"
+    ]
   }
 }

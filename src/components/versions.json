@@ -1,0 +1,27 @@
+{
+  "$comment": "ODS component versions. Read by scripts/gen-code-connect.mjs and the ods-component-versions skill (.claude/skills).",
+  "default": "v1",
+  "versions": {
+    "v1": {
+      "import": "@ods/components",
+      "codeConnectLabel": "React",
+      "figmaConfig": "figma.config.json",
+      "description": "Current ODS library, 1:1 with the Figma ODS OneID Web Components file."
+    },
+    "v2": {
+      "import": "@ods/components/v2",
+      "codeConnectLabel": "React v2",
+      "figmaConfig": "figma.config.v2.json",
+      "extends": "v1",
+      "description": "Everything from v1; only the components listed under overrides differ.",
+      "overrides": {
+        "OdsButton": {
+          "figmaNodeId": "83657:1289",
+          "source": "src/components/button/v2/OdsButton.tsx",
+          "change": "corner radius radius/full → radius/zero (square corners)",
+          "figmaInstanceOverride": { "property": "cornerRadius", "variable": "radius/zero", "layer": "Button BG" }
+        }
+      }
+    }
+  }
+}

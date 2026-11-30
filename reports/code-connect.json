@@ -3555,5 +3555,32 @@
    "Show Control Panel"
   ],
   "omitted": []
+ },
+ {
+  "figma": "ODS Button",
+  "nodeId": "83657:1289",
+  "code": "OdsButton",
+  "file": "src/components/button/v2/OdsButton.figma.ts",
+  "id": "ods-button-v2",
+  "used": [
+   "Label",
+   "Left Icon",
+   "Right Icon",
+   "Button Icon",
+   "Variant",
+   "Size",
+   "Text Wrap",
+   "Button Type",
+   "Loading",
+   "Disabled"
+  ],
+  "omitted": [
+   {
+    "prop": "State",
+    "reason": "interaction state – CSS (:hover/:active/:focus-visible)"
+   }
+  ],
+  "version": "v2",
+  "label": "React v2"
  }
 ]

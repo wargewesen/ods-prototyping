@@ -57,8 +57,14 @@ const compile = (src) => {
 const ids = new Map();
 const useCount = new Map(); map.components.forEach((m) => useCount.set(m.code.name, (useCount.get(m.code.name) || 0) + 1));
 let runs = 0;
-for (const m of map.components) {
-  const file = path.join(path.dirname(m.code.file), useCount.get(m.code.name) > 1 ? `${m.code.name}.${m.figma.nodeId.replace(':', '-')}.figma.ts` : `${m.code.name}.figma.ts`);
+const versions = JSON.parse(fs.readFileSync('src/components/versions.json', 'utf8')).versions;
+const entries = [...map.components];
+for (const [ver, def] of Object.entries(versions)) for (const [name, o] of Object.entries(def.overrides || {})) {
+  const base = map.components.find((c) => c.code.name === name && c.figma.nodeId === o.figmaNodeId);
+  entries.push({ ...base, code: { ...base.code, file: o.source }, version: ver, expectImport: def.import });
+}
+for (const m of entries) {
+  const file = path.join(path.dirname(m.code.file), useCount.get(m.code.name) > 1 && !m.version ? `${m.code.name}.${m.figma.nodeId.replace(':', '-')}.figma.ts` : `${m.code.name}.figma.ts`);
   if (!fs.existsSync(file)) { problems.push(`${m.code.name}: missing ${file}`); continue; }
   const src = fs.readFileSync(file, 'utf8');
   if (!/^\/\/ url=https:\/\/www\.figma\.com\/design\/[^?]+\?node-id=/.test(src)) problems.push(`${file}: missing url header`);
@@ -93,7 +99,8 @@ for (const m of map.components) {
     const text = render(out.example).replace(/\s+/g, ' ').trim();
     if (text.includes('\u0001') || text.includes('[object Object]')) problems.push(`${m.code.name} [${s.name}]: output contains ${text.includes('undefined') ? 'undefined' : '[object Object]'} → ${text.slice(0, 160)}`);
     if (!out.imports?.some((i) => i.includes(`{ ${m.code.name} }`))) problems.push(`${m.code.name}: imports do not include the component`);
-    snippets.push({ comp: m.code.name, scenario: s.name, text: text.replace(/\u0001/g, '') });
+    if (m.expectImport && !out.imports?.some((i) => i.includes(`"${m.expectImport}"`))) problems.push(`${m.code.name} ${m.version}: must import from ${m.expectImport}`);
+    snippets.push({ comp: m.code.name, key: m.version ? `${m.code.name}.${m.version}` : m.code.name, imp: /from "([^"]+)"/.exec(out.imports?.[0] || '')?.[1] || '@ods/components', scenario: m.version ? `${m.version}: ${s.name}` : s.name, text: text.replace(/\u0001/g, '') });
   }
 }
 
@@ -104,11 +111,11 @@ if (!btn || !btn.text.includes('buttonIcon="close"')) problems.push(`OdsButton: 
 // ── 4. type-check every produced snippet against the real components ─────
 const dir = 'reports/.code-connect-snippets';
 fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
-const byComp = new Map(); snippets.forEach((s) => (byComp.get(s.comp) || byComp.set(s.comp, []).get(s.comp)).push(s));
+const byComp = new Map(); snippets.forEach((s) => (byComp.get(s.key) || byComp.set(s.key, []).get(s.key)).push(s));
 const lineOwner = new Map();
-for (const [comp, list] of byComp) {
-  const f = path.join(dir, `${comp}.tsx`);
-  const lines = [`import { ${comp} } from '@ods/components';`, `export const snippets = [`];
+for (const [key, list] of byComp) {
+  const f = path.join(dir, `${key}.tsx`);
+  const lines = [`import { ${list[0].comp} } from '${list[0].imp}';`, `export const snippets = [`];
   list.forEach((s) => { lineOwner.set(`${f}:${lines.length + 1}`, s); lines.push(`  (${s.text}),`); });
   lines.push('];');
   fs.writeFileSync(f, lines.join('\n') + '\n');
@@ -125,8 +132,8 @@ for (const d of ts.getPreEmitDiagnostics(program)) {
 }
 
 const ok = problems.length === 0;
-fs.writeFileSync('reports/code-connect-verify.json', JSON.stringify({ ok, templates: map.components.length, scenarios: runs, snippets: snippets.length, typeErrors, problems }, null, 2) + '\n');
+fs.writeFileSync('reports/code-connect-verify.json', JSON.stringify({ ok, templates: entries.length, scenarios: runs, snippets: snippets.length, typeErrors, problems }, null, 2) + '\n');
 problems.slice(0, 60).forEach((p) => console.log('✗ ' + p));
 if (problems.length > 60) console.log(`  … ${problems.length - 60} more (reports/code-connect-verify.json)`);
-console.log(`${ok ? '✓' : '✗'} code connect: ${map.components.length} templates, ${runs} executed scenarios, ${snippets.length} snippets type-checked, ${typeErrors} type errors, ${problems.length} problems`);
+console.log(`${ok ? '✓' : '✗'} code connect: ${entries.length} templates, ${runs} executed scenarios, ${snippets.length} snippets type-checked, ${typeErrors} type errors, ${problems.length} problems`);
 process.exit(ok ? 0 : 1);
