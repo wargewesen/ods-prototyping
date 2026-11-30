@@ -1,0 +1,35 @@
+/* Shared panel of ODS Dialog / ODS Non-modal Dialog – values taken 1:1 from the Figma bindings */
+.ods-dialog-panel {
+  position: relative; display: flex; flex-direction: column; box-sizing: border-box;
+  width: var(--ods-columns-6-columns); max-width: 100%; max-height: 100%; overflow: hidden;
+  background: var(--ods-colours-basic-background); color: var(--ods-colours-basic-text);
+  border-radius: var(--ods-radius-medium);
+  font-family: var(--ods-typography-body-m-bold-font-family), sans-serif;
+}
+.ods-dialog-panel__header { position: relative; display: flex; flex-direction: column; flex: none; background: var(--ods-colours-basic-background); }
+.ods-dialog-panel__title-container {
+  display: flex; min-height: var(--ods-sizing-component-10);
+  padding: var(--ods-spacing-component-7) var(--ods-spacing-layout-6) var(--ods-spacing-component-7) var(--ods-spacing-component-7);
+}
+.ods-dialog-panel .ods-dialog-panel__title {
+  flex: 1 1 auto; margin: 0; color: var(--ods-colours-basic-text); text-transform: none;
+  font-family: var(--ods-typography-subtitle-font-family), sans-serif;
+  font-size: var(--ods-typography-subtitle-size); font-weight: var(--ods-typography-subtitle-weight);
+  line-height: var(--ods-typography-subtitle-line-height); letter-spacing: var(--ods-typography-subtitle-letter-spacing);
+}
+.ods-dialog-panel__close { position: absolute; top: var(--ods-spacing-component-3); right: var(--ods-spacing-component-3); }
+.ods-dialog-panel__scroll { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; }
+.ods-dialog-panel--sticky-button .ods-dialog-panel__scroll { flex: 1 1 auto; }
+.ods-dialog-panel__text-section { padding: 0 var(--ods-spacing-component-7) var(--ods-spacing-component-7); }
+.ods-dialog-panel--sticky-button .ods-dialog-panel__text-section { padding-bottom: var(--ods-spacing-component-6); }
+.ods-dialog-panel__text {
+  margin: 0;
+  font-size: var(--ods-typography-body-m-bold-size); font-weight: var(--ods-typography-body-m-bold-weight);
+  line-height: var(--ods-typography-body-m-bold-line-height); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-dialog-panel__content-slot { display: flex; flex-direction: column; padding: 0 var(--ods-spacing-component-7) var(--ods-spacing-component-7); }
+.ods-dialog-panel__actions { display: flex; flex-direction: column; flex: none; }
+.ods-dialog-panel__action-slot {
+  display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: var(--ods-spacing-component-3);
+  padding: var(--ods-spacing-component-7);
+}
