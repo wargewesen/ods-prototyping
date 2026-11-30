@@ -1,0 +1,3 @@
+/* [Sub] ODS Date Picker Input Field – the field's right padding is spacing-1 to fit the 64px icon button */
+.ods-date-picker-input--large .ods-text-field__field { padding-right: var(--ods-spacing-component-1); }
+.ods-date-picker-input__button { flex: none; }

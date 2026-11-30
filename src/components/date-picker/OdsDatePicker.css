@@ -1,0 +1,4 @@
+/* ODS Date Picker */
+.ods-date-picker { position: relative; display: flex; flex-direction: column; gap: var(--ods-spacing-component-4); width: 100%; }
+.ods-date-picker__flyout { position: absolute; z-index: 10; top: calc(var(--ods-sizing-input-height) + var(--ods-spacing-component-4)); left: 0; }
+.ods-date-picker--small .ods-date-picker__flyout { top: calc(var(--ods-sizing-component-14) + var(--ods-sizing-component-5) + var(--ods-spacing-component-4)); }

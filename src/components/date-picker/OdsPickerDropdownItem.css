@@ -1,0 +1,15 @@
+/* [Sub] ODS Picker Dropdown Item */
+.ods-picker-dropdown-item {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--ods-spacing-component-7); box-sizing: border-box; width: 100%;
+  min-height: var(--ods-sizing-minimum-tappable-area); padding: 0 var(--ods-spacing-component-3); margin: 0;
+  border: 0; border-radius: var(--ods-radius-small); background: none; cursor: pointer; text-align: left;
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-picker-dropdown-item:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-picker-dropdown-item:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-picker-dropdown-item:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-2); }
+.ods-picker-dropdown-item:disabled { cursor: default; background: none; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-picker-dropdown-item__icon { display: inline-flex; flex: none; padding-left: var(--ods-spacing-component-5); width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
+.ods-picker-dropdown-item__icon .ods-icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }

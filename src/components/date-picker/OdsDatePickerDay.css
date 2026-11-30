@@ -1,0 +1,31 @@
+/* [Sub] ODS Date Picker Day Large / Small */
+.ods-date-picker-day {
+  position: relative; display: inline-flex; flex: none; align-items: center; justify-content: center; box-sizing: border-box;
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14); min-width: var(--ods-sizing-component-14);
+  padding: 0; border: 0; background: none; cursor: pointer; border-radius: var(--ods-radius-full);
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+  font-variant-numeric: tabular-nums;
+}
+/* Figma Small: 44×44 cell, 34×34 background – no tokens */
+.ods-date-picker-day--small { width: 44px; height: 44px; min-width: 44px; }
+.ods-date-picker-day__bg { position: absolute; inset: 0; border-radius: var(--ods-radius-full); }
+.ods-date-picker-day--small .ods-date-picker-day__bg { inset: calc(var(--ods-sizing-component-5) / 2); }
+.ods-date-picker-day__label { position: relative; }
+.ods-date-picker-day__today {
+  position: absolute; left: 50%; bottom: var(--ods-spacing-component-3); translate: -50% 0;
+  width: var(--ods-sizing-component-3); height: var(--ods-sizing-component-3); border-radius: var(--ods-radius-full); background: var(--ods-colours-basic-accent);
+}
+.ods-date-picker-day--today { color: var(--ods-colours-basic-accent); }
+.ods-date-picker-day--outside { color: var(--ods-colours-basic-text-recessive); }
+.ods-date-picker-day:hover .ods-date-picker-day__bg { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-date-picker-day:active .ods-date-picker-day__bg { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-date-picker-day:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-2); }
+.ods-date-picker-day--selected { color: var(--ods-colours-basic-text-on-accent); }
+.ods-date-picker-day--selected .ods-date-picker-day__bg,
+.ods-date-picker-day--selected:hover .ods-date-picker-day__bg { background: var(--ods-colours-basic-accent); }
+.ods-date-picker-day--selected .ods-date-picker-day__today { background: var(--ods-colours-basic-text-on-accent); }
+.ods-date-picker-day:disabled { cursor: default; color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+.ods-date-picker-day:disabled .ods-date-picker-day__bg { background: none; }
+.ods-date-picker-day:disabled .ods-date-picker-day__today { background: var(--ods-colours-interaction-states-disabled-text-disabled); }

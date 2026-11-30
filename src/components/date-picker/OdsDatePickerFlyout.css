@@ -1,0 +1,38 @@
+/* [Sub] ODS Date Picker Flyout Large / Small */
+.ods-date-picker-flyout {
+  display: flex; flex-direction: column; align-items: center; gap: var(--ods-spacing-component-3); box-sizing: border-box;
+  width: 480px; /* Figma Large flyout width – no token */
+  padding: var(--ods-spacing-component-5) 0;
+  background: var(--ods-colours-basic-background);
+  border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke);
+  border-radius: var(--ods-radius-medium);
+}
+.ods-date-picker-flyout--small { width: 424px; /* Figma Small flyout width – no token */ }
+.ods-date-picker-flyout--month,
+.ods-date-picker-flyout--year { gap: 0; }
+.ods-date-picker-flyout__header { align-self: stretch; display: flex; flex-direction: column; padding: 0 var(--ods-spacing-component-5); }
+.ods-date-picker-flyout__wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.ods-date-picker-flyout__dropdowns,
+.ods-date-picker-flyout__nav { display: flex; }
+
+.ods-date-picker-flyout__weekdays,
+.ods-date-picker-flyout__row { display: flex; gap: var(--ods-spacing-component-3); }
+.ods-date-picker-flyout__weekday {
+  display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-13); padding: var(--ods-spacing-component-3);
+  color: var(--ods-colours-basic-text);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-date-picker-flyout--small .ods-date-picker-flyout__weekday { width: 44px; }
+.ods-date-picker-flyout__grid { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); }
+.ods-date-picker-flyout__row > [role='gridcell'] { display: flex; }
+
+.ods-date-picker-flyout__actions { align-self: stretch; display: flex; justify-content: flex-end; gap: var(--ods-spacing-component-2); padding: 0 var(--ods-spacing-component-5); }
+.ods-date-picker-flyout__list {
+  align-self: stretch; display: flex; flex-direction: column; gap: var(--ods-spacing-component-3);
+  max-height: calc(var(--ods-sizing-minimum-tappable-area) * 7 + var(--ods-spacing-component-3) * 6);
+  padding: var(--ods-spacing-component-3) var(--ods-spacing-component-5) 0; overflow-y: auto;
+  scrollbar-width: thin; scrollbar-color: var(--ods-colours-basic-stroke-subtle) transparent;
+}
+.ods-date-picker-flyout__loading { display: flex; align-items: center; justify-content: center; min-height: var(--ods-sizing-component-19); }
