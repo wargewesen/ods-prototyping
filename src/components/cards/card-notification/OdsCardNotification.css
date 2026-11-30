@@ -1,0 +1,61 @@
+/* [Sub] ODS Card Notification – values from Figma bindings (60728:3613) */
+.ods-card-notification {
+  position: relative; box-sizing: border-box; display: flex; flex-direction: column; width: 100%;
+  min-height: var(--ods-sizing-component-19); padding-bottom: var(--ods-spacing-component-7);
+  color: var(--ods-colours-basic-text); border-radius: var(--ods-radius-medium);
+}
+.ods-card-notification__bg {
+  position: absolute; inset: 0; overflow: hidden; border-radius: var(--ods-radius-medium);
+  background: var(--ods-colours-basic-background-card);
+  transition: inset 0.15s ease;
+}
+/* Image Slot: 120px device, 32px from the trailing and top edge, clipped by the card */
+.ods-card-notification__image { position: absolute; inset: 0; overflow: hidden; border-radius: var(--ods-radius-large); transition: inset 0.15s ease; }
+.ods-card-notification__image-img {
+  position: absolute; top: var(--ods-dimension-8); right: var(--ods-dimension-8);
+  width: calc(var(--ods-dimension-24) + var(--ods-dimension-6)); height: calc(var(--ods-dimension-24) + var(--ods-dimension-6)); object-fit: contain;
+}
+
+/* Header */
+.ods-card-notification__header {
+  position: relative; display: flex; flex-direction: row; align-items: flex-start;
+  gap: var(--ods-spacing-component-2); padding-left: var(--ods-spacing-component-7);
+  min-height: calc(var(--ods-dimension-16) - var(--ods-spacing-component-1)); /* 62 */
+}
+.ods-card-notification--image .ods-card-notification__header { gap: var(--ods-spacing-layout-6); }
+.ods-card-notification__header-content {
+  box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0;
+  gap: var(--ods-spacing-component-2); padding: var(--ods-spacing-component-7) var(--ods-spacing-component-7) 0 0;
+}
+.ods-card-notification--image .ods-card-notification__header-content { padding-right: var(--ods-spacing-component-0); }
+.ods-card-notification__title {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+}
+.ods-card-notification__text {
+  font-family: var(--ods-typography-body-s-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-s-regular-size);
+  line-height: var(--ods-typography-body-s-regular-line-height); font-weight: var(--ods-typography-body-s-regular-weight); letter-spacing: var(--ods-typography-body-s-regular-letter-spacing);
+}
+.ods-card-notification__close { position: relative; z-index: 1; display: flex; flex: none; padding: var(--ods-spacing-component-3); }
+
+/* Action */
+.ods-card-notification__action {
+  position: relative; z-index: 1; display: flex; flex-direction: row; align-items: center;
+  padding: var(--ods-spacing-component-4) var(--ods-spacing-component-7) 0 var(--ods-spacing-component-7);
+}
+.ods-card-notification--image .ods-card-notification__action { padding-right: var(--ods-dimension-36); }
+
+/* Interactive (href / onClick): stretched link, hover grows the background 4px, focus ring 6px outside */
+.ods-card-notification__link { all: unset; position: absolute; inset: 0; z-index: 0; cursor: pointer; border-radius: var(--ods-radius-medium); }
+.ods-card-notification__sr { position: absolute; width: var(--ods-sizing-component-1); height: var(--ods-sizing-component-1); overflow: hidden; clip-path: inset(50%); }
+.ods-card-notification--interactive:hover .ods-card-notification__bg { inset: calc(-1 * var(--ods-spacing-component-2)); }
+.ods-card-notification--interactive:hover .ods-card-notification__image { inset: var(--ods-spacing-component-2); }
+.ods-card-notification--interactive:active .ods-card-notification__bg { inset: 0; }
+.ods-card-notification--interactive:active .ods-card-notification__image { inset: 0; }
+.ods-card-notification:has(> .ods-card-notification__link:focus-visible) {
+  outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus);
+  outline-offset: var(--ods-spacing-component-2);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ods-card-notification__bg, .ods-card-notification__image { transition: none; }
+}

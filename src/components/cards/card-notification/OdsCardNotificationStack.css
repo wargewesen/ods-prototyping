@@ -1,0 +1,21 @@
+/* ODS Card Notification Stack – values from Figma bindings (60728:3704) */
+.ods-card-notification-stack {
+  display: flex; flex-direction: column; align-items: center; box-sizing: border-box;
+  width: var(--ods-columns-6-columns); max-width: 100%;
+  min-width: calc(2 * var(--ods-dimension-40) - var(--ods-dimension-2)); /* 312 */
+}
+.ods-card-notification-stack__first { z-index: 3; }
+/* "card holder": 12px tall, clips the card behind so only its bottom edge peeks out */
+.ods-card-notification-stack__holder { position: relative; width: 100%; height: var(--ods-sizing-component-6); overflow: hidden; }
+.ods-card-notification-stack__holder--2 { z-index: 2; }
+.ods-card-notification-stack__holder--3 { z-index: 1; }
+.ods-card-notification-stack__peek { position: absolute; bottom: 0; }
+.ods-card-notification-stack__holder--2 .ods-card-notification-stack__peek { left: var(--ods-spacing-component-5); right: var(--ods-spacing-component-5); width: auto; }
+.ods-card-notification-stack__holder--3 .ods-card-notification-stack__peek { left: calc(2 * var(--ods-spacing-component-5)); right: calc(2 * var(--ods-spacing-component-5)); width: auto; }
+
+.ods-card-notification-stack__view-all { display: flex; width: 100%; justify-content: center; }
+.ods-card-notification-stack--view-all-right-side .ods-card-notification-stack__view-all { justify-content: flex-end; }
+.ods-card-notification-stack--view-all-left-side .ods-card-notification-stack__view-all { justify-content: flex-start; }
+/* Figma overrides the peeking cards' "card bg" with neutral shades */
+.ods-card-notification-stack__holder--2 .ods-card-notification__bg { background: var(--ods-colours-shades-neutral-shades-300); }
+.ods-card-notification-stack__holder--3 .ods-card-notification__bg { background: var(--ods-colours-shades-neutral-shades-400); }
