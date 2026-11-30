@@ -1,0 +1,4 @@
+/* ODS Button v2 – only the shape differs from v1: square corners instead of a pill.
+   The focus ring is an outline on .ods-button__bg, so it follows this radius too. */
+.ods-button.ods-button--v2,
+.ods-button.ods-button--v2 .ods-button__bg { border-radius: var(--ods-radius-zero); }

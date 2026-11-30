@@ -19,6 +19,9 @@
       "@figma/code-connect/figma-types"
     ],
     "paths": {
+      "@ods/components/v2": [
+        "./src/components/v2.ts"
+      ],
       "@ods/components": [
         "./src/components/index.ts"
       ]

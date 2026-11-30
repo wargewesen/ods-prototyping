@@ -66,3 +66,18 @@ This makes any component's API predictable, so you can import another page's com
 - `npx tsc --noEmit -p .` → no errors in your files.
 - Run Vite on your own port (`npx vite --port <yours> --strictPort`). Then run `node scripts/screenshot.mjs <port> "<Page>" /tmp/<page>.png` and compare with the Figma screenshot. Fix visible differences in spacing, colour, type and radius.
 - The demo renders the main variant matrix (at least every `Variant`/`Size`/`Mode` × key booleans) plus Disabled/Loading where they exist.
+
+## Versioning (Button v2)
+
+A new version of a component keeps the **same name and the same props** and lives in a `v2/` subfolder of its page folder (`src/components/button/v2/`). Consumers switch versions by import path only:
+
+```ts
+import { OdsButton } from '@ods/components';    // v1 (src/components/index.ts)
+import { OdsButton } from '@ods/components/v2'; // v2 (src/components/v2.ts)
+```
+
+- `src/components/v2.ts` is `export * from './index'` plus an explicit re-export of every component that has a v2 (`export { OdsButton, type OdsButtonProps } from './button/v2'`). The explicit export shadows the star export, so everything else in the library is still available from `/v2`.
+- Both aliases are registered in `tsconfig.json` (`compilerOptions.paths`) and `vite.config.ts` (`resolve.alias`, exact-match regexes so `@ods/components` doesn't swallow `@ods/components/v2`).
+- v2 reuses v1: `button/v2/OdsButton.tsx` renders v1's `OdsButton` with the modifier class `ods-button--v2`, and `button/v2/OdsButton.css` only overrides the corner radius (`--ods-radius-full` → `--ods-radius-zero`, background and focus ring). v1's code, CSS and Code Connect template are unchanged.
+- The gallery page is **Button v2** (`button/v2/ButtonV2.demo.tsx`); it includes a v1-vs-v2 comparison row.
+- **Code Connect:** there is no v2 template yet, because the Figma v2 component doesn't exist and a template without a valid Figma URL breaks `npm run code-connect`. Once there is a Figma v2 (a separate component, or a `Version=v2` variant), add `button/v2/OdsButton.figma.ts` that points `figma.connect(...)` at that node's URL and imports from the v2 entry point (`import { OdsButton } from "@ods/components/v2"`). Its props mapping can be copied from v1's `OdsButton.figma.ts`. If v2 is a variant of the same set, scope each template with `variant: { Version: 'v1' | 'v2' }` so each Figma variant gets the correct import.
