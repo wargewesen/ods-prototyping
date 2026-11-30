@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const tokens = new Set([...fs.readFileSync(path.join(ROOT, 'src/tokens/tokens.css'), 'utf8').matchAll(/(--ods-[a-z0-9-]+)\s*:/g)].map((m) => m[1]).filter((n) => !n.startsWith('--ods--') && !n.includes('__')));
-const targets = process.argv.slice(2).length ? process.argv.slice(2) : ['src/components', 'src/icons'];
+const targets = process.argv.slice(2).length ? process.argv.slice(2) : ['src/components', 'src/icons', 'src/flows'];
 const files = [];
 const walk = (p) => { const s = fs.statSync(p); if (s.isDirectory()) fs.readdirSync(p).forEach((f) => walk(path.join(p, f))); else if (/\.(css|tsx?)$/.test(p) && !/\.demo\.tsx$/.test(p)) files.push(p); };
 targets.forEach((t) => fs.existsSync(path.resolve(ROOT, t)) && walk(path.resolve(ROOT, t)));

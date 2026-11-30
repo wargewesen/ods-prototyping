@@ -46,3 +46,9 @@ body {
 .gallery-demo { margin-bottom: 40px; }
 .gallery-demo > h2 { font-size: 14px; color: var(--ods-colours-basic-text-recessive); text-transform: none; }
 .gallery-canvas { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; padding: 24px; border: var(--ods-strokes-1) dashed var(--ods-colours-basic-stroke-subtle); border-radius: var(--ods-radius-medium); }
+
+/* flows toolbar (hidden with &chrome=0) */
+.flows-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 24px; background: var(--ods-colours-basic-background-subtle); border-bottom: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke-subtle); }
+.flows-bar select, .flows-bar button { font: inherit; padding: 4px 10px; border-radius: var(--ods-radius-small); }
+.flows-bar button[aria-current='true'] { font-weight: 700; }
+.flows-bar a { margin-left: auto; color: var(--ods-colours-basic-text-link); }

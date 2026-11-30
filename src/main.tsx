@@ -4,15 +4,19 @@ import './tokens/tokens.css';
 import './app.css';
 import { App } from './App';
 import { Gallery } from './Gallery';
+import { Flows } from './Flows';
 
-const view = new URLSearchParams(location.search).get('view') === 'components' ? 'components' : 'tokens';
+const params = new URLSearchParams(location.search);
+const view = (['components', 'flows'] as const).find((v) => v === params.get('view')) ?? 'tokens';
+const chrome = !(view === 'flows' && params.get('chrome') === '0');
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <nav className="topnav">
+    {chrome && <nav className="topnav">
       <a href="?view=tokens" aria-current={view === 'tokens'}>Tokens</a>
       <a href="?view=components" aria-current={view === 'components'}>Components</a>
-    </nav>
-    {view === 'components' ? <Gallery /> : <App />}
+      <a href="?view=flows" aria-current={view === 'flows'}>Flows</a>
+    </nav>}
+    {view === 'components' ? <Gallery /> : view === 'flows' ? <Flows /> : <App />}
   </StrictMode>,
 );
