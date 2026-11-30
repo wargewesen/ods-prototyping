@@ -16,7 +16,10 @@
     "verify:runtime": "node scripts/verify-runtime.mjs",
     "verify:dist": "npm run build && CSS_FILE=$(ls dist/assets/*.css) node scripts/verify-runtime.mjs",
     "lint:tokens": "node scripts/lint-tokens.mjs",
-    "typecheck": "tsc --noEmit -p ."
+    "typecheck": "tsc --noEmit -p .",
+    "audit": "node scripts/audit-components.mjs && node scripts/figma-component-map.mjs",
+    "smoke": "node scripts/smoke-gallery.mjs",
+    "check": "npm run lint:tokens && npm run typecheck && npm run audit && npm run build && npm run verify"
   },
   "dependencies": {
     "react": "^19.3.1",

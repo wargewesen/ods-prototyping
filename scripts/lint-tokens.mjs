@@ -13,7 +13,6 @@ const files = [];
 const walk = (p) => { const s = fs.statSync(p); if (s.isDirectory()) fs.readdirSync(p).forEach((f) => walk(path.join(p, f))); else if (/\.(css|tsx?)$/.test(p) && !/\.demo\.tsx$/.test(p)) files.push(p); };
 targets.forEach((t) => fs.existsSync(path.resolve(ROOT, t)) && walk(path.resolve(ROOT, t)));
 const errors = []; const warnings = [];
-const NAMED = /\b(white|black|red|green|blue|gray|grey|orange|yellow|purple|pink)\b/;
 for (const f of files) {
   const rel = path.relative(ROOT, f); const src = fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
   const lines = src.split('\n');
@@ -24,7 +23,10 @@ for (const f of files) {
     for (const m of line.matchAll(/var\(\s*(--[a-zA-Z0-9_-]+)/g)) if (!tokens.has(m[1])) errors.push(`${at} unknown variable ${m[1]}`);
     if (f.endsWith('.css')) {
       const decl = line.replace(/var\([^)]*\)/g, '');
-      if (/#[0-9a-fA-F]{3,8}\b|\b(rgba?|hsla?)\(/.test(decl) || (/:\s*[^;]*/.test(decl) && NAMED.test(decl.split(':').slice(1).join(':')))) errors.push(`${at} hardcoded colour: ${line.trim()}`);
+      // check declaration VALUES only (so `white-space: nowrap` is fine, `color: white` is not)
+      const values = [...decl.matchAll(/(?:^|[{;\s])[a-z-]+\s*:\s*([^;{}]*)/g)].map((m) => m[1]);
+      const namedHit = values.some((v) => /(?<![\w-])(white|black|red|green|blue|gray|grey|orange|yellow|purple|pink)(?![\w-])/.test(v));
+      if (/#[0-9a-fA-F]{3,8}\b|\b(rgba?|hsla?)\(/.test(decl) || namedHit) errors.push(`${at} hardcoded colour: ${line.trim()}`);
       const px = decl.match(/(?<![\w.-])(?!0px)\d+(\.\d+)?px/g); if (px) warnings.push(`${at} hardcoded ${px.join(', ')}`);
     }
   });
