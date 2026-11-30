@@ -1,0 +1,17 @@
+/* ODS Logo – values taken 1:1 from the Figma bindings */
+.ods-logo {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; flex: none; vertical-align: middle;
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14);
+  min-width: var(--ods-sizing-minimum-tappable-area); min-height: var(--ods-sizing-minimum-tappable-area);
+  border-radius: var(--ods-sizing-component-2); outline: none;
+  color: var(--ods-colours-basic-accent);
+  -webkit-tap-highlight-color: transparent;
+}
+/* Figma: 32×38 mark inside the 48px box */
+.ods-logo__mark { display: block; width: var(--ods-sizing-component-12); height: auto; fill: none; }
+.ods-logo:focus-visible { outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-sizing-component-2); }
+.ods-logo--primary:hover { color: var(--ods-colours-interaction-states-hover-accent-hover); }
+.ods-logo--primary:active { color: var(--ods-colours-interaction-states-pressed-accent-pressed); }
+.ods-logo--secondary { color: var(--ods-colours-basic-text); }
+.ods-logo--secondary:hover { color: var(--ods-colours-interaction-states-hover-text-hover); }
+.ods-logo--secondary:active { color: var(--ods-colours-interaction-states-pressed-text-pressed); }
