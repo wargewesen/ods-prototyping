@@ -1,0 +1,98 @@
+/* ODS Text Field – values taken from the Figma bindings (83664:4967) */
+.ods-text-field { display: flex; flex-direction: column; gap: var(--ods-spacing-component-3); width: 100%; box-sizing: border-box; }
+
+.ods-text-field__field {
+  position: relative; display: flex; align-items: center; box-sizing: border-box;
+  min-height: var(--ods-sizing-input-height);
+  padding: 0 var(--ods-spacing-component-3) 0 var(--ods-spacing-component-7);
+  background: var(--ods-colours-basic-background);
+  border: var(--ods-sizing-component-1) solid var(--ods-colours-basic-stroke);
+  border-radius: var(--ods-radius-medium);
+  cursor: text;
+}
+/* Figma Small: 58px fixed height (no token) */
+.ods-text-field--small .ods-text-field__field { min-height: 58px; }
+
+.ods-text-field__field:hover { background: var(--ods-colours-interaction-states-hover-background-hover); border-color: var(--ods-colours-interaction-states-hover-stroke-hover); }
+.ods-text-field__field:focus-within { background: var(--ods-colours-basic-background); border-color: var(--ods-colours-interaction-states-focus-stroke-active); }
+/* "#NE Focus" ring: 2px, 4px outside the field, radius 20 */
+.ods-text-field__field:has(.ods-text-field__input:focus-visible) {
+  outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus);
+  outline-offset: var(--ods-spacing-component-2);
+}
+
+.ods-text-field--error .ods-text-field__field,
+.ods-text-field--error .ods-text-field__field:focus-within { border-width: var(--ods-sizing-component-3); border-color: var(--ods-colours-functional-destructive-standard); }
+.ods-text-field--error .ods-text-field__field:hover { border-color: var(--ods-colours-functional-destructive-hovered); }
+
+.ods-text-field--read-only .ods-text-field__field,
+.ods-text-field--disabled .ods-text-field__field {
+  background: var(--ods-colours-interaction-states-disabled-background-disabled);
+  border-color: var(--ods-colours-interaction-states-disabled-stroke-disabled);
+}
+.ods-text-field--disabled .ods-text-field__field { cursor: default; }
+.ods-text-field--read-only .ods-text-field__field:focus-within { border-color: var(--ods-colours-interaction-states-focus-stroke-active); }
+
+.ods-text-field__content {
+  display: flex; flex: 1 1 auto; flex-direction: column; justify-content: center; min-width: 0;
+  gap: var(--ods-spacing-component-1); padding-right: var(--ods-spacing-component-4);
+}
+.ods-text-field--small .ods-text-field__content { gap: 0; }
+
+.ods-text-field__eyebrow { display: flex; align-items: center; gap: var(--ods-spacing-component-1); min-width: 0; color: var(--ods-colours-basic-text-recessive); cursor: inherit; }
+.ods-text-field__label { overflow: hidden; text-overflow: ellipsis; text-wrap: nowrap; }
+.ods-text-field--disabled .ods-text-field__eyebrow { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+
+/* Label resting (empty, unfocused): Large → Body L, Small → Body M Bold */
+.ods-text-field--large .ods-text-field__eyebrow {
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+}
+.ods-text-field--small .ods-text-field__eyebrow,
+.ods-text-field--large.ods-text-field--floating .ods-text-field__eyebrow,
+.ods-text-field--large .ods-text-field__field:focus-within .ods-text-field__eyebrow {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+/* Label floated: Small → Body S Bold */
+.ods-text-field--small.ods-text-field--floating .ods-text-field__eyebrow,
+.ods-text-field--small .ods-text-field__field:focus-within .ods-text-field__eyebrow {
+  font-family: var(--ods-typography-body-s-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-s-bold-size);
+  font-weight: var(--ods-typography-body-s-bold-weight); line-height: var(--ods-typography-body-s-bold-line-height);
+}
+
+/* Input row is collapsed while the label rests inside the field */
+.ods-text-field__input-row { display: flex; align-items: center; gap: var(--ods-spacing-component-3); min-width: 0; height: 0; overflow: hidden; }
+.ods-text-field--floating .ods-text-field__input-row,
+.ods-text-field__field:focus-within .ods-text-field__input-row { height: auto; overflow: visible; }
+
+.ods-text-field__input,
+.ods-text-field__affix {
+  font-family: var(--ods-typography-body-l-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-l-size);
+  font-weight: var(--ods-typography-body-l-weight); line-height: var(--ods-typography-body-l-line-height);
+}
+.ods-text-field--small .ods-text-field__input,
+.ods-text-field--small .ods-text-field__affix {
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  font-weight: var(--ods-typography-body-m-bold-weight); line-height: var(--ods-typography-body-m-bold-line-height);
+}
+.ods-text-field__input {
+  flex: 1 1 auto; min-width: 0; margin: 0; padding: 0; border: 0; outline: none; background: none;
+  color: var(--ods-colours-basic-text); caret-color: var(--ods-colours-basic-accent);
+}
+.ods-text-field__input::placeholder { color: var(--ods-colours-basic-text-recessive); opacity: 1; }
+.ods-text-field__affix { flex: none; color: var(--ods-colours-basic-text-recessive); }
+.ods-text-field__left-icon { color: var(--ods-colours-basic-text); }
+.ods-text-field--small .ods-text-field__left-icon.ods-icon { width: var(--ods-sizing-component-8); height: var(--ods-sizing-component-8); }
+.ods-text-field--disabled .ods-text-field__input,
+.ods-text-field--disabled .ods-text-field__affix,
+.ods-text-field--disabled .ods-text-field__left-icon,
+.ods-text-field--disabled .ods-text-field-icon { color: var(--ods-colours-interaction-states-disabled-text-disabled); }
+
+.ods-text-field__support { display: flex; justify-content: flex-end; gap: var(--ods-spacing-component-3); padding-left: var(--ods-spacing-component-7); }
+.ods-text-field__counter {
+  flex: none; width: var(--ods-sizing-component-17); margin-left: auto; text-align: right; color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-body-s-regular-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-s-regular-size);
+  font-weight: var(--ods-typography-body-s-regular-weight); line-height: var(--ods-typography-body-s-regular-line-height);
+}
+.ods-text-field--disabled .ods-text-field__counter { color: var(--ods-colours-interaction-states-disabled-text-recessive-disabled); }

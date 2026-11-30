@@ -1,0 +1,7 @@
+/* [Sub] ODS Text Field Icon Large / Small */
+.ods-text-field-icon {
+  display: inline-flex; flex: none; align-items: center; justify-content: center; box-sizing: border-box;
+  width: var(--ods-sizing-component-14); height: var(--ods-sizing-component-14);
+  color: var(--ods-colours-basic-text-recessive);
+}
+.ods-text-field-icon--button-container { min-width: var(--ods-sizing-minimum-tappable-area); color: var(--ods-colours-basic-text); }
