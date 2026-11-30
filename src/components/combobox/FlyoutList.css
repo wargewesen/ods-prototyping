@@ -1,0 +1,5 @@
+/* Positions the shared ODS Flyout List Container under the field; item visuals come from ../flyout-menu */
+.ods-flyout-list.ods-flyout-list-container { width: auto; }
+.ods-flyout-list { position: absolute; z-index: 10; left: 0; right: 0; top: calc(100% + var(--ods-spacing-component-3)); }
+.ods-flyout-list .ods-flyout-list__item--active { background: var(--ods-colours-interaction-states-hover-background-hover); outline: var(--ods-sizing-component-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: calc(var(--ods-sizing-component-2) * -1); }
+.ods-flyout-list__empty { padding: var(--ods-spacing-component-3); color: var(--ods-colours-basic-text-recessive); }
