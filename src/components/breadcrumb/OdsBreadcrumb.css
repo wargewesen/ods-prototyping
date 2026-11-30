@@ -1,0 +1,58 @@
+/* ODS Breadcrumb – values from Figma bindings (74807:18896 + Figma-only parts) */
+.ods-breadcrumb { display: block; width: 100%; }
+.ods-breadcrumb__list { display: flex; align-items: center; gap: var(--ods-spacing-component-3); margin: 0; padding: 0; list-style: none; }
+.ods-breadcrumb__list-item { display: flex; align-items: center; gap: var(--ods-spacing-component-3); min-width: 0; }
+.ods-breadcrumb__list-item--current { flex: 1 1 auto; }
+
+.ods-breadcrumb__item {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  min-width: var(--ods-sizing-minimum-tappable-area); min-height: var(--ods-sizing-minimum-tappable-area);
+  color: var(--ods-colours-basic-text-recessive); text-decoration: none; border-radius: var(--ods-radius-extra-small);
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight); letter-spacing: var(--ods-typography-body-m-bold-letter-spacing);
+  white-space: nowrap;
+}
+a.ods-breadcrumb__item:hover { color: var(--ods-colours-interaction-states-hover-text-recessive-hover); }
+a.ods-breadcrumb__item:active { color: var(--ods-colours-interaction-states-pressed-text-recessive-pressed); }
+.ods-breadcrumb__item:focus-visible,
+.ods-breadcrumb__overflow-button:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: var(--ods-spacing-component-2); }
+/* Variant=Fill, Selected=True */
+.ods-breadcrumb__item--selected { justify-content: flex-start; color: var(--ods-colours-basic-text); overflow: hidden; text-overflow: ellipsis; }
+
+/* [Figma only] ODS Breadcrumb Separator – "·" in Paragraph style, 8px padding each side */
+.ods-breadcrumb__separator {
+  display: inline-flex; align-items: center; align-self: stretch; padding: 0 var(--ods-spacing-component-3);
+  color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-paragraph-font-family), system-ui, sans-serif; font-size: var(--ods-typography-paragraph-size);
+  line-height: var(--ods-typography-paragraph-line-height); font-weight: var(--ods-typography-paragraph-weight);
+}
+
+/* [Figma only] ODS Breadcrumb Overflow Item */
+.ods-breadcrumb__overflow { position: relative; }
+.ods-breadcrumb__overflow-button {
+  all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  gap: var(--ods-spacing-component-1); width: var(--ods-sizing-minimum-tappable-area); height: var(--ods-sizing-minimum-tappable-area);
+  border-radius: var(--ods-radius-extra-small); color: var(--ods-colours-basic-text-recessive);
+  font-family: var(--ods-typography-paragraph-font-family), system-ui, sans-serif; font-size: var(--ods-typography-paragraph-size);
+  line-height: var(--ods-typography-paragraph-line-height); font-weight: var(--ods-typography-paragraph-weight);
+}
+.ods-breadcrumb__overflow-button:hover { color: var(--ods-colours-interaction-states-hover-text-recessive-hover); }
+.ods-breadcrumb__overflow-button:active { color: var(--ods-colours-interaction-states-pressed-text-recessive-pressed); }
+
+/* [Figma only] ODS Breadcrumb Menu List Container + Menu Item */
+.ods-breadcrumb__menu {
+  position: absolute; top: 100%; left: 0; z-index: 1; display: flex; flex-direction: column; margin: 0; list-style: none;
+  padding: var(--ods-spacing-component-4); background: var(--ods-colours-basic-background);
+  border: var(--ods-strokes-1) solid var(--ods-colours-basic-stroke); border-radius: var(--ods-radius-medium);
+}
+.ods-breadcrumb__menu-item {
+  display: flex; align-items: center; box-sizing: border-box; gap: var(--ods-spacing-component-3);
+  min-width: var(--ods-sizing-minimum-tappable-area); min-height: var(--ods-sizing-component-14); padding: var(--ods-spacing-component-3);
+  border-radius: var(--ods-radius-small); color: var(--ods-colours-basic-text); text-decoration: none;
+  white-space: nowrap;
+  font-family: var(--ods-typography-body-m-bold-font-family), system-ui, sans-serif; font-size: var(--ods-typography-body-m-bold-size);
+  line-height: var(--ods-typography-body-m-bold-line-height); font-weight: var(--ods-typography-body-m-bold-weight);
+}
+.ods-breadcrumb__menu-item:hover { background: var(--ods-colours-interaction-states-hover-background-hover); }
+.ods-breadcrumb__menu-item:active { background: var(--ods-colours-interaction-states-pressed-background-pressed); }
+.ods-breadcrumb__menu-item:focus-visible { outline: var(--ods-strokes-2) solid var(--ods-colours-interaction-states-focus-focus); outline-offset: calc(var(--ods-spacing-component-2) + var(--ods-spacing-component-1)); }
